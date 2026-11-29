@@ -40937,6 +40937,110 @@
           "Vâng, tôi sẽ hỏi người phụ trách.",
           "네, 담당자한테 물어볼게요.",
           1
+        ],
+        [
+          "nhi20261127_doccatchup_000",
+          "s",
+          "Giao tiếp công việc",
+          "Tài liệu này tôi lấy từ tệp do người phụ trách lập trước đây.",
+          "이 자료는 예전에 담당자가 작성한 파일에서 가져온 거예요.",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_001",
+          "w",
+          "Giao tiếp công việc",
+          "tệp đã được lập trước đây",
+          "예전에 작성한 파일",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_002",
+          "w",
+          "Giao tiếp công việc",
+          "lấy từ tệp",
+          "파일에서 가져오다",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_003",
+          "w",
+          "Giao tiếp công việc",
+          "lập, soạn tài liệu",
+          "자료를 작성하다",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_004",
+          "w",
+          "Thông số vận hành",
+          "hiện trạng cơ sở hạ tầng và năng lực sản xuất nhà máy",
+          "공장 인프라 및 생산능력 현황",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_005",
+          "w",
+          "Thông số vận hành",
+          "hiện trạng vận hành nhà máy",
+          "공장 운영 현황",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_006",
+          "w",
+          "Thông số vận hành",
+          "lượng điện sử dụng trên mỗi tấn sản phẩm",
+          "제품 1톤당 전력 사용량",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_007",
+          "w",
+          "Thông số vận hành",
+          "lượng nước sử dụng trên mỗi tấn sản phẩm",
+          "제품 1톤당 용수 사용량",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_008",
+          "w",
+          "Thông số vận hành",
+          "tính theo nước dùng để pha loãng axit sulfuric",
+          "황산 희석용수 기준",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_009",
+          "w",
+          "Thông số vận hành",
+          "nước dùng để pha loãng",
+          "희석용수",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_010",
+          "w",
+          "Thông số vận hành",
+          "cơ sở hạ tầng",
+          "인프라",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_011",
+          "w",
+          "Thông số vận hành",
+          "công suất sử dụng tối đa",
+          "최대 사용량",
+          1
+        ],
+        [
+          "nhi20261127_doccatchup_012",
+          "w",
+          "Ngữ pháp",
+          "cách giải thích nguồn gốc/sự việc trong khẩu ngữ",
+          "-은/ㄴ 거예요",
+          1
         ]
       ]
     },
@@ -41104,6 +41208,1422 @@
           "Bùn thải & sản xuất",
           "quá trình sản xuất",
           "생산 과정",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_000",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Việc lượng hàng xuất tăng đột biến trong thời gian ngắn đã gây áp lực lớn lên hệ thống bồn lắng phân tách.",
+          "단기간에 출고량이 급증하면서 침전·분리 탱크 시스템에 큰 부담을 주었습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_001",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Thời gian lưu lắng tách bị rút ngắn khiến một lượng dầu sạch chưa kịp phân lớp bị cuốn theo dòng bùn thải.",
+          "침전·분리에 필요한 체류 시간이 단축되면서 충분히 층분리되지 않은 청정유가 배출 슬러지에 섞여 나갔습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_002",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Lượng bùn thải tích lũy chiếm tỷ trọng đáng kể so với lượng dầu thành phẩm.",
+          "누적 슬러지 배출량은 완제품 오일 생산량 대비 상당한 비중을 차지합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_003",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Đây là nguyên nhân cốt lõi giải thích hao hụt trong toàn bộ chu kỳ sản xuất.",
+          "이는 전체 생산 주기에서 발생한 손실의 핵심 원인입니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_004",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Dung tích hệ thống bồn lắng hiện tại chưa bảo đảm đủ thời gian lưu khi nhà máy vận hành ở công suất cao.",
+          "공장이 높은 처리 능력으로 가동될 때 현재의 침전탱크 용량으로는 충분한 체류 시간을 확보하기 어렵습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_005",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Dầu bị xả sang bồn chứa bùn trước khi phân lớp hoàn toàn.",
+          "오일이 완전히 층분리되기 전에 슬러지 저장탱크로 배출됩니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_006",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Ước tính vẫn còn một phần dầu có thể thu hồi trong bùn.",
+          "슬러지에 회수 가능한 오일이 일부 남아 있는 것으로 추정됩니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_007",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Điều này gây thất thoát dầu đáng kể, tăng lượng phế phẩm bán với giá thấp, làm giảm doanh thu và hiệu quả kinh tế.",
+          "이로 인해 상당한 오일 손실이 발생하고 저가 부산물 판매량이 증가하여 매출과 경제성이 저하됩니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_008",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Đề xuất lắp đặt bổ sung bồn lắng tách để kéo dài thời gian lưu và phân lớp tự nhiên giữa pha dầu sạch và pha nước cặn.",
+          "청정유층과 침전물이 포함된 수층의 자연 층분리에 필요한 체류 시간을 늘리기 위해 침전·분리 탱크의 추가 설치를 제안합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_009",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Tối ưu hóa quy trình gia nhiệt tách cặn, duy trì nhiệt độ và thời gian lưu tĩnh cần thiết cho hỗn hợp dầu–nước trước khi trích xuất thành phẩm.",
+          "완제품을 추출하기 전에 유수 혼합물에 필요한 온도와 정치 시간을 유지하여 가열·침전물 분리 공정을 최적화합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_010",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Mục tiêu là giảm tỷ lệ hao hụt tổng thể.",
+          "전체 손실률을 낮추는 것을 목표로 합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_011",
+          "s",
+          "Báo cáo sản lượng & hao hụt · Dịch lại từ file",
+          "Việc giảm thất thoát nguyên liệu giúp nâng cao hiệu quả tài chính và bảo đảm nguồn cung ổn định cho các hợp đồng xuất khẩu khối lượng lớn.",
+          "원료 손실을 줄이면 재무 효율성을 높이고 대량 수출 계약에 필요한 안정적인 공급을 확보할 수 있습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_012",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Kết quả theo dõi cân đối nguyên vật liệu trong giai đoạn vận hành vừa qua cho thấy tỷ lệ hao hụt tổng thể đã tăng so với kỳ trước.",
+          "최근 가동 기간의 원자재 수지 분석 결과, 전체 손실률이 이전 기간보다 상승한 것으로 나타났습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_013",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Qua rà soát thực tế kỹ thuật và nhật ký cân xe, các nguyên nhân cốt lõi được xác định như sau.",
+          "현장 기술 점검과 차량 계근 기록을 검토한 결과, 핵심 원인은 다음과 같습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_014",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Sản lượng tăng đột ngột trong thời gian ngắn.",
+          "단기간에 생산량이 급격히 증가했습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_015",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Trong giai đoạn cao điểm, lượng xuất kho và nhịp độ xuất hàng trung bình đều tăng so với kỳ trước.",
+          "출고 성수기에는 출고량과 일평균 출고 속도가 이전 기간보다 증가했습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_016",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Nhiều ngày cao điểm ghi nhận lượng hàng xuất dồn dập.",
+          "여러 출고 성수기에는 출고 물량이 집중되는 현상이 나타났습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_017",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Thời gian lưu lắng tách trong bồn bị rút ngắn.",
+          "탱크 내 침전·분리 체류 시간이 단축되었습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_018",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Do áp lực xuất hàng gấp cho các đơn hàng lớn, nguyên liệu phải luân chuyển liên tục qua hệ thống mà không có đủ thời gian lưu tĩnh.",
+          "대량 주문의 긴급 출고 압박으로 인해 원료가 충분한 정치 시간 없이 시스템을 지속적으로 순환해야 했습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_019",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Dầu thô chưa kịp phân lớp hoàn toàn thành pha dầu sạch và pha nước cặn.",
+          "원유가 청정유층과 침전물이 포함된 수층으로 완전히 층분리될 시간이 부족했습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_020",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Dầu sạch bị cuốn theo dòng bùn thải.",
+          "청정유가 배출 슬러지에 섞여 함께 반출되었습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_021",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Khi xả đáy bồn cặn, một lượng dầu sạch đáng kể chưa kịp phân ly đã bị cuốn sang hệ thống bồn chứa bùn.",
+          "침전탱크 하부를 배출할 때 충분히 분리되지 않은 상당량의 청정유가 슬러지 저장 시스템으로 함께 유출되었습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_022",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Lượng bùn xuất tích lũy chiếm tỷ trọng đáng kể trong tổng lượng nguyên liệu nhập kho và chứa phần lớn dầu bị thất thoát.",
+          "누적 슬러지 반출량은 총 원료 입고량에서 상당한 비중을 차지하며 손실된 오일의 대부분이 그 안에 포함되어 있습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_023",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Dựa trên dữ liệu vận hành thực tế và mô hình thực nghiệm, tỷ lệ hao hụt có tương quan thuận chặt chẽ với công suất xử lý theo ngày.",
+          "실제 운전 데이터와 실험 모델을 바탕으로 볼 때 손실률은 일일 처리 능력과 밀접한 양의 상관관계를 보입니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_024",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Ở nhịp độ sản xuất bình thường, thời gian lắng tách đạt mức phù hợp và tỷ lệ hao hụt được duy trì ở mức thấp.",
+          "정상 생산 속도에서는 적정 침전·분리 시간이 확보되어 손실률이 낮은 수준으로 유지됩니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_025",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Khi xuất hàng gấp trong giai đoạn cao điểm, thời gian lưu giảm và tỷ lệ hao hụt tăng mạnh.",
+          "긴급 출고가 집중되는 시기에는 체류 시간이 감소하고 손실률이 급등합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_026",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Nếu chưa cải thiện hệ thống bồn bể, việc tăng công suất có thể tiếp tục làm tỷ lệ hao hụt tăng và gây thiệt hại kinh tế lớn.",
+          "탱크 시스템이 개선되지 않은 상태에서 처리 능력을 확대하면 손실률이 계속 상승하여 큰 경제적 손실이 발생할 수 있습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_027",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Để duy trì sản lượng và khống chế tỷ lệ hao hụt, bộ phận sản xuất đề xuất các phương án cải thiện hệ thống bồn bể.",
+          "생산량을 유지하면서 손실률을 억제하기 위해 생산부는 탱크 시스템 개선 방안을 제안합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_028",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Biện pháp tạm thời là tận dụng bồn nguyên liệu hiện có làm bồn trung gian chứa bùn nhằm kéo dài thời gian lưu lắng tách bổ sung.",
+          "임시 방안은 기존 원료탱크를 슬러지 중간 저장탱크로 전용하여 추가 침전·분리 시간을 확보하는 것입니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_029",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Hạng mục đầu tư gồm máy bơm vận chuyển và đường ống kết nối từ khu xử lý đến bồn chứa.",
+          "투자 항목에는 이송 펌프와 처리 구역에서 저장탱크까지 연결하는 배관이 포함됩니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_030",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Ưu điểm là chi phí đầu tư ban đầu thấp và có thể triển khai thi công nhanh chóng.",
+          "초기 투자비가 낮고 공사를 신속하게 시행할 수 있다는 장점이 있습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_031",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Bùn có thể có chỉ số axit cao và kết cấu đặc quánh, nên có nguy cơ ăn mòn kim loại và gây tắc nghẽn đường ống hoặc bồn chứa.",
+          "슬러지는 산가가 높고 점도가 높을 수 있으므로 금속 부식 및 배관·탱크 막힘의 위험이 있습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_032",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Không nên sử dụng biện pháp tạm thời này lâu dài để tránh làm hư hỏng bồn nguyên liệu chính.",
+          "주요 원료탱크의 손상을 방지하기 위해 이 임시 방안을 장기적으로 사용하는 것은 권장하지 않습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_033",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Một giải pháp dài hạn là lắp đặt bổ sung bồn phản ứng khử keo trong dây chuyền chế biến.",
+          "장기 방안 중 하나는 가공 라인에 탈검 반응탱크를 추가로 설치하는 것입니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_034",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Kéo dài thời gian phản ứng hóa lý để tăng hiệu quả phân ly dầu–nước và phá vỡ liên kết nhũ tương trước khi chuyển sang bồn lắng.",
+          "침전탱크로 이송하기 전에 물리·화학적 반응 시간을 늘려 유수 분리 효율을 높이고 유화 결합을 보다 효과적으로 파괴합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_035",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Giải pháp này tối ưu hóa hiệu suất tách dầu và trực tiếp giảm lượng dầu bị cuốn theo dòng xả đáy.",
+          "이 방안은 오일 분리 효율을 최적화하고 하부 배출물에 섞여 나가는 오일의 양을 직접 줄입니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_036",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Một giải pháp dài hạn khác là xây dựng hệ thống bồn chứa bùn chuyên dụng phục vụ lưu tĩnh và phân lớp.",
+          "또 다른 장기 방안은 정치 및 층분리 전용 슬러지 저장탱크 시스템을 구축하는 것입니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_037",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Có thể xem xét bố trí bồn chứa âm nền hoặc bồn thép không gỉ nổi để tối ưu hóa diện tích và nâng cao khả năng chống ăn mòn hóa chất.",
+          "부지 활용을 최적화하고 내화학 부식성을 높이기 위해 지하 매설형 또는 지상 스테인리스강 저장탱크 배치를 검토할 수 있습니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_038",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Dung tích lưu chứa phù hợp bảo đảm đủ thời gian lưu tĩnh cho bùn, hỗ trợ phân lớp tự nhiên và thu hồi dầu sạch để tái đưa vào sản xuất.",
+          "적정 저장 용량은 슬러지의 충분한 정치 시간을 확보하여 자연 층분리를 촉진하고 청정유를 회수해 생산 공정에 재투입할 수 있도록 합니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_039",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Đề nghị chấp thuận triển khai biện pháp tạm thời trong ngắn hạn nhằm ứng phó với các đơn hàng xuất gấp.",
+          "긴급 출고 주문에 대응하기 위해 단기 임시 방안의 시행을 승인해 주실 것을 요청드립니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_040",
+          "s",
+          "Phân tích hao hụt & kho bồn · Dịch lại từ file",
+          "Đồng thời, đề nghị phê duyệt ngân sách đầu tư cho các phương án dài hạn để giải quyết căn bản vấn đề hao hụt khi tăng công suất nhà máy.",
+          "이와 동시에 공장 처리 능력 확대 시 손실 문제를 근본적으로 해결할 수 있도록 장기 방안의 투자 예산 승인을 요청드립니다.",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_041",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "báo cáo tóm tắt sản lượng dầu và tỷ lệ hao hụt",
+          "오일 생산량 및 손실률 요약 보고서",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_042",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "thống kê lượng nhập theo mã đối tác",
+          "거래처 코드별 입고량 통계",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_043",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "thống kê lượng xuất theo mã khách hàng",
+          "고객사 코드별 출고량 통계",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_044",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tổng lượng nhập kho",
+          "총 입고량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_045",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tổng lượng xuất kho",
+          "총 출고량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_046",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "cân đối nguyên vật liệu",
+          "원자재 수지",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_047",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "báo cáo cân đối nguyên vật liệu và tỷ lệ hao hụt",
+          "원자재 수지 및 손실률 보고서",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_048",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "chỉ tiêu thống kê",
+          "통계 지표",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_049",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tổng lượng nguyên liệu đầu vào",
+          "총 원료 투입량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_050",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tổng lượng đầu ra ghi nhận",
+          "기록된 총 산출량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_051",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "lượng hao hụt, chênh lệch",
+          "손실량(차이)",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_052",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tỷ lệ hao hụt trên tổng đầu vào",
+          "총 투입량 대비 손실률",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_053",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "chỉ tiêu chất lượng dầu nhập và xuất",
+          "입출고 오일 품질 지표",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_054",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "chỉ tiêu kiểm nghiệm",
+          "검사 항목",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_055",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tiêu chuẩn nhập hàng",
+          "입고 규격",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_056",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "kết quả thực tế ghi nhận",
+          "실측 기록값",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_057",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hàm lượng tro",
+          "회분 함량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_058",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "chỉ số axit",
+          "산가",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_059",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "chỉ số iốt",
+          "요오드가",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_060",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hàm lượng nước và cặn",
+          "수분 및 침전물 함량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_061",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "đạt yêu cầu",
+          "요구 조건 충족",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_062",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "đạt tiêu chuẩn",
+          "규격 충족",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_063",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "ngưỡng chấp nhận",
+          "허용 한계",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_064",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tỷ trọng đáng kể",
+          "상당한 비중",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_065",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tỷ trọng so với sản lượng thành phẩm",
+          "완제품 생산량 대비 비중",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_066",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "lượng xả bùn tích lũy",
+          "누적 슬러지 배출량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_067",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "chu kỳ sản xuất",
+          "생산 주기",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_068",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "nguyên nhân cốt lõi",
+          "핵심 원인",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_069",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hiệu quả kinh tế",
+          "경제성",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_070",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hiệu quả tài chính",
+          "재무 효율성",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_071",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hợp đồng xuất khẩu khối lượng lớn",
+          "대량 수출 계약",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_072",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "nguồn cung ổn định",
+          "안정적인 공급",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_073",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "giảm doanh thu",
+          "매출 저하",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_074",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tờ trình đề xuất đầu tư",
+          "투자 제안서",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_075",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hiệu quả kinh tế dự kiến",
+          "예상 경제적 효과",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_076",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "ước tính",
+          "추정하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_077",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "được ước tính",
+          "추정되다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_078",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "pha dầu sạch",
+          "청정유층",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_079",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "pha nước có cặn",
+          "침전물이 포함된 수층",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_080",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "phân lớp tự nhiên",
+          "자연 층분리",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_081",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "hỗn hợp dầu–nước",
+          "유수 혼합물",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_082",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "thời gian lưu tĩnh",
+          "정치 시간",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_083",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "tối ưu hóa quy trình",
+          "공정 최적화",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_084",
+          "w",
+          "Thuật ngữ báo cáo & chất lượng",
+          "trích xuất thành phẩm",
+          "완제품 추출",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_085",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "báo cáo phân tích nguyên nhân hao hụt cao",
+          "손실률 상승 원인 분석 보고서",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_086",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "cải thiện vận hành kho bồn",
+          "탱크 저장시설 운영 개선",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_087",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "giai đoạn vận hành",
+          "가동 기간",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_088",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tỷ lệ hao hụt tổng thể",
+          "전체 손실률",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_089",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tỷ lệ hao hụt bình quân kỳ trước",
+          "이전 기간 평균 손실률",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_090",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "nhật ký cân xe",
+          "차량 계근 기록",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_091",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "kiểm tra kỹ thuật tại hiện trường",
+          "현장 기술 점검",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_092",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "sản lượng tăng đột biến",
+          "생산량 급증",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_093",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "giai đoạn cao điểm xuất hàng",
+          "출고 성수기",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_094",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "nhịp độ xuất hàng trung bình mỗi ngày",
+          "일평균 출고 속도",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_095",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "lượng hàng xuất tập trung dồn dập",
+          "출고 물량 집중",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_096",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "áp lực xuất hàng khẩn cấp",
+          "긴급 출고 압박",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_097",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "rút ngắn thời gian lưu",
+          "체류 시간 단축",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_098",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "luân chuyển liên tục",
+          "지속적으로 순환하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_099",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "dầu thô",
+          "원유",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_100",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "bị trộn lẫn và đưa ra ngoài",
+          "섞여 반출되다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_101",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "xả đáy bồn",
+          "탱크 하부 배출",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_102",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "chảy ra, thất thoát ra ngoài",
+          "유출되다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_103",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "lượng đáng kể",
+          "상당량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_104",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "lượng xuất tích lũy",
+          "누적 반출량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_105",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "dữ liệu vận hành thực tế",
+          "실제 운전 데이터",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_106",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "mô hình thực nghiệm",
+          "실험 모델",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_107",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tương quan thuận",
+          "양의 상관관계",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_108",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "thể hiện mối tương quan chặt chẽ",
+          "밀접한 상관관계를 보이다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_109",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "bảng mô phỏng tương quan công suất và hao hụt",
+          "처리 능력과 손실률의 상관관계 시뮬레이션 표",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_110",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "công suất xử lý theo ngày",
+          "일일 처리 능력",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_111",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "trạng thái vận hành",
+          "운전 상태",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_112",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tỷ lệ hao hụt dự kiến",
+          "예상 손실률",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_113",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "lượng hao hụt theo ngày",
+          "일일 손실량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_114",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "ghi chú đánh giá",
+          "평가 비고",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_115",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "vận hành bình thường",
+          "정상 운전",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_116",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "quá tải bồn lắng",
+          "침전탱크 과부하",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_117",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "quá tải hệ thống nghiêm trọng",
+          "심각한 시스템 과부하",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_118",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "mở rộng công suất",
+          "처리 능력 확대",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_119",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "mục tiêu sau cải thiện",
+          "개선 후 목표",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_120",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "đạt mục tiêu kỹ thuật và kinh tế",
+          "기술적·경제적 목표 달성",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_121",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tỷ lệ hao hụt tăng vọt",
+          "손실률 급등",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_122",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "khống chế tỷ lệ hao hụt",
+          "손실률 억제",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_123",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "cải thiện hạ tầng bồn bể",
+          "탱크 인프라 개선",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_124",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "biện pháp tạm thời",
+          "임시 방안",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_125",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tận dụng bồn nguyên liệu hiện có",
+          "기존 원료탱크 활용",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_126",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "chuyển đổi công năng",
+          "용도 전환",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_127",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "chuyển sang dùng cho mục đích khác",
+          "전용하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_128",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "bồn trung gian",
+          "중간 저장탱크",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_129",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "hạng mục đầu tư",
+          "투자 항목",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_130",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "máy bơm vận chuyển",
+          "이송 펌프",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_131",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "đường ống kết nối",
+          "연결 배관",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_132",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "chi phí đầu tư ban đầu",
+          "초기 투자비",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_133",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "triển khai thi công nhanh chóng",
+          "신속한 공사 시행",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_134",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "ưu điểm",
+          "장점",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_135",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "nhược điểm và hạn chế",
+          "단점 및 한계",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_136",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "độ nhớt cao",
+          "높은 점도",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_137",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "ăn mòn kim loại",
+          "금속 부식",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_138",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tắc nghẽn đường ống",
+          "배관 막힘",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_139",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "nguy cơ hư hỏng thiết bị",
+          "설비 손상 위험",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_140",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "giải pháp dài hạn",
+          "장기 방안",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_141",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "bồn phản ứng khử keo",
+          "탈검 반응탱크",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_142",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "khử keo",
+          "탈검",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_143",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "dây chuyền chế biến",
+          "가공 라인",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_144",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tác dụng kỹ thuật",
+          "기술적 효과",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_145",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "phản ứng hóa lý",
+          "물리·화학적 반응",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_146",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "liên kết nhũ tương",
+          "유화 결합",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_147",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "phá vỡ liên kết nhũ tương",
+          "유화 결합을 파괴하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_148",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "hiệu suất phân ly dầu–nước",
+          "유수 분리 효율",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_149",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "dòng xả đáy",
+          "하부 배출물",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_150",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "bồn chứa chuyên dụng",
+          "전용 저장탱크",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_151",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "phương án bố trí mặt bằng",
+          "부지 배치 방안",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_152",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "kiểu chôn ngầm dưới nền",
+          "지하 매설형",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_153",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "bồn nổi trên mặt đất",
+          "지상 저장탱크",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_154",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "thép không gỉ",
+          "스테인리스강",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_155",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "khả năng chống ăn mòn hóa chất",
+          "내화학 부식성",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_156",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tối ưu hóa việc sử dụng mặt bằng",
+          "부지 활용 최적화",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_157",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "dung tích lưu chứa phù hợp",
+          "적정 저장 용량",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_158",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "thúc đẩy phân lớp tự nhiên",
+          "자연 층분리를 촉진하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_159",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "đưa trở lại quy trình sản xuất",
+          "생산 공정에 재투입하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_160",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "tái đưa vào",
+          "재투입하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_161",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "kết luận và đề xuất kiến nghị",
+          "결론 및 건의 사항",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_162",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "chấp thuận triển khai",
+          "시행 승인",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_163",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "ứng phó với đơn hàng xuất gấp",
+          "긴급 출고 주문에 대응하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_164",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "phê duyệt dự án đầu tư",
+          "투자 사업 승인",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_165",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "phê duyệt ngân sách đầu tư",
+          "투자 예산 승인",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_166",
+          "w",
+          "Thuật ngữ vận hành & đầu tư",
+          "giải quyết vấn đề một cách căn bản",
+          "근본적으로 해결하다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_167",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "khi ... thì dẫn đến ...",
+          "-면서",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_168",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "do, vì ...",
+          "-으로 인해",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_169",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "kết quả cho thấy ...",
+          "-한 것으로 나타나다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_170",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "dựa trên ... mà xét",
+          "-을/를 바탕으로 볼 때",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_171",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "được ước tính là ...",
+          "-는 것으로 추정되다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_172",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "để tránh ...",
+          "-을/를 방지하기 위해",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_173",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "không được khuyến nghị",
+          "권장하지 않다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_174",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "đề nghị phê duyệt ...",
+          "승인을 요청드리다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_175",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "có ưu điểm là ...",
+          "-다는 장점이 있다",
+          1
+        ],
+        [
+          "nhi20261128_doccatchup_176",
+          "w",
+          "Ngữ pháp & văn phong báo cáo",
+          "nhằm mục đích ...",
+          "-는 것을 목표로 하다",
           1
         ]
       ]
