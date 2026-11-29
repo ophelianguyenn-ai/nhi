@@ -41017,6 +41017,94 @@
               "F2"
             ]
           ]
+        ],
+        [
+          "nhi20261128_sludge_000",
+          "s",
+          "Bùn thải & sản xuất",
+          "Lượng bùn xuất ra là lượng bùn phát sinh trong quá trình sản xuất được đưa ra ngoài. (Đã ẩn mã nội bộ.)",
+          "슬러지 반출량은 생산 과정에서 발생한 슬러지의 반출량을 의미합니다.",
+          1
+        ],
+        [
+          "nhi20261128_sludge_001",
+          "w",
+          "Bùn thải & sản xuất",
+          "bùn dầu điều",
+          "CNSL 슬러지",
+          1
+        ],
+        [
+          "nhi20261128_sludge_002",
+          "w",
+          "Bùn thải & sản xuất",
+          "cặn dầu điều",
+          "CNSL 잔류물",
+          1
+        ],
+        [
+          "nhi20261128_sludge_003",
+          "w",
+          "Bùn thải & sản xuất",
+          "bùn dầu",
+          "오일 슬러지",
+          1
+        ],
+        [
+          "nhi20261128_sludge_004",
+          "w",
+          "Bùn thải & sản xuất",
+          "bùn axit",
+          "산성 슬러지",
+          1
+        ],
+        [
+          "nhi20261128_sludge_005",
+          "w",
+          "Bùn thải & sản xuất",
+          "cặn lắng",
+          "침전물",
+          1
+        ],
+        [
+          "nhi20261128_sludge_006",
+          "w",
+          "Bùn thải & sản xuất",
+          "phụ phẩm",
+          "부산물",
+          1
+        ],
+        [
+          "nhi20261128_sludge_007",
+          "w",
+          "Bùn thải & sản xuất",
+          "cặn, chất tồn dư",
+          "잔류물",
+          1
+        ],
+        [
+          "nhi20261128_sludge_008",
+          "w",
+          "Bùn thải & sản xuất",
+          "lượng bùn đưa ra ngoài",
+          "슬러지 반출량",
+          1
+        ],
+        [
+          "nhi20261128_sludge_009",
+          "w",
+          "Bùn thải & sản xuất",
+          "bùn phát sinh trong quá trình sản xuất",
+          "생산 과정에서 발생한 슬러지",
+          1
+        ],
+        [
+          "nhi20261128_sludge_010",
+          "w",
+          "Bùn thải & sản xuất",
+          "quá trình sản xuất",
+          "생산 과정",
+          1
         ]
       ]
     }
