@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="155">
+<html lang="vi" data-nhi-build="156">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -1525,7 +1525,7 @@ html body #planBox .sdone .pstatus{
 <div class="sheet" id="setSheet" hidden>
   <div class="scrim" data-close></div>
   <div class="sheetbox" role="dialog" aria-modal="true" aria-labelledby="setTitle">
-    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V155</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
+    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V156</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
 
 <script id="nhi-settings-drag-v126">
 (function(){
@@ -1815,7 +1815,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div><dt>Lùi thẻ</dt><dd><kbd>←</kbd></dd></div>
         <div><dt>Tiến thẻ</dt><dd><kbd>→</kbd></dd></div>
         <div><dt>Lật thẻ</dt><dd><kbd>Enter</kbd><span aria-hidden="true">/</span><kbd>Space</kbd></dd></div>
-        <div><dt>Bật / tắt tự phát âm khi học thẻ</dt><dd><kbd>L</kbd></dd></div>
+        <div><dt>Phát âm / dừng mặt thẻ hiện tại (nút loa)</dt><dd><kbd>L</kbd></dd></div>
         <div><dt>Đánh dấu / bỏ Khó</dt><dd><kbd>S</kbd></dd></div>
         <div><dt>Bình thường</dt><dd><kbd>2</kbd></dd></div>
         <div><dt>Chỉnh sửa thẻ</dt><dd><kbd>C</kbd></dd></div>
@@ -1848,7 +1848,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="setgroup tts-only">
       <h3>Giọng đọc</h3>
       <div class="setrow"><span>Tốc độ đọc</span><span class="seg rate" role="group" aria-label="Tốc độ đọc"><button type="button" data-rate="slow">Chậm</button><button type="button" data-rate="mid">Vừa</button><button type="button" data-rate="fast">Nhanh</button></span></div>
-      <div class="setrow"><label for="autoRead">Tự phát âm khi học và lật thẻ (L)</label><span class="check"><input type="checkbox" id="autoRead" checked></span></div>
+      <div class="setrow"><label for="autoRead">Tự phát âm khi học và lật thẻ</label><span class="check"><input type="checkbox" id="autoRead" checked></span></div>
       <div class="voice" id="voicePanel">
         <div class="voice-grid">
           <div class="voice-row"><label for="voiceKo">Tiếng Hàn</label><select id="voiceKo"></select><button type="button" class="ghost" data-test="ko">Nghe thử</button></div>
@@ -4823,7 +4823,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       return el('span', 'pstatus ' + cur.st, msg);
     }
     function lessonRing(L, cls) { var r = ring(doneSteps(L) / OFFSETS.length, doneSteps(L) + '/5', cls); r.title = 'Đã học ' + doneSteps(L) + ' / 5 lần'; return r; }
-    function lessonCard(L) {
+    function lessonCard(L,showCounts) {
       // No large stacked quiz panel: one compact lesson row and a single date footer.
       var p=el('article','plesson nhi-lesson-white');p.dataset.lessonId=L.id;
       p.style.setProperty('--day',dayColor(L.date));
@@ -4835,7 +4835,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var name=/^Bài ngày\s+\d/i.test(raw)?cleaned:titleMain(L);
       if(name){var link=el('a','ptitle',name);link.href='#/bai/'+L.id;link.title=L.title;content.appendChild(link);}
       content.appendChild(topicTags(L,3));
-      var counts=liveCount(L.ids);content.appendChild(el('span','nhi-sublesson-count-v155',counts[0]+' từ vựng · '+counts[1]+' câu'));
+      if(showCounts){var counts=liveCount(L.ids);content.appendChild(el('span','nhi-sublesson-count-v155',counts[0]+' từ vựng · '+counts[1]+' câu'));}
       p.appendChild(content);
       // Older local or synced progress can have a malformed resume value.
       // Ignore its shape for display without erasing the stored record.
@@ -5082,21 +5082,33 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         var by={};entries.forEach(function(L){(by[L.date]=by[L.date]||[]).push(L);});
         Object.keys(by).sort().reverse().forEach(function(date){
           var ls=by[date],ids=[],multi=ls.length>1;
-          var group=el(multi?'details':'section','day-group nhi-day-separated'+(multi?' nhi-day-fold-v155':''));group.dataset.date=date;
+          var group=el('section','day-group nhi-day-separated');group.dataset.date=date;
           group.style.setProperty('--day',dayColor(date));
           ls.forEach(function(L){ids=ids.concat(L.ids);});
-          var c=liveCount(Array.from(new Set(ids))),label=el(multi?'summary':'div','pday');label.style.setProperty('--day',dayColor(date));
+          var c=liveCount(Array.from(new Set(ids))),label=el('div','pday');label.style.setProperty('--day',dayColor(date));
           label.appendChild(el('b',null,vn(date,true)));
           label.appendChild(el('span','wd',WEEKDAY[parse(date).getDay()]));
           label.appendChild(el('span',null,c[0]+' từ vựng · '+c[1]+' câu'));
-          if(multi){
-            label.appendChild(el('span','nhi-day-parts-v155',ls.length+' bài nhỏ'));
-            label.appendChild(el('span','nhi-day-arrow-v155','›'));
-          }
           group.appendChild(label);
+          var fold=null;
+          if(multi){
+            fold=el('details','nhi-day-fold-v155 nhi-day-fold-v156');
+            var summary=el('summary','plesson nhi-lesson-white nhi-day-summary-v156');
+            var studied=ls.filter(function(L){return doneSteps(L)>0;}).length;
+            summary.appendChild(ring(studied/ls.length,studied+'/'+ls.length));
+            var copy=el('div','nhi-compact-copy');
+            copy.appendChild(el('b','ptitle',ls.length+' bài nhỏ'));
+            copy.appendChild(el('span','listinfo',studied+'/'+ls.length+' bài đã học lần đầu'));
+            summary.appendChild(copy);
+            var action=el('span','primary nhi-day-open-v156','Mở bài');
+            summary.appendChild(action);
+            fold.appendChild(summary);
+            fold.addEventListener('toggle',function(){action.textContent=fold.open?'Thu gọn':'Mở bài';});
+            group.appendChild(fold);
+          }
           var lessonRows=el('div','nhi-day-lessons');
           ls.forEach(function(L){
-            try{lessonRows.appendChild(lessonCard(L));}
+            try{lessonRows.appendChild(lessonCard(L,multi));}
             catch(err){
               calendarWarnings++;
               console.warn('Nhi calendar recovered one lesson row',L&&L.id,err);
@@ -5114,7 +5126,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
               var link=el('a','ptitle',cleanTitle||rawTitle);
               link.href='#/bai/'+encodeURIComponent(L.id);link.title=rawTitle;
               copy.appendChild(link);
-              var counts=liveCount(L.ids);copy.appendChild(el('span','nhi-sublesson-count-v155',counts[0]+' từ vựng · '+counts[1]+' câu'));
+              if(multi){var counts=liveCount(L.ids);copy.appendChild(el('span','nhi-sublesson-count-v155',counts[0]+' từ vựng · '+counts[1]+' câu'));}
               backup.appendChild(copy);
               backup.appendChild(btn('primary','Mở bài',function(){openLesson(L.id);}));
               var footer=el('div','nhi-next-review');
@@ -5124,7 +5136,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
               lessonRows.appendChild(backup);
             }
           });
-          group.appendChild(lessonRows);
+          (fold||group).appendChild(lessonRows);
           target.appendChild(group);
         });
       }
@@ -5830,7 +5842,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function legendPop() {
       var p = el('div', 'legendpop'); p.setAttribute('role', 'note');
       var hh = el('div', 'lrow'); hh.appendChild(el('h3', null, 'Chú giải')); hh.appendChild(ibtn('iconbtn sm lclose', 'x', function () { legendOpen = false; render(); }, 'Đóng chú giải')); p.appendChild(hh);
-      [['Chuyển thẻ', ['←', '→']], ['Lật thẻ', ['Enter', 'Space']], ['Bật / tắt tự phát âm', ['L']], ['Khó', ['S']], ['Bình thường', ['2']], ['Xoá từ', ['Delete']], ['Hoàn tác xoá', ['Ctrl+Z / Cmd+Z']], ['Chế độ tập trung', ['F']], ['Chỉnh sửa thẻ / thoát khi đang nhập', ['C', 'Esc']], ['Hỏi AI (mở / đóng)', ['A']]].forEach(function (x) {
+      [['Chuyển thẻ', ['←', '→']], ['Lật thẻ', ['Enter', 'Space']], ['Phát âm / dừng (nút loa)', ['L']], ['Khó', ['S']], ['Bình thường', ['2']], ['Xoá từ', ['Delete']], ['Hoàn tác xoá', ['Ctrl+Z / Cmd+Z']], ['Chế độ tập trung', ['F']], ['Chỉnh sửa thẻ / thoát khi đang nhập', ['C', 'Esc']], ['Hỏi AI (mở / đóng)', ['A']]].forEach(function (x) {
         var r = el('div', 'lrow'); r.appendChild(el('span', null, x[0])); var k = el('span'); x[1].forEach(function (key) { k.appendChild(el('kbd', null, key)); }); r.appendChild(k); p.appendChild(r);
       });
       p.appendChild(el('p', 'hint', 'Vuốt để chuyển thẻ · chạm thẻ để lật · chạm chữ Việt để tô sáng'));
@@ -5934,7 +5946,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           legendOpen=!legendOpen;render();
         };
       }
-      ci.appendChild(ibtn('iconbtn sm', 'vol', function () { toggleSpeech(s.flipped ? it.ko : it.vi, s.flipped ? 'ko-KR' : 'vi-VN'); }, 'Phát âm / Dừng mặt thẻ hiện tại'));
+      ci.appendChild(ibtn('iconbtn sm', 'vol', function () { toggleSpeech(s.flipped ? it.ko : it.vi, s.flipped ? 'ko-KR' : 'vi-VN'); }, 'Phát âm / Dừng mặt thẻ hiện tại (L)'));
       var hj = null;
       if (it.type === 'w' || (val('hj',it.id)&&val('hj',it.id).kind==='han')) {
         try {hj=lookupHanja(it.ko,it.id);if(hj&&(!hj[0]||!hj[1]))hj=null;}
@@ -6691,7 +6703,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if (key === 'arrowright') { consume(); go(1); }
       else if (key === 'arrowleft') { consume(); go(-1); }
       else if (key === 'enter' || key === ' ') { consume(); flip(); }
-      else if (key === 'l') { consume(); $('autoRead').checked=!state.autoVi; $('autoRead').dispatchEvent(new Event('change',{bubbles:true})); toast(state.autoVi?'Đã bật tự phát âm':'Đã tắt tự phát âm'); }
+      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(sess.flipped?it.ko:it.vi,sess.flipped?'ko-KR':'vi-VN'); }
       else if (key === 's') { consume(); rate('hard'); }
       else if (key === '2') { consume(); rate('mid'); }
       else if (key === 'f') { consume(); setFocus(!document.body.classList.contains('focus')); render(); }
@@ -10259,5 +10271,14 @@ html body #planBox .pcard .pfront .answer.ko .ph{display:inline!important;white-
 #planBox details.nhi-day-fold-v155[open]>summary .nhi-day-arrow-v155{transform:rotate(90deg)}
 #planBox .nhi-day-fold-v155[open]>.nhi-day-lessons{margin-top:10px}
 #planBox .nhi-sublesson-count-v155{display:block;color:var(--muted);font-size:12px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+</style>
+<style id="nhi-day-white-summary-v156">
+#planBox .nhi-day-fold-v156{width:100%;min-width:0;box-sizing:border-box}
+#planBox .nhi-day-fold-v156>summary.nhi-day-summary-v156{cursor:pointer;list-style:none;grid-template-areas:"ring detail button";min-width:0}
+#planBox .nhi-day-fold-v156>summary::-webkit-details-marker{display:none}
+#planBox .nhi-day-fold-v156>summary::marker{content:''}
+#planBox .nhi-day-summary-v156>.nhi-day-open-v156{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:0!important}
+#planBox .nhi-day-summary-v156 .nhi-compact-copy>.listinfo{font-size:11px;margin:0;white-space:normal}
+#planBox .nhi-day-fold-v156[open]>.nhi-day-lessons{padding-top:4px}
 </style>
 </body></html>

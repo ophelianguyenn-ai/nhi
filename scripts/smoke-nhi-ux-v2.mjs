@@ -40,11 +40,11 @@ try{
  await page.waitForSelector('#planBox .nhi-plan-current');
  assert(!!await page.$('#planBox .nhi-plan-waiting'),'Missing waiting panel');
  assert(!!await page.$('#planBox .nhi-day-separated .nhi-lesson-white'),'Missing separate white lesson cards');
- const groups=await page.$eval('#planBox .nhi-day-separated[data-date]',es=>es.map(e=>({date:e.dataset.date,fold:e.tagName==='DETAILS',open:e.open,parts:e.querySelectorAll('.nhi-lesson-white').length,counts:[...e.querySelectorAll('.nhi-sublesson-count-v155')].every(x=>x.textContent.includes('từ vựng')&&x.textContent.includes('câu'))})));
+ const groups=await page.$$eval('#planBox .nhi-day-separated[data-date]',es=>es.map(e=>{const fold=e.querySelector('details.nhi-day-fold-v156'),rows=[...e.querySelectorAll('article.nhi-lesson-white')];return {date:e.dataset.date,fold:!!fold,open:fold?.open,summary:!!fold?.querySelector('summary.nhi-lesson-white'),parts:rows.length,counts:rows.filter(x=>x.querySelector('.nhi-sublesson-count-v155')).length};}));
  assert(new Set(groups.map(x=>x.date)).size===groups.length,'Date duplicated across buckets');
- assert(groups.every(x=>x.parts<=1||(x.fold&&!x.open&&x.counts)),'Sublessons must be collapsed with counts');
- await page.evaluate(()=>document.querySelectorAll('#planBox details.nhi-day-fold-v155').forEach(x=>x.open=true));
- const card=await page.$eval('#planBox .nhi-plan-current .nhi-lesson-white',e=>({
+ assert(groups.every(x=>x.parts===1?x.counts===0:x.fold&&!x.open&&x.summary&&x.counts===x.parts),'Incorrect day white card or counts: '+JSON.stringify(groups));
+ await page.evaluate(()=>document.querySelectorAll('#planBox details.nhi-day-fold-v156').forEach(x=>x.open=true));
+ const card=await page.$eval('#planBox .nhi-plan-current article.nhi-lesson-white',e=>({
   height:e.getBoundingClientRect().height,
   width:e.getBoundingClientRect().width,
   layout:getComputedStyle(e).display,
@@ -133,6 +133,12 @@ try{
  await page.waitForSelector('#planBox .pcard');
  assert(await page.$eval('#nhiV2TopNav',el=>getComputedStyle(el).display==='none'),
   'Bottom navigation must hide while studying');
+ // L must operate the same speech toggle as the card's speaker, without changing AutoRead.
+ const audioBefore=await page.evaluate(()=>document.getElementById('autoRead').checked);
+ await page.evaluate(()=>{window.NHI_SPEECH.stop();document.activeElement?.blur();});
+ await page.keyboard.press('KeyL');
+ await page.keyboard.press('KeyL');
+ assert(await page.evaluate(before=>document.getElementById('autoRead').checked===before,audioBefore),'L altered automatic speech settings');
  const doneBefore=await page.evaluate(id=>(JSON.parse(localStorage.getItem('viko-plan-v1')||'{}').done?.[id]?.v||[]).length,lesson.id);
  const grading=await page.evaluate(()=>{
   let n=0;
