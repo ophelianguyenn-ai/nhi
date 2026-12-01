@@ -5050,8 +5050,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     }
     function renderDays(v) {
       // Show a lesson in Cần học only on its review due date or when overdue.
-      var active=[],waiting=[],threshold=today();
-      var notYetScheduled=0,calendarWarnings=0;
+      var active=[],waiting=[],future=[],threshold=today();
+      var calendarWarnings=0;
       visibleLessons().forEach(function(L){
         // One malformed legacy lesson must not make the entire calendar
         // disappear and restore the "Hôm nay" dashboard.
@@ -5061,7 +5061,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           var next=current(L);
           if(next && next.due<=threshold) active.push(L);
           else if(doneSteps(L)>0) waiting.push(L);
-          else notYetScheduled++;
+          else if(next) future.push(L);
         }catch(e){
           calendarWarnings++;
           console.warn('Nhi calendar skipped malformed lesson',L&&L.id,e);
@@ -5112,13 +5112,22 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           target.appendChild(group);
         });
       }
+      // Future first-study lessons are visible for preview without changing their due dates.
+      if(future.length){
+        var futureSection=el('section','nhi-plan-current nhi-plan-future');
+        futureSection.appendChild(el('h3','nhi-bucket-title','📅 Bài học sắp tới'));
+        futureSection.appendChild(el('p','listinfo',future.length+' bài mới chưa đến hạn · Có thể mở bài để xem trước. Lịch ôn không thay đổi.'));
+        var futureGrid=el('div','days-grid');
+        groupedCards(futureGrid,future);
+        futureSection.appendChild(futureGrid);
+        v.appendChild(futureSection);
+      }
       var upcoming=el('section','nhi-plan-current');
       upcoming.appendChild(el('h3','nhi-bucket-title','📚 Cần học · đến hạn hôm nay hoặc quá hạn'));
       var activeGrid=el('div','days-grid');
       groupedCards(activeGrid,active);
       if(!active.length)activeGrid.appendChild(el('p','listinfo','Hôm nay chưa có bài cần học. Các bài đã hoàn thành đang chờ đến đợt ôn tiếp theo.'));
       upcoming.appendChild(activeGrid);
-      if(notYetScheduled)upcoming.appendChild(el('p','listinfo',notYetScheduled+' bài mới chưa đến ngày học sẽ xuất hiện ở đây khi đến hạn.'));
       v.appendChild(upcoming);
       var archived=el('section','nhi-plan-waiting');
       archived.appendChild(el('h3','nhi-bucket-title','🌷 Đã học · chờ lịch ôn tiếp theo'));
