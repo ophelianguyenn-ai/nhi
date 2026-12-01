@@ -34,5 +34,360 @@
     "caption": "Van một chiều dạng lá lật",
     "source": "https://commons.wikimedia.org/wiki/File:Swing_Check_valves.JPG",
     "credit": "Heather Smith · CC BY 3.0 · ảnh thu nhỏ"
+  },
+  "벽체 증고": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-extension.svg",
+    "caption": "Nâng thành bể thêm 2 m — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "기존 벽체 연장 시공": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-extension.svg",
+    "caption": "Nâng thành bể thêm 2 m — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "연장 시공": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-extension.svg",
+    "caption": "Nâng thành bể thêm 2 m — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "벽체 철거": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-rebuild.svg",
+    "caption": "Phá vách cũ và thi công lại — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "기존 벽체 철거 후 재시공": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-rebuild.svg",
+    "caption": "Phá vách cũ và thi công lại — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "콘크리트 재타설": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-rebuild.svg",
+    "caption": "Phá vách cũ và thi công lại — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "전면 철거": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/wall-rebuild.svg",
+    "caption": "Phá vách cũ và thi công lại — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "측압": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/hydrostatic-load.svg",
+    "caption": "Áp lực ngang và tải trọng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "정수압": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/hydrostatic-load.svg",
+    "caption": "Áp lực ngang và tải trọng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "하중": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/hydrostatic-load.svg",
+    "caption": "Áp lực ngang và tải trọng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "구조계산": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/hydrostatic-load.svg",
+    "caption": "Áp lực ngang và tải trọng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "최대 저장 수위": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/hydrostatic-load.svg",
+    "caption": "Áp lực ngang và tải trọng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "천공": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "철근 정착": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "후시공 철근": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "천공 작업": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "천공 깊이": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "케미컬 앵커": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "정착용 접착제": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "정착 길이": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-anchor.svg",
+    "caption": "Khoan cấy thép (nguyên lý) — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "철근 배근": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-formwork.svg",
+    "caption": "Bố trí cốt thép và cốp pha — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "철근 간격": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-formwork.svg",
+    "caption": "Bố trí cốt thép và cốp pha — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "철근 직경": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-formwork.svg",
+    "caption": "Bố trí cốt thép và cốp pha — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "거푸집": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-formwork.svg",
+    "caption": "Bố trí cốt thép và cốp pha — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "피복 두께": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/rebar-formwork.svg",
+    "caption": "Bố trí cốt thép và cốp pha — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "콘크리트 타설": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/concrete-pour.svg",
+    "caption": "Đổ và bảo dưỡng bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "콘크리트 양생": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/concrete-pour.svg",
+    "caption": "Đổ và bảo dưỡng bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "거푸집 해체": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/concrete-pour.svg",
+    "caption": "Đổ và bảo dưỡng bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "양생 기간": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/concrete-pour.svg",
+    "caption": "Đổ và bảo dưỡng bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "화학물질 침투": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "화학적 침식": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "황산에 의한 부식": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "침투 깊이": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "철근 부식": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "박락": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "박리": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "침투": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "부식": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-attack.svg",
+    "caption": "Xâm thực hóa học trong bê tông — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "방수층": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "보호 코팅": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "내산 코팅": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "에폭시 코팅": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "FRP 라이닝": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "내화학성": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "방수 공사": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/chemical-lining.svg",
+    "caption": "Lớp phủ bảo vệ kháng hóa chất — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "지수판": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/waterstop-joint.svg",
+    "caption": "Mối nối và băng cản nước — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "시공이음부": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/waterstop-joint.svg",
+    "caption": "Mối nối và băng cản nước — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "신구 콘크리트 접합부": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/waterstop-joint.svg",
+    "caption": "Mối nối và băng cản nước — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "콜드 조인트": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/waterstop-joint.svg",
+    "caption": "Mối nối và băng cản nước — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "접합부": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/waterstop-joint.svg",
+    "caption": "Mối nối và băng cản nước — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "누수 방지": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/waterstop-joint.svg",
+    "caption": "Mối nối và băng cản nước — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "균열": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/crack-repair.svg",
+    "caption": "Khảo sát và xử lý vết nứt — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "균열 보수": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/crack-repair.svg",
+    "caption": "Khảo sát và xử lý vết nứt — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "재누수": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/crack-repair.svg",
+    "caption": "Khảo sát và xử lý vết nứt — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "누수 발생": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/crack-repair.svg",
+    "caption": "Khảo sát và xử lý vết nứt — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "저장 용량 증대": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/storage-volume.svg",
+    "caption": "Dung tích tăng thêm và chiều cao dự phòng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "추가 확보 용량": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/storage-volume.svg",
+    "caption": "Dung tích tăng thêm và chiều cao dự phòng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "유효 수심": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/storage-volume.svg",
+    "caption": "Dung tích tăng thêm và chiều cao dự phòng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "여유고": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/storage-volume.svg",
+    "caption": "Dung tích tăng thêm và chiều cao dự phòng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "내부 유효면적": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/storage-volume.svg",
+    "caption": "Dung tích tăng thêm và chiều cao dự phòng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "만수위": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/storage-volume.svg",
+    "caption": "Dung tích tăng thêm và chiều cao dự phòng — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "상등액": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/oil-recovery.svg",
+    "caption": "Phân lớp bùn và thu hồi dầu — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "상부 오일층": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/oil-recovery.svg",
+    "caption": "Phân lớp bùn và thu hồi dầu — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "침전물층": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/oil-recovery.svg",
+    "caption": "Phân lớp bùn và thu hồi dầu — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "오일 회수 배관": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/oil-recovery.svg",
+    "caption": "Phân lớp bùn và thu hồi dầu — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "하부 드레인": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/oil-recovery.svg",
+    "caption": "Phân lớp bùn và thu hồi dầu — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "공사 순서": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/construction-sequence.svg",
+    "caption": "Trình tự khảo sát và thi công — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "단계별 시공": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/construction-sequence.svg",
+    "caption": "Trình tự khảo sát và thi công — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "시공 계획": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/construction-sequence.svg",
+    "caption": "Trình tự khảo sát và thi công — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "품질검사 및 수밀시험": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/construction-sequence.svg",
+    "caption": "Trình tự khảo sát và thi công — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
+  },
+  "검수 및 인수인계": {
+    "url": "https://raw.githubusercontent.com/ophelianguyenn-ai/nhi/main/pictures/lesson-20261202/construction-sequence.svg",
+    "caption": "Trình tự khảo sát và thi công — sơ đồ nguyên lý, không phải bản vẽ thi công",
+    "credit": "NHI · Minh họa kỹ thuật"
   }
 }
