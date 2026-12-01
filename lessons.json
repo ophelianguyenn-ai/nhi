@@ -42805,6 +42805,2596 @@
           ]
         ]
       ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-01",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · II · Nâng thành bể bê tông thêm 2 m",
+      "items": [
+        [
+          "nhi20261202_sludge_1_w1",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Vách hiện hữu",
+          "기존 벽체",
+          1,
+          [],
+          "Existing wall"
+        ],
+        [
+          "nhi20261202_sludge_1_w2",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Phá dỡ vách",
+          "벽체 철거",
+          1,
+          [],
+          "Wall demolition"
+        ],
+        [
+          "nhi20261202_sludge_1_w3",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Khoan tạo lỗ",
+          "천공",
+          1,
+          [],
+          "Drilling"
+        ],
+        [
+          "nhi20261202_sludge_1_w4",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Neo cấy cốt thép",
+          "철근 정착",
+          1,
+          [],
+          "Rebar anchorage"
+        ],
+        [
+          "nhi20261202_sludge_1_w5",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Cốt thép cấy sau",
+          "후시공 철근",
+          1,
+          [],
+          "Post-installed rebar"
+        ],
+        [
+          "nhi20261202_sludge_1_w6",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Đổ lại bê tông",
+          "콘크리트 재타설",
+          1,
+          [],
+          "Concrete recasting"
+        ],
+        [
+          "nhi20261202_sludge_1_w7",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Nâng cao thành bể",
+          "벽체 증고",
+          1,
+          [],
+          "Wall heightening"
+        ],
+        [
+          "nhi20261202_sludge_1_w8",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Thi công nối thêm",
+          "연장 시공",
+          1,
+          [],
+          "Extension work"
+        ],
+        [
+          "nhi20261202_sludge_1_w9",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Hóa chất thẩm thấu",
+          "화학물질 침투",
+          1,
+          [],
+          "Chemical penetration"
+        ],
+        [
+          "nhi20261202_sludge_1_w10",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Vị trí tiếp giáp",
+          "접합부",
+          1,
+          [],
+          "Joint / interface"
+        ],
+        [
+          "nhi20261202_sludge_1_w11",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Phát sinh rò rỉ",
+          "누수 발생",
+          1,
+          [],
+          "Leakage occurrence"
+        ],
+        [
+          "nhi20261202_sludge_1_w12",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Khả năng thẩm thấu",
+          "침투 가능성",
+          1,
+          [],
+          "Potential penetration"
+        ],
+        [
+          "nhi20261202_sludge_1_w13",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Nối cao trên vách hiện hữu",
+          "기존 벽체 연장 시공",
+          1,
+          [],
+          "Existing wall extension"
+        ],
+        [
+          "nhi20261202_sludge_1_w14",
+          "w",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Phá dỡ thành cũ và đổ vách mới",
+          "기존 벽체 철거 후 재시공",
+          1,
+          [],
+          "Demolition and reconstruction"
+        ],
+        [
+          "nhi20261202_sludge_1_s15",
+          "s",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Có lẽ phải phá bỏ thành bể hiện hữu, sau đó khoan cấy thép và đổ lại vách bê tông mới cao hơn.",
+          "기존 벽체를 철거한 후 콘크리트에 구멍을 뚫어 철근을 정착시키고, 기존보다 높은 벽체를 새로 타설해야 할 것 같습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_1_s16",
+          "s",
+          "II · Nâng thành bể bê tông thêm 2 m",
+          "Vách cũ đã bị hóa chất thấm vào, nên nếu tiếp tục xây nối cao lên thì có khả năng xảy ra thấm, rò rỉ tại vị trí tiếp giáp.",
+          "기존 벽체에는 이미 화학물질이 침투해 있어서 그 위에 벽체를 연장 시공하면 접합부에서 다시 누수가 발생할 가능성이 있습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-02",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.1 · Khảo sát hiện trạng",
+      "items": [
+        [
+          "nhi20261202_sludge_2_w1",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Khảo sát thực địa",
+          "현장 실사",
+          1,
+          [],
+          "Site inspection"
+        ],
+        [
+          "nhi20261202_sludge_2_w2",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Khảo sát hiện trạng",
+          "현황 조사",
+          1,
+          [],
+          "Condition survey"
+        ],
+        [
+          "nhi20261202_sludge_2_w3",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Đo đạc thực tế",
+          "실측",
+          1,
+          [],
+          "Field measurement"
+        ],
+        [
+          "nhi20261202_sludge_2_w4",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Kết cấu hiện hữu",
+          "기존 구조물",
+          1,
+          [],
+          "Existing structure"
+        ],
+        [
+          "nhi20261202_sludge_2_w5",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bê tông cốt thép",
+          "철근콘크리트",
+          1,
+          [],
+          "Reinforced concrete"
+        ],
+        [
+          "nhi20261202_sludge_2_w6",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Độ dày thành bể",
+          "벽체 두께",
+          1,
+          [],
+          "Wall thickness"
+        ],
+        [
+          "nhi20261202_sludge_2_w7",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bản bê tông đáy",
+          "바닥 슬래브",
+          1,
+          [],
+          "Base slab"
+        ],
+        [
+          "nhi20261202_sludge_2_w8",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Chiều sâu móng",
+          "기초 깊이",
+          1,
+          [],
+          "Foundation depth"
+        ],
+        [
+          "nhi20261202_sludge_2_w9",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bản vẽ hoàn công",
+          "준공도면",
+          1,
+          [],
+          "As-built drawing"
+        ],
+        [
+          "nhi20261202_sludge_2_w10",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bản vẽ kết cấu",
+          "구조도면",
+          1,
+          [],
+          "Structural drawing"
+        ],
+        [
+          "nhi20261202_sludge_2_w11",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bản vẽ bố trí cốt thép",
+          "배근도",
+          1,
+          [],
+          "Reinforcement drawing"
+        ],
+        [
+          "nhi20261202_sludge_2_w12",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Vết nứt",
+          "균열",
+          1,
+          [],
+          "Crack"
+        ],
+        [
+          "nhi20261202_sludge_2_w13",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bong tách lớp",
+          "박리",
+          1,
+          [],
+          "Delamination"
+        ],
+        [
+          "nhi20261202_sludge_2_w14",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Bong tróc bê tông",
+          "박락",
+          1,
+          [],
+          "Spalling"
+        ],
+        [
+          "nhi20261202_sludge_2_w15",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Lộ cốt thép",
+          "철근 노출",
+          1,
+          [],
+          "Exposed reinforcement"
+        ],
+        [
+          "nhi20261202_sludge_2_w16",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Ăn mòn cốt thép",
+          "철근 부식",
+          1,
+          [],
+          "Rebar corrosion"
+        ],
+        [
+          "nhi20261202_sludge_2_w17",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Xuống cấp",
+          "노후화",
+          1,
+          [],
+          "Deterioration"
+        ],
+        [
+          "nhi20261202_sludge_2_w18",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Suy thoái vật liệu",
+          "열화",
+          1,
+          [],
+          "Material degradation"
+        ],
+        [
+          "nhi20261202_sludge_2_w19",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Cường độ chịu nén",
+          "압축강도",
+          1,
+          [],
+          "Compressive strength"
+        ],
+        [
+          "nhi20261202_sludge_2_w20",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Kiểm tra không phá hủy",
+          "비파괴 검사",
+          1,
+          [],
+          "Non-destructive testing"
+        ],
+        [
+          "nhi20261202_sludge_2_w21",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Dò tìm cốt thép",
+          "철근 탐사",
+          1,
+          [],
+          "Rebar scanning"
+        ],
+        [
+          "nhi20261202_sludge_2_w22",
+          "w",
+          "III.1 · Khảo sát hiện trạng",
+          "Đánh giá an toàn kết cấu",
+          "구조 안전성 평가",
+          1,
+          [],
+          "Structural safety assessment"
+        ],
+        [
+          "nhi20261202_sludge_2_s23",
+          "s",
+          "III.1 · Khảo sát hiện trạng",
+          "Trước hết cần kiểm tra độ dày vách hiện hữu và tình trạng bố trí cốt thép.",
+          "기존 벽체의 두께와 철근 배근 상태를 먼저 확인해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_2_s24",
+          "s",
+          "III.1 · Khảo sát hiện trạng",
+          "Chỉ nhìn bên ngoài thì khó xác định chính xác tình trạng ăn mòn của cốt thép bên trong.",
+          "외관만 봐서는 내부 철근의 부식 상태를 정확히 판단하기 어렵습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_2_s25",
+          "s",
+          "III.1 · Khảo sát hiện trạng",
+          "Nếu có bản vẽ kết cấu và bản vẽ hoàn công thì việc kiểm tra sẽ thuận lợi hơn nhiều.",
+          "기존 구조도면과 준공도면이 있으면 검토하기가 훨씬 수월합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_2_s26",
+          "s",
+          "III.1 · Khảo sát hiện trạng",
+          "Cần kiểm tra hóa chất đã thẩm thấu vào bên trong bê tông đến mức độ nào.",
+          "콘크리트 내부까지 화학물질이 얼마나 침투했는지 확인할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_2_s27",
+          "s",
+          "III.1 · Khảo sát hiện trạng",
+          "Anh có thể xem xét liệu có thể tận dụng vách hiện hữu mà không phải phá dỡ hay không?",
+          "기존 벽체를 철거하지 않고 활용할 수 있는지 검토해 주시겠습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_2_s28",
+          "s",
+          "III.1 · Khảo sát hiện trạng",
+          "Có thể kiểm tra cường độ bê tông và tình trạng cốt thép hiện hữu bằng phương pháp nào?",
+          "기존 콘크리트의 강도와 철근 상태는 어떤 방법으로 확인할 수 있습니까?",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-03",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.2 · Khả năng chịu lực",
+      "items": [
+        [
+          "nhi20261202_sludge_3_w1",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Tải trọng",
+          "하중",
+          1,
+          [],
+          "Load"
+        ],
+        [
+          "nhi20261202_sludge_3_w2",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Tải trọng thiết kế",
+          "설계하중",
+          1,
+          [],
+          "Design load"
+        ],
+        [
+          "nhi20261202_sludge_3_w3",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Áp lực nước",
+          "수압",
+          1,
+          [],
+          "Water pressure"
+        ],
+        [
+          "nhi20261202_sludge_3_w4",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Áp suất thủy tĩnh",
+          "정수압",
+          1,
+          [],
+          "Hydrostatic pressure"
+        ],
+        [
+          "nhi20261202_sludge_3_w5",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Áp lực ngang",
+          "측압",
+          1,
+          [],
+          "Lateral pressure"
+        ],
+        [
+          "nhi20261202_sludge_3_w6",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Áp lực bên trong",
+          "내압",
+          1,
+          [],
+          "Internal pressure"
+        ],
+        [
+          "nhi20261202_sludge_3_w7",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Áp lực đất",
+          "토압",
+          1,
+          [],
+          "Earth pressure"
+        ],
+        [
+          "nhi20261202_sludge_3_w8",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Khả năng chịu tải",
+          "지지력",
+          1,
+          [],
+          "Bearing capacity"
+        ],
+        [
+          "nhi20261202_sludge_3_w9",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Tải trọng cho phép",
+          "허용하중",
+          1,
+          [],
+          "Allowable load"
+        ],
+        [
+          "nhi20261202_sludge_3_w10",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Tính toán kết cấu",
+          "구조계산",
+          1,
+          [],
+          "Structural calculation"
+        ],
+        [
+          "nhi20261202_sludge_3_w11",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Ứng suất",
+          "응력",
+          1,
+          [],
+          "Stress"
+        ],
+        [
+          "nhi20261202_sludge_3_w12",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Mô men uốn",
+          "휨모멘트",
+          1,
+          [],
+          "Bending moment"
+        ],
+        [
+          "nhi20261202_sludge_3_w13",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Lực cắt",
+          "전단력",
+          1,
+          [],
+          "Shear force"
+        ],
+        [
+          "nhi20261202_sludge_3_w14",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Lật kết cấu",
+          "전도",
+          1,
+          [],
+          "Overturning"
+        ],
+        [
+          "nhi20261202_sludge_3_w15",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Lún không đều",
+          "부등침하",
+          1,
+          [],
+          "Differential settlement"
+        ],
+        [
+          "nhi20261202_sludge_3_w16",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Lún nền đất",
+          "지반 침하",
+          1,
+          [],
+          "Ground settlement"
+        ],
+        [
+          "nhi20261202_sludge_3_w17",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Gia cường kết cấu",
+          "구조 보강",
+          1,
+          [],
+          "Structural strengthening"
+        ],
+        [
+          "nhi20261202_sludge_3_w18",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Cột gia cường",
+          "보강기둥",
+          1,
+          [],
+          "Strengthening column"
+        ],
+        [
+          "nhi20261202_sludge_3_w19",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Vách gia cường",
+          "보강벽",
+          1,
+          [],
+          "Strengthening wall"
+        ],
+        [
+          "nhi20261202_sludge_3_w20",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Hệ số an toàn",
+          "안전율",
+          1,
+          [],
+          "Safety factor"
+        ],
+        [
+          "nhi20261202_sludge_3_w21",
+          "w",
+          "III.2 · Khả năng chịu lực",
+          "Mức chứa tối đa",
+          "최대 저장 수위",
+          1,
+          [],
+          "Maximum storage level"
+        ],
+        [
+          "nhi20261202_sludge_3_s22",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Nếu nâng thành bể thêm 2 m thì áp lực ngang do bùn bên trong sẽ tăng lên.",
+          "벽체 높이를 2미터 높이면 내부 슬러지에 의한 측압이 증가합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s23",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Cần tính toán kết cấu để xác định móng hiện hữu có chịu được tải trọng tăng thêm hay không.",
+          "기존 기초가 추가 하중을 견딜 수 있는지 구조계산이 필요합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s24",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Không chỉ nâng vách mà còn phải xem xét độ an toàn của kết cấu đáy và móng.",
+          "벽체만 높이는 것이 아니라 바닥 구조와 기초의 안전성도 함께 검토해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s25",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Nếu cần thiết thì phải tăng độ dày vách hoặc lắp đặt kết cấu gia cường bổ sung.",
+          "필요한 경우 벽체 두께를 늘리거나 추가 보강 구조물을 설치해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s26",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Với kết cấu hiện tại, có thể nâng thành bể thêm 2 m không?",
+          "현재 구조에서 벽체를 2미터 더 높이는 것이 가능한가요?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s27",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Khi chứa bùn đến mức tối đa thì kết cấu có đảm bảo an toàn không?",
+          "슬러지를 최대 수위까지 채웠을 때도 구조적으로 안전합니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s28",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Có thể giữ nguyên móng hiện hữu hay cần gia cường riêng?",
+          "기존 기초를 그대로 사용할 수 있습니까, 아니면 별도의 보강이 필요합니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_3_s29",
+          "s",
+          "III.2 · Khả năng chịu lực",
+          "Anh có thể cung cấp kèm hồ sơ tính toán kết cấu không?",
+          "구조계산서도 함께 제출해 주실 수 있습니까?",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-04",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.3 · Phá dỡ, khoan cấy thép",
+      "items": [
+        [
+          "nhi20261202_sludge_4_w1",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Phạm vi phá dỡ",
+          "철거 범위",
+          1,
+          [],
+          "Demolition scope"
+        ],
+        [
+          "nhi20261202_sludge_4_w2",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Phá dỡ một phần",
+          "부분 철거",
+          1,
+          [],
+          "Partial demolition"
+        ],
+        [
+          "nhi20261202_sludge_4_w3",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Phá dỡ toàn bộ",
+          "전면 철거",
+          1,
+          [],
+          "Complete demolition"
+        ],
+        [
+          "nhi20261202_sludge_4_w4",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Cắt bê tông",
+          "콘크리트 절단",
+          1,
+          [],
+          "Concrete cutting"
+        ],
+        [
+          "nhi20261202_sludge_4_w5",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Đục bê tông",
+          "치핑",
+          1,
+          [],
+          "Concrete chipping"
+        ],
+        [
+          "nhi20261202_sludge_4_w6",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Công tác khoan",
+          "천공 작업",
+          1,
+          [],
+          "Drilling work"
+        ],
+        [
+          "nhi20261202_sludge_4_w7",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Chiều sâu lỗ khoan",
+          "천공 깊이",
+          1,
+          [],
+          "Drilling depth"
+        ],
+        [
+          "nhi20261202_sludge_4_w8",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Neo hóa chất",
+          "케미컬 앵커",
+          1,
+          [],
+          "Chemical anchor"
+        ],
+        [
+          "nhi20261202_sludge_4_w9",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Keo cấy thép",
+          "정착용 접착제",
+          1,
+          [],
+          "Anchoring adhesive"
+        ],
+        [
+          "nhi20261202_sludge_4_w10",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Đường kính cốt thép",
+          "철근 직경",
+          1,
+          [],
+          "Rebar diameter"
+        ],
+        [
+          "nhi20261202_sludge_4_w11",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Khoảng cách cốt thép",
+          "철근 간격",
+          1,
+          [],
+          "Rebar spacing"
+        ],
+        [
+          "nhi20261202_sludge_4_w12",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Chiều dài neo",
+          "정착 길이",
+          1,
+          [],
+          "Anchorage length"
+        ],
+        [
+          "nhi20261202_sludge_4_w13",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Nối cốt thép",
+          "철근 이음",
+          1,
+          [],
+          "Rebar splice"
+        ],
+        [
+          "nhi20261202_sludge_4_w14",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Nối chồng cốt thép",
+          "겹침이음",
+          1,
+          [],
+          "Lap splice"
+        ],
+        [
+          "nhi20261202_sludge_4_w15",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Bố trí cốt thép",
+          "철근 배근",
+          1,
+          [],
+          "Reinforcement arrangement"
+        ],
+        [
+          "nhi20261202_sludge_4_w16",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Chiều dày lớp bê tông bảo vệ",
+          "피복 두께",
+          1,
+          [],
+          "Concrete cover"
+        ],
+        [
+          "nhi20261202_sludge_4_w17",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Thử kéo nhổ",
+          "인발시험",
+          1,
+          [],
+          "Pull-out test"
+        ],
+        [
+          "nhi20261202_sludge_4_w18",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Cốp pha",
+          "거푸집",
+          1,
+          [],
+          "Formwork"
+        ],
+        [
+          "nhi20261202_sludge_4_w19",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Đổ bê tông",
+          "콘크리트 타설",
+          1,
+          [],
+          "Concrete casting"
+        ],
+        [
+          "nhi20261202_sludge_4_w20",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Bảo dưỡng bê tông",
+          "콘크리트 양생",
+          1,
+          [],
+          "Concrete curing"
+        ],
+        [
+          "nhi20261202_sludge_4_w21",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Tháo dỡ cốp pha",
+          "거푸집 해체",
+          1,
+          [],
+          "Formwork removal"
+        ],
+        [
+          "nhi20261202_sludge_4_w22",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Bê tông phế thải",
+          "폐콘크리트",
+          1,
+          [],
+          "Waste concrete"
+        ],
+        [
+          "nhi20261202_sludge_4_w23",
+          "w",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Xử lý phế thải xây dựng",
+          "건설폐기물 처리",
+          1,
+          [],
+          "Construction waste disposal"
+        ],
+        [
+          "nhi20261202_sludge_4_s24",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Chúng tôi đang xem xét phương pháp phá bỏ vách hiện hữu, cấy thép vào bản đáy rồi thi công vách mới.",
+          "기존 벽체를 철거하고 바닥 슬래브에 철근을 정착시킨 후 새로운 벽체를 시공하는 방법을 검토하고 있습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s25",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Cần kiểm tra xem có thể tận dụng tối đa cốt thép hiện hữu hay không.",
+          "기존 철근을 최대한 살릴 수 있는지 확인해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s26",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Chiều sâu khoan và khoảng cách cốt thép phải được xác định theo kết quả tính toán kết cấu.",
+          "천공 깊이와 철근 간격은 구조계산 결과에 따라 결정해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s27",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Có thể cần thực hiện thử nghiệm kéo nhổ để kiểm tra tình trạng neo cấy thép.",
+          "철근 정착 상태를 확인하기 위해 인발시험이 필요할 수 있습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s28",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Phải phá dỡ toàn bộ thành bể hay chỉ cần phá dỡ phần bị hư hỏng?",
+          "벽체 전체를 철거해야 합니까, 아니면 손상된 부분만 철거해도 됩니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s29",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Trong quá trình phá dỡ có khả năng làm hư hỏng bản bê tông đáy hiện hữu không?",
+          "철거 과정에서 기존 바닥 슬래브가 손상될 가능성은 없습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s30",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Dự kiến sẽ sử dụng loại keo neo cấy thép nào?",
+          "어떤 종류의 케미컬 앵커를 사용할 예정입니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_4_s31",
+          "s",
+          "III.3 · Phá dỡ, khoan cấy thép",
+          "Chất lượng và độ an toàn của vị trí cấy thép được kiểm chứng như thế nào?",
+          "철근 정착부의 품질과 안전성은 어떻게 검증합니까?",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-05",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.4 · Chống thấm, kháng hóa chất",
+      "items": [
+        [
+          "nhi20261202_sludge_5_w1",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Thi công chống thấm",
+          "방수 공사",
+          1,
+          [],
+          "Waterproofing work"
+        ],
+        [
+          "nhi20261202_sludge_5_w2",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Khả năng kháng axit",
+          "내산성",
+          1,
+          [],
+          "Acid resistance"
+        ],
+        [
+          "nhi20261202_sludge_5_w3",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Khả năng kháng hóa chất",
+          "내화학성",
+          1,
+          [],
+          "Chemical resistance"
+        ],
+        [
+          "nhi20261202_sludge_5_w4",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Xâm thực hóa học",
+          "화학적 침식",
+          1,
+          [],
+          "Chemical attack"
+        ],
+        [
+          "nhi20261202_sludge_5_w5",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Ăn mòn do axit sulfuric",
+          "황산에 의한 부식",
+          1,
+          [],
+          "Sulfuric acid corrosion"
+        ],
+        [
+          "nhi20261202_sludge_5_w6",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Chiều sâu thẩm thấu",
+          "침투 깊이",
+          1,
+          [],
+          "Penetration depth"
+        ],
+        [
+          "nhi20261202_sludge_5_w7",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Rò rỉ chất lỏng",
+          "액체 누출",
+          1,
+          [],
+          "Liquid leakage"
+        ],
+        [
+          "nhi20261202_sludge_5_w8",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Ngăn ngừa rò rỉ",
+          "누수 방지",
+          1,
+          [],
+          "Leakage prevention"
+        ],
+        [
+          "nhi20261202_sludge_5_w9",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Lớp chống thấm",
+          "방수층",
+          1,
+          [],
+          "Waterproofing layer"
+        ],
+        [
+          "nhi20261202_sludge_5_w10",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Lớp phủ bảo vệ",
+          "보호 코팅",
+          1,
+          [],
+          "Protective coating"
+        ],
+        [
+          "nhi20261202_sludge_5_w11",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Lớp phủ kháng axit",
+          "내산 코팅",
+          1,
+          [],
+          "Acid-resistant coating"
+        ],
+        [
+          "nhi20261202_sludge_5_w12",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Lớp phủ epoxy",
+          "에폭시 코팅",
+          1,
+          [],
+          "Epoxy coating"
+        ],
+        [
+          "nhi20261202_sludge_5_w13",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Lớp lót composite sợi thủy tinh",
+          "FRP 라이닝",
+          1,
+          [],
+          "FRP lining"
+        ],
+        [
+          "nhi20261202_sludge_5_w14",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Xử lý bề mặt",
+          "표면 처리",
+          1,
+          [],
+          "Surface preparation"
+        ],
+        [
+          "nhi20261202_sludge_5_w15",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Chuẩn bị bề mặt nền",
+          "바탕면 정리",
+          1,
+          [],
+          "Substrate preparation"
+        ],
+        [
+          "nhi20261202_sludge_5_w16",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Cường độ bám dính",
+          "부착강도",
+          1,
+          [],
+          "Adhesion strength"
+        ],
+        [
+          "nhi20261202_sludge_5_w17",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Sửa chữa vết nứt",
+          "균열 보수",
+          1,
+          [],
+          "Crack repair"
+        ],
+        [
+          "nhi20261202_sludge_5_w18",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Mạch ngừng thi công",
+          "시공이음부",
+          1,
+          [],
+          "Construction joint"
+        ],
+        [
+          "nhi20261202_sludge_5_w19",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Mối tiếp giáp bê tông cũ – mới",
+          "신구 콘크리트 접합부",
+          1,
+          [],
+          "Old-new concrete interface"
+        ],
+        [
+          "nhi20261202_sludge_5_w20",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Mạch lạnh",
+          "콜드 조인트",
+          1,
+          [],
+          "Cold joint"
+        ],
+        [
+          "nhi20261202_sludge_5_w21",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Băng cản nước",
+          "지수판",
+          1,
+          [],
+          "Waterstop"
+        ],
+        [
+          "nhi20261202_sludge_5_w22",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Độ kín nước",
+          "수밀성",
+          1,
+          [],
+          "Watertightness"
+        ],
+        [
+          "nhi20261202_sludge_5_w23",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Thử độ kín nước",
+          "수밀시험",
+          1,
+          [],
+          "Watertightness test"
+        ],
+        [
+          "nhi20261202_sludge_5_w24",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Thử ngâm, chứa nước",
+          "담수시험",
+          1,
+          [],
+          "Water filling test"
+        ],
+        [
+          "nhi20261202_sludge_5_w25",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Tái phát rò rỉ",
+          "재누수",
+          1,
+          [],
+          "Recurrent leakage"
+        ],
+        [
+          "nhi20261202_sludge_5_w26",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Chất lỏng thẩm thấu vào bên trong vật liệu",
+          "침투",
+          1,
+          [],
+          "Penetration"
+        ],
+        [
+          "nhi20261202_sludge_5_w27",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Chất lỏng thấm, rò rỉ ra ngoài",
+          "누수",
+          1,
+          [],
+          "Leakage"
+        ],
+        [
+          "nhi20261202_sludge_5_w28",
+          "w",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Vật liệu bị ăn mòn, suy giảm do tác động hóa học hoặc điện hóa",
+          "부식",
+          1,
+          [],
+          "Corrosion"
+        ],
+        [
+          "nhi20261202_sludge_5_s29",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Vách cũ đã thấm hóa chất.",
+          "기존 벽체에 화학물질이 이미 침투했습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s30",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Hóa chất đã thẩm thấu vào bê tông hiện hữu nên có khả năng làm suy giảm độ bám dính với bê tông mới.",
+          "기존 콘크리트에 이미 화학물질이 침투해 있어 새 콘크리트와의 부착력이 저하될 가능성이 있습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s31",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Vị trí đáng lo ngại nhất là mối tiếp giáp giữa thành bể cũ và thành bể mới.",
+          "가장 우려되는 부분은 기존 벽체와 새 벽체의 접합부입니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s32",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Không phải vật liệu chống thấm thông thường, mà cần vật liệu kháng hóa chất có thể chịu được bùn và thành phần axit.",
+          "일반적인 방수재가 아니라 슬러지와 산 성분에 견딜 수 있는 내화학성 자재가 필요합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s33",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Ngay cả khi phá bỏ thành cũ thì vẫn cần biện pháp chống thấm tại mối tiếp giáp giữa đáy và vách mới.",
+          "기존 벽체를 철거하더라도 바닥과 새 벽체의 접합부에 대한 방수 대책이 필요합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s34",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Cần kiểm tra lớp phủ có bị bong tách khi tiếp xúc với bùn trong thời gian dài hay không.",
+          "장기간 슬러지에 노출되어도 코팅층이 박리되지 않는지 확인해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s35",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Sau khi thi công hoàn thành có dự định thử độ kín nước không?",
+          "시공 완료 후 수밀시험을 실시할 예정입니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s36",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Khả năng kháng axit và kháng dầu của vật liệu chống thấm mà anh đề xuất ở mức nào?",
+          "제안하신 방수재의 내산성과 내유성은 어느 정도입니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s37",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Có thể sử dụng trong điều kiện pH và nhiệt độ thực tế của bùn không?",
+          "실제 슬러지의 pH와 온도 조건에서도 사용할 수 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_5_s38",
+          "s",
+          "III.4 · Chống thấm, kháng hóa chất",
+          "Anh có thể cung cấp tài liệu kỹ thuật và kết quả thử nghiệm khả năng kháng hóa chất của vật liệu không?",
+          "자재의 기술자료와 내화학성 시험자료를 제공해 주실 수 있습니까?",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-06",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.5 · Dung tích chứa bùn",
+      "items": [
+        [
+          "nhi20261202_sludge_6_w1",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Tăng dung tích chứa",
+          "저장 용량 증대",
+          1,
+          [],
+          "Storage capacity increase"
+        ],
+        [
+          "nhi20261202_sludge_6_w2",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Dung tích tăng thêm",
+          "추가 확보 용량",
+          1,
+          [],
+          "Additional capacity"
+        ],
+        [
+          "nhi20261202_sludge_6_w3",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Diện tích hữu dụng bên trong",
+          "내부 유효면적",
+          1,
+          [],
+          "Effective internal area"
+        ],
+        [
+          "nhi20261202_sludge_6_w4",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Chiều sâu chứa hữu dụng",
+          "유효 수심",
+          1,
+          [],
+          "Effective liquid depth"
+        ],
+        [
+          "nhi20261202_sludge_6_w5",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Chiều cao an toàn chống tràn",
+          "여유고",
+          1,
+          [],
+          "Freeboard"
+        ],
+        [
+          "nhi20261202_sludge_6_w6",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Mực nước đầy",
+          "만수위",
+          1,
+          [],
+          "Full water level"
+        ],
+        [
+          "nhi20261202_sludge_6_w7",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Ngăn ngừa tràn",
+          "넘침 방지",
+          1,
+          [],
+          "Overflow prevention"
+        ],
+        [
+          "nhi20261202_sludge_6_w8",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Lượng bùn phát sinh",
+          "슬러지 발생량",
+          1,
+          [],
+          "Sludge generation quantity"
+        ],
+        [
+          "nhi20261202_sludge_6_w9",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Số ngày có thể lưu chứa",
+          "저장 가능 일수",
+          1,
+          [],
+          "Storage duration"
+        ],
+        [
+          "nhi20261202_sludge_6_w10",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Đảm bảo không gian lắng",
+          "침전 공간 확보",
+          1,
+          [],
+          "Settling space provision"
+        ],
+        [
+          "nhi20261202_sludge_6_w11",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Lượng phát sinh hàng tháng",
+          "월간 발생량",
+          1,
+          [],
+          "Monthly generation quantity"
+        ],
+        [
+          "nhi20261202_sludge_6_w12",
+          "w",
+          "III.5 · Dung tích chứa bùn",
+          "Dung tích lưu chứa dự phòng",
+          "비상 저장 용량",
+          1,
+          [],
+          "Emergency storage capacity"
+        ],
+        [
+          "nhi20261202_sludge_6_s13",
+          "s",
+          "III.5 · Dung tích chứa bùn",
+          "Nếu nâng thành bể thêm 2 m thì có thể tăng thêm bao nhiêu mét khối dung tích chứa?",
+          "벽체를 2미터 높이면 추가로 몇 세제곱미터의 저장 용량을 확보할 수 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_6_s14",
+          "s",
+          "III.5 · Dung tích chứa bùn",
+          "Sau khi trừ chiều cao dự phòng chống tràn thì dung tích sử dụng thực tế là bao nhiêu?",
+          "넘침 방지를 위한 여유고를 제외하면 실제 사용 가능한 용량은 얼마입니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_6_s15",
+          "s",
+          "III.5 · Dung tích chứa bùn",
+          "Chúng tôi muốn lưu chứa bùn trong thời gian dài để quá trình lắng tự nhiên diễn ra đầy đủ.",
+          "슬러지를 장기간 보관하여 자연 침전이 충분히 이루어지도록 하려고 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_6_s16",
+          "s",
+          "III.5 · Dung tích chứa bùn",
+          "Mở rộng dung tích bể hiện hữu có kinh tế hơn xây dựng bể mới không?",
+          "기존 저장조의 용량을 확대하는 것이 신규 저장조를 건설하는 것보다 경제적입니까?",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-07",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.6 · Đường ống, máy bơm và thu hồi dầu",
+      "items": [
+        [
+          "nhi20261202_sludge_7_w1",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Đường ống cấp vào",
+          "유입 배관",
+          1,
+          [],
+          "Inlet pipe"
+        ],
+        [
+          "nhi20261202_sludge_7_w2",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Đường ống xả ra",
+          "배출 배관",
+          1,
+          [],
+          "Discharge pipe"
+        ],
+        [
+          "nhi20261202_sludge_7_w3",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Cửa hút",
+          "흡입구",
+          1,
+          [],
+          "Suction inlet"
+        ],
+        [
+          "nhi20261202_sludge_7_w4",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Cửa xả",
+          "배출구",
+          1,
+          [],
+          "Discharge outlet"
+        ],
+        [
+          "nhi20261202_sludge_7_w5",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Đường xả đáy",
+          "하부 드레인",
+          1,
+          [],
+          "Bottom drain"
+        ],
+        [
+          "nhi20261202_sludge_7_w6",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Lớp chất lỏng phía trên sau lắng",
+          "상등액",
+          1,
+          [],
+          "Supernatant"
+        ],
+        [
+          "nhi20261202_sludge_7_w7",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Lớp dầu phía trên",
+          "상부 오일층",
+          1,
+          [],
+          "Upper oil layer"
+        ],
+        [
+          "nhi20261202_sludge_7_w8",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Lớp cặn lắng",
+          "침전물층",
+          1,
+          [],
+          "Sediment layer"
+        ],
+        [
+          "nhi20261202_sludge_7_w9",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Đường ống thu hồi dầu",
+          "오일 회수 배관",
+          1,
+          [],
+          "Oil recovery pipeline"
+        ],
+        [
+          "nhi20261202_sludge_7_w10",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Bơm di động",
+          "이동식 펌프",
+          1,
+          [],
+          "Portable pump"
+        ],
+        [
+          "nhi20261202_sludge_7_w11",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Cột áp bơm",
+          "펌프 양정",
+          1,
+          [],
+          "Pump head"
+        ],
+        [
+          "nhi20261202_sludge_7_w12",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Áp suất đầu đẩy",
+          "토출 압력",
+          1,
+          [],
+          "Discharge pressure"
+        ],
+        [
+          "nhi20261202_sludge_7_w13",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Vị trí đường ống xuyên vách",
+          "관통부",
+          1,
+          [],
+          "Penetration"
+        ],
+        [
+          "nhi20261202_sludge_7_w14",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Cảm biến mức",
+          "레벨 센서",
+          1,
+          [],
+          "Level sensor"
+        ],
+        [
+          "nhi20261202_sludge_7_w15",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Thiết bị đo mức",
+          "수위계",
+          1,
+          [],
+          "Level gauge"
+        ],
+        [
+          "nhi20261202_sludge_7_w16",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Thiết bị gia nhiệt",
+          "가열 설비",
+          1,
+          [],
+          "Heating equipment"
+        ],
+        [
+          "nhi20261202_sludge_7_w17",
+          "w",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Bố trí lại đường ống",
+          "배관 재배치",
+          1,
+          [],
+          "Pipeline relocation"
+        ],
+        [
+          "nhi20261202_sludge_7_s18",
+          "s",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Nếu nâng thành bể thì có cần thay đổi vị trí đường ống cấp vào và xả ra không?",
+          "벽체를 높이면 기존 유입 배관과 배출 배관의 위치도 변경해야 합니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_7_s19",
+          "s",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Với cột áp của máy bơm hiện tại, có thể vận chuyển bùn lên bể đã được nâng cao không?",
+          "기존 펌프의 양정으로 높아진 저장조까지 슬러지를 이송할 수 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_7_s20",
+          "s",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Vui lòng xem xét kết cấu có thể thu hồi riêng lớp dầu đã phân tách ở phía trên.",
+          "상부에 분리된 오일만 선택적으로 회수할 수 있는 구조를 검토해 주세요.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_7_s21",
+          "s",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Cần xử lý chống thấm tại các vị trí đường ống xuyên vách để tránh rò rỉ.",
+          "배관 관통부에서 누출이 발생하지 않도록 방수 처리가 필요합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_7_s22",
+          "s",
+          "III.6 · Đường ống, máy bơm và thu hồi dầu",
+          "Cần xem xét cả phương pháp vệ sinh để có thể dễ dàng loại bỏ bùn tích tụ dưới đáy.",
+          "바닥에 쌓인 슬러지를 쉽게 제거할 수 있도록 청소 방법도 고려해야 합니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-08",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.7 · Biện pháp thi công và an toàn",
+      "items": [
+        [
+          "nhi20261202_sludge_8_w1",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Kế hoạch thi công",
+          "시공 계획",
+          1,
+          [],
+          "Construction plan"
+        ],
+        [
+          "nhi20261202_sludge_8_w2",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Trình tự thi công",
+          "공사 순서",
+          1,
+          [],
+          "Construction sequence"
+        ],
+        [
+          "nhi20261202_sludge_8_w3",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Thi công theo từng giai đoạn",
+          "단계별 시공",
+          1,
+          [],
+          "Phased construction"
+        ],
+        [
+          "nhi20261202_sludge_8_w4",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Hệ thống lưu chứa tạm thời",
+          "임시 저장시설",
+          1,
+          [],
+          "Temporary storage facility"
+        ],
+        [
+          "nhi20261202_sludge_8_w5",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Đường ống chuyển hướng",
+          "우회 배관",
+          1,
+          [],
+          "Bypass pipeline"
+        ],
+        [
+          "nhi20261202_sludge_8_w6",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Loại bỏ chất tồn dư",
+          "잔류물 제거",
+          1,
+          [],
+          "Residue removal"
+        ],
+        [
+          "nhi20261202_sludge_8_w7",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Vệ sinh bên trong",
+          "내부 세척",
+          1,
+          [],
+          "Internal cleaning"
+        ],
+        [
+          "nhi20261202_sludge_8_w8",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Dừng sản xuất",
+          "생산 중단",
+          1,
+          [],
+          "Production shutdown"
+        ],
+        [
+          "nhi20261202_sludge_8_w9",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Thời gian ngừng vận hành",
+          "가동 중단 시간",
+          1,
+          [],
+          "Downtime"
+        ],
+        [
+          "nhi20261202_sludge_8_w10",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Gián đoạn sản xuất",
+          "생산 차질",
+          1,
+          [],
+          "Production disruption"
+        ],
+        [
+          "nhi20261202_sludge_8_w11",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Khu vực kiểm soát an toàn",
+          "안전 통제구역",
+          1,
+          [],
+          "Safety-controlled area"
+        ],
+        [
+          "nhi20261202_sludge_8_w12",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Làm việc trong không gian hạn chế",
+          "밀폐공간 작업",
+          1,
+          [],
+          "Confined space work"
+        ],
+        [
+          "nhi20261202_sludge_8_w13",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Giấy phép làm việc",
+          "작업허가서",
+          1,
+          [],
+          "Work permit"
+        ],
+        [
+          "nhi20261202_sludge_8_w14",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Đo khí độc hại",
+          "유해가스 측정",
+          1,
+          [],
+          "Hazardous gas monitoring"
+        ],
+        [
+          "nhi20261202_sludge_8_w15",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Hóa chất tồn dư",
+          "잔류 화학물질",
+          1,
+          [],
+          "Residual chemicals"
+        ],
+        [
+          "nhi20261202_sludge_8_w16",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Phòng chống ngã cao",
+          "추락 방지",
+          1,
+          [],
+          "Fall prevention"
+        ],
+        [
+          "nhi20261202_sludge_8_w17",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Lan can an toàn",
+          "안전난간",
+          1,
+          [],
+          "Safety railing"
+        ],
+        [
+          "nhi20261202_sludge_8_w18",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Lối đi kiểm tra",
+          "점검용 통로",
+          1,
+          [],
+          "Inspection walkway"
+        ],
+        [
+          "nhi20261202_sludge_8_w19",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Thời gian bảo dưỡng bê tông",
+          "양생 기간",
+          1,
+          [],
+          "Curing period"
+        ],
+        [
+          "nhi20261202_sludge_8_w20",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Chạy thử",
+          "시운전",
+          1,
+          [],
+          "Trial operation"
+        ],
+        [
+          "nhi20261202_sludge_8_w21",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Khảo sát và đánh giá kết cấu",
+          "현장 실사 및 구조 검토",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w22",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Chuyển bùn và loại bỏ chất tồn dư",
+          "슬러지 이송 및 잔류물 제거",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w23",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Phá dỡ thành bể cũ",
+          "기존 벽체 철거",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w24",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Neo cấy thép và gia cường",
+          "철근 정착 및 구조 보강",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w25",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Lắp cốp pha và đổ bê tông",
+          "거푸집 설치 및 콘크리트 타설",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w26",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Chống thấm và phủ kháng hóa chất",
+          "방수 및 내화학성 코팅",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w27",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Kiểm tra chất lượng và độ kín",
+          "품질검사 및 수밀시험",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_w28",
+          "w",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Nghiệm thu và bàn giao",
+          "검수 및 인수인계",
+          1,
+          [],
+          ""
+        ],
+        [
+          "nhi20261202_sludge_8_s29",
+          "s",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Trước khi thi công cần chuyển toàn bộ bùn bên trong bể sang vị trí khác.",
+          "공사에 들어가기 전에 저장조 내부의 슬러지를 모두 다른 곳으로 이송해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_8_s30",
+          "s",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Để không ảnh hưởng đến sản xuất, có thể thi công lần lượt từng khu vực bể không?",
+          "생산에 차질이 없도록 저장조를 한 구역씩 순차적으로 시공할 수 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_8_s31",
+          "s",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Trong thời gian thi công, bùn phát sinh sẽ được lưu chứa tạm thời ở đâu?",
+          "공사 기간 동안 발생하는 슬러지는 어디에 임시로 보관할 예정입니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_8_s32",
+          "s",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Không được đưa bùn vào trước khi hoàn tất bảo dưỡng bê tông và quá trình đóng rắn của lớp phủ.",
+          "콘크리트 양생과 코팅 경화가 완료되기 전에는 슬러지를 투입하면 안 됩니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_8_s33",
+          "s",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Khi thành bể được nâng cao thì cần có lan can an toàn và lối đi để công nhân tiếp cận, kiểm tra.",
+          "벽체가 높아지면 작업자의 접근과 점검을 위한 안전난간 및 통로도 필요합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_8_s34",
+          "s",
+          "III.7 · Biện pháp thi công và an toàn",
+          "Công việc bên trong bể phải được tiến hành sau khi kiểm tra nguy cơ từ hóa chất tồn dư và không gian hạn chế.",
+          "저장조 내부 작업은 잔류 화학물질과 밀폐공간 위험을 확인한 후 진행해야 합니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-09",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · III.8 · Báo giá, tiến độ và bảo hành",
+      "items": [
+        [
+          "nhi20261202_sludge_9_w1",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Báo giá sơ bộ",
+          "개략 견적",
+          1,
+          [],
+          "Preliminary quotation"
+        ],
+        [
+          "nhi20261202_sludge_9_w2",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Báo giá chi tiết",
+          "상세 견적서",
+          1,
+          [],
+          "Detailed quotation"
+        ],
+        [
+          "nhi20261202_sludge_9_w3",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Tính toán chi phí thi công",
+          "공사비 산출",
+          1,
+          [],
+          "Construction cost estimation"
+        ],
+        [
+          "nhi20261202_sludge_9_w4",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Bảng bóc tách khối lượng",
+          "물량산출서",
+          1,
+          [],
+          "Quantity takeoff"
+        ],
+        [
+          "nhi20261202_sludge_9_w5",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Bảng chi tiết hạng mục thi công",
+          "공사 내역서",
+          1,
+          [],
+          "Bill of quantities"
+        ],
+        [
+          "nhi20261202_sludge_9_w6",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí vật tư",
+          "자재비",
+          1,
+          [],
+          "Material cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w7",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí nhân công",
+          "인건비",
+          1,
+          [],
+          "Labor cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w8",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí sử dụng thiết bị",
+          "장비 사용료",
+          1,
+          [],
+          "Equipment rental cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w9",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí phá dỡ",
+          "철거 비용",
+          1,
+          [],
+          "Demolition cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w10",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí xử lý chất thải",
+          "폐기물 처리비",
+          1,
+          [],
+          "Waste disposal cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w11",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí phát sinh",
+          "추가 공사비",
+          1,
+          [],
+          "Additional construction cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w12",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí tính riêng",
+          "별도 비용",
+          1,
+          [],
+          "Separate cost"
+        ],
+        [
+          "nhi20261202_sludge_9_w13",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Các hạng mục đã bao gồm",
+          "포함 사항",
+          1,
+          [],
+          "Inclusions"
+        ],
+        [
+          "nhi20261202_sludge_9_w14",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Các hạng mục không bao gồm",
+          "제외 사항",
+          1,
+          [],
+          "Exclusions"
+        ],
+        [
+          "nhi20261202_sludge_9_w15",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Phạm vi thi công",
+          "공사 범위",
+          1,
+          [],
+          "Scope of work"
+        ],
+        [
+          "nhi20261202_sludge_9_w16",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Ngày khởi công",
+          "착공일",
+          1,
+          [],
+          "Construction start date"
+        ],
+        [
+          "nhi20261202_sludge_9_w17",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Ngày hoàn thành",
+          "준공일",
+          1,
+          [],
+          "Completion date"
+        ],
+        [
+          "nhi20261202_sludge_9_w18",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Bảng tiến độ thi công",
+          "공정표",
+          1,
+          [],
+          "Construction schedule"
+        ],
+        [
+          "nhi20261202_sludge_9_w19",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Rút ngắn thời gian thi công",
+          "공기 단축",
+          1,
+          [],
+          "Construction duration reduction"
+        ],
+        [
+          "nhi20261202_sludge_9_w20",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chậm tiến độ giao hàng",
+          "납기 지연",
+          1,
+          [],
+          "Delivery delay"
+        ],
+        [
+          "nhi20261202_sludge_9_w21",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Sửa chữa lỗi công trình",
+          "하자보수",
+          1,
+          [],
+          "Defect rectification"
+        ],
+        [
+          "nhi20261202_sludge_9_w22",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Thời hạn bảo hành công trình",
+          "하자보증기간",
+          1,
+          [],
+          "Defect warranty period"
+        ],
+        [
+          "nhi20261202_sludge_9_w23",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Tiền đặt cọc hợp đồng",
+          "계약금",
+          1,
+          [],
+          "Contract deposit"
+        ],
+        [
+          "nhi20261202_sludge_9_w24",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Tiền tạm ứng",
+          "선급금",
+          1,
+          [],
+          "Advance payment"
+        ],
+        [
+          "nhi20261202_sludge_9_w25",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Thanh toán theo khối lượng hoàn thành",
+          "기성금",
+          1,
+          [],
+          "Progress payment"
+        ],
+        [
+          "nhi20261202_sludge_9_w26",
+          "w",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Khoản thanh toán còn lại",
+          "잔금",
+          1,
+          [],
+          "Final payment"
+        ],
+        [
+          "nhi20261202_sludge_9_s27",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Vui lòng cung cấp báo giá bao gồm toàn bộ hạng mục từ phá dỡ đến thi công chống thấm.",
+          "철거부터 방수 공사까지 모든 항목을 포함한 견적서를 제출해 주세요.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_9_s28",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Anh có thể lập báo giá tách riêng chi phí vật tư và nhân công không?",
+          "자재비와 인건비를 구분해서 견적을 작성해 주실 수 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_9_s29",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Báo giá anh đưa ra đã bao gồm chi phí phá dỡ vách hiện hữu và xử lý phế thải chưa?",
+          "제시하신 견적에 기존 벽체 철거 및 폐기물 처리 비용도 포함되어 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_9_s30",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Chi phí thiết kế và tính toán kết cấu có được tính riêng không?",
+          "설계비와 구조계산 비용은 별도로 청구됩니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_9_s31",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Trong quá trình thi công có khả năng phát sinh thêm chi phí không?",
+          "공사 도중 추가 비용이 발생할 가능성이 있습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_9_s32",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Nếu sau khi hoàn thành công trình xảy ra rò rỉ thì bên anh có sửa chữa miễn phí không?",
+          "공사 완료 후 누수가 발생하면 무상으로 보수해 주십니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_9_s33",
+          "s",
+          "III.8 · Báo giá, tiến độ và bảo hành",
+          "Cần rút ngắn tối đa thời gian thi công nhưng vẫn phải đảm bảo an toàn kết cấu và chất lượng.",
+          "공사기간을 최대한 단축하되 구조적 안전성과 품질은 반드시 확보해야 합니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-10",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+      "items": [
+        [
+          "nhi20261202_sludge_10_s1",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Phía công ty: Hiện tại dung tích chứa bùn không đủ nên chúng tôi muốn nâng thành bể bê tông hiện hữu thêm khoảng 2 m.",
+          "현재 슬러지 저장 용량이 부족하여 기존 콘크리트 저장조의 벽체를 약 2미터 높이려고 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s2",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Nhà thầu: Có lẽ cần kiểm tra độ dày thành bể và kết cấu móng hiện hữu rồi mới xác định khả năng thi công.",
+          "기존 벽체의 두께와 기초 구조를 확인한 후 시공 가능 여부를 판단해야 할 것 같습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s3",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Phía công ty: Mục đích không chỉ đơn thuần là nâng thành bể mà còn lưu chứa bùn lâu hơn để tăng tỷ lệ thu hồi dầu.",
+          "단순히 벽체를 높이는 것뿐만 아니라 장기간 슬러지를 보관해 오일 회수율을 높이는 것이 목적입니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s4",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Phía công ty: Có khó thi công theo cách đổ thêm bê tông lên trên thành hiện hữu không?",
+          "기존 벽체 위에 콘크리트를 추가로 타설하는 방식으로는 시공하기 어렵습니까?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s5",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Nhà thầu: Vì hóa chất đã thấm vào thành hiện hữu nên nếu chỉ thi công nối cao thì có nguy cơ rò rỉ tại vị trí tiếp giáp.",
+          "기존 벽체에 화학물질이 이미 침투해 있기 때문에 단순히 연장 시공하면 접합부에서 누수가 발생할 우려가 있습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s6",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Phía công ty: Vậy ý anh là phá thành cũ, khoan cấy thép rồi đổ vách mới sẽ phù hợp hơn, đúng không ạ?",
+          "그러면 기존 벽체를 철거하고 철근을 정착시킨 후 새로운 벽체를 타설하는 것이 더 적합하다는 말씀이시죠?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s7",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Nhà thầu: Vâng, tuy nhiên cần kiểm tra hiện trạng đáy bể và móng trước khi quyết định phương án thi công cuối cùng.",
+          "네, 다만 기존 바닥과 기초의 상태를 확인한 후 최종 시공 방안을 결정해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s8",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Sếp: Nếu giữ nguyên thành cũ thì có thể tiết kiệm chi phí thi công đúng không?",
+          "기존 벽체를 그대로 사용하면 공사비를 절감할 수 있지 않을까요?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s9",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Phiên dịch: Phía nhà thầu giải thích rằng hóa chất đã thẩm thấu vào vách hiện hữu nên nếu chỉ xây nối thêm thì có khả năng bị rò rỉ.",
+          "시공업체 측에서는 기존 벽체에 화학물질이 침투해 있어 단순 연장 시공 시 누수 가능성이 있다고 설명했습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s10",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Sếp: Nếu xử lý chống thấm lại thì không thể giải quyết vấn đề này sao?",
+          "방수 처리를 다시 하면 해결할 수 없는 문제인가요?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_10_s11",
+          "s",
+          "IV.1 · Hội thoại: nhu cầu, phá vách và giải thích cho sếp",
+          "Phiên dịch: Họ nói rằng cần kiểm tra trước tình trạng bê tông hiện hữu và độ an toàn đối với tải trọng tăng thêm. Không chỉ vấn đề chống thấm mà còn phải xem xét cả vấn đề kết cấu.",
+          "기존 콘크리트의 상태와 추가 하중에 대한 안전성을 먼저 확인해야 한다고 합니다. 방수 문제뿐만 아니라 구조적인 문제도 함께 검토해야 합니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-02-sludge-11",
+      "date": "2026-12-02",
+      "plan": "2026-12-02",
+      "title": "Bài ngày 02.12 · IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+      "items": [
+        [
+          "nhi20261202_sludge_11_s1",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Phía công ty: Chúng tôi muốn nhận báo giá riêng cho hai phương án thi công.",
+          "두 가지 시공 방안에 대해 각각 견적을 받아보고 싶습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_11_s2",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Nhà thầu: Chúng tôi sẽ so sánh phương án gia cường, nâng cao vách hiện hữu với phương án phá dỡ rồi thi công lại.",
+          "기존 벽체를 보강하여 연장하는 방안과 철거 후 재시공하는 방안을 비교해 보겠습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_11_s3",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Phía công ty: Vui lòng so sánh cả chi phí thi công, thời gian thi công, tuổi thọ dự kiến và chi phí bảo trì.",
+          "공사비뿐만 아니라 공사기간, 예상 수명, 유지보수 비용도 함께 비교해 주세요.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_11_s4",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Nhà thầu: Có thể cho biết thành phần và độ pH của bùn chứa trong bể không?",
+          "저장조에 보관하는 슬러지의 성분과 pH를 알 수 있을까요?",
+          1
+        ],
+        [
+          "nhi20261202_sludge_11_s5",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Phía công ty: Đây là bùn phát sinh từ quá trình tinh chế CNSL, có thể chứa dầu, nước, cặn lắng và thành phần axit tồn dư.",
+          "CNSL 정제 공정에서 발생하는 슬러지로, 오일과 수분, 침전물 및 잔류 산 성분이 포함되어 있을 수 있습니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_11_s6",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Nhà thầu: Cần kiểm tra thành phần và nhiệt độ thực tế của bùn rồi lựa chọn vật liệu chống thấm và kháng hóa chất phù hợp.",
+          "슬러지의 실제 성분과 온도를 확인한 후 적합한 방수 및 내화학성 자재를 선정해야 합니다.",
+          1
+        ],
+        [
+          "nhi20261202_sludge_11_s7",
+          "s",
+          "IV.2 · Hội thoại: so sánh báo giá và dữ liệu bùn",
+          "Phía công ty: Nếu anh cung cấp các hạng mục cần kiểm nghiệm, chúng tôi sẽ xác nhận với bộ phận sản xuất và quản lý chất lượng.",
+          "필요한 시험 항목을 알려주시면 생산팀과 품질관리팀에 확인하겠습니다.",
+          1
+        ]
+      ]
     }
   ]
 }
