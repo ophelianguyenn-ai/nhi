@@ -40,6 +40,10 @@ try{
  await page.waitForSelector('#planBox .nhi-plan-current');
  assert(!!await page.$('#planBox .nhi-plan-waiting'),'Missing waiting panel');
  assert(!!await page.$('#planBox .nhi-day-separated .nhi-lesson-white'),'Missing separate white lesson cards');
+ const groups=await page.$eval('#planBox .nhi-day-separated[data-date]',es=>es.map(e=>({date:e.dataset.date,fold:e.tagName==='DETAILS',open:e.open,parts:e.querySelectorAll('.nhi-lesson-white').length,counts:[...e.querySelectorAll('.nhi-sublesson-count-v155')].every(x=>x.textContent.includes('từ vựng')&&x.textContent.includes('câu'))})));
+ assert(new Set(groups.map(x=>x.date)).size===groups.length,'Date duplicated across buckets');
+ assert(groups.every(x=>x.parts<=1||(x.fold&&!x.open&&x.counts)),'Sublessons must be collapsed with counts');
+ await page.evaluate(()=>document.querySelectorAll('#planBox details.nhi-day-fold-v155').forEach(x=>x.open=true));
  const card=await page.$eval('#planBox .nhi-plan-current .nhi-lesson-white',e=>({
   height:e.getBoundingClientRect().height,
   width:e.getBoundingClientRect().width,

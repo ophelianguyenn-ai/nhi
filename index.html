@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="153">
+<html lang="vi" data-nhi-build="155">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -1525,7 +1525,7 @@ html body #planBox .sdone .pstatus{
 <div class="sheet" id="setSheet" hidden>
   <div class="scrim" data-close></div>
   <div class="sheetbox" role="dialog" aria-modal="true" aria-labelledby="setTitle">
-    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V153</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
+    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V155</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
 
 <script id="nhi-settings-drag-v126">
 (function(){
@@ -1815,6 +1815,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div><dt>Lùi thẻ</dt><dd><kbd>←</kbd></dd></div>
         <div><dt>Tiến thẻ</dt><dd><kbd>→</kbd></dd></div>
         <div><dt>Lật thẻ</dt><dd><kbd>Enter</kbd><span aria-hidden="true">/</span><kbd>Space</kbd></dd></div>
+        <div><dt>Bật / tắt tự phát âm khi học thẻ</dt><dd><kbd>L</kbd></dd></div>
         <div><dt>Đánh dấu / bỏ Khó</dt><dd><kbd>S</kbd></dd></div>
         <div><dt>Bình thường</dt><dd><kbd>2</kbd></dd></div>
         <div><dt>Chỉnh sửa thẻ</dt><dd><kbd>C</kbd></dd></div>
@@ -1847,7 +1848,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="setgroup tts-only">
       <h3>Giọng đọc</h3>
       <div class="setrow"><span>Tốc độ đọc</span><span class="seg rate" role="group" aria-label="Tốc độ đọc"><button type="button" data-rate="slow">Chậm</button><button type="button" data-rate="mid">Vừa</button><button type="button" data-rate="fast">Nhanh</button></span></div>
-      <div class="setrow"><label for="autoRead">Tự đọc tiếng Việt khi lật tới thẻ</label><span class="check"><input type="checkbox" id="autoRead" checked></span></div>
+      <div class="setrow"><label for="autoRead">Tự phát âm khi học và lật thẻ (L)</label><span class="check"><input type="checkbox" id="autoRead" checked></span></div>
       <div class="voice" id="voicePanel">
         <div class="voice-grid">
           <div class="voice-row"><label for="voiceKo">Tiếng Hàn</label><select id="voiceKo"></select><button type="button" class="ghost" data-test="ko">Nghe thử</button></div>
@@ -2631,7 +2632,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   var cardFlipping = false;
   function flip() {
     var c = $('card');
-    function readFace(){var item=currentCard();if(item){var lang=(state.dir==='vk')===!state.flipped?'vi':'ko';speak(item[lang],lang==='vi'?'vi-VN':'ko-KR');}}
+    function readFace(){var item=currentCard();if(item&&state.autoVi){var lang=(state.dir==='vk')===!state.flipped?'vi':'ko';speak(item[lang],lang==='vi'?'vi-VN':'ko-KR');}}
     haptic(8);
     if (!c || !c.animate || reduceMotion()) { state.flipped = !state.flipped; renderCard(); readFace(); return; }
     if (cardFlipping) return; cardFlipping = true;
@@ -2642,7 +2643,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     var n = state.idx + d; if (n < 0 || n >= queue.length) return;
     state.idx = n; state.flipped = false; renderCard(); ACTIVE_CARD.cards();
     var cc = $('card'); if (cc && cc.animate && !reduceMotion()) { var sign = d > 0 ? 1 : -1; cc.animate([{ opacity: .1, transform: 'perspective(1100px) translateX(' + (sign * 54) + 'px) rotateY(' + (sign * -7) + 'deg) scale(.948)' }, { offset: .72, opacity: 1, transform: 'perspective(1100px) translateX(' + (sign * -4) + 'px) rotateY(' + (sign * .8) + 'deg) scale(1.007)' }, { opacity: 1, transform: 'perspective(1100px) translateX(0) rotateY(0deg) scale(1)' }], { duration: 620, easing: 'cubic-bezier(.16,.78,.23,1)' }); }
-    var current=currentCard(),lang=state.dir==='vk'?'vi':'ko';if(current)speak(current[lang],lang==='vi'?'vi-VN':'ko-KR');
+    var current=currentCard(),lang=state.dir==='vk'?'vi':'ko';if(current&&state.autoVi)speak(current[lang],lang==='vi'?'vi-VN':'ko-KR');
   }
   function rateCurrent(lv) {
     var c = currentCard(); if (!c) return;
@@ -4834,6 +4835,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var name=/^Bài ngày\s+\d/i.test(raw)?cleaned:titleMain(L);
       if(name){var link=el('a','ptitle',name);link.href='#/bai/'+L.id;link.title=L.title;content.appendChild(link);}
       content.appendChild(topicTags(L,3));
+      var counts=liveCount(L.ids);content.appendChild(el('span','nhi-sublesson-count-v155',counts[0]+' từ vựng · '+counts[1]+' câu'));
       p.appendChild(content);
       // Older local or synced progress can have a malformed resume value.
       // Ignore its shape for display without erasing the stored record.
@@ -4880,7 +4882,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       } else q = ordered(L.ids);
       delete resume[L.id]; delete resumeFull[L.id]; save();
       if (location.hash !== '#/bai/' + L.id) { history.pushState(null, '', location.pathname + location.search + '#/bai/' + L.id); page = L.id; document.body.classList.add('plan-page'); }
-      start(restored && restored.kind ? restored.kind : (!cur || cur.st === 'next' ? 'free' : 'lesson'),
+      start(restored && restored.kind ? restored.kind : (!cur || (cur.step>0&&(cur.st==='next'||cur.st==='future')) ? 'free' : 'lesson'),
         q, titleMain(L) + (cur ? ' · ' + STEP[cur.step] : ''), L, restored);
     }
     function dailyStudyMetrics(){
@@ -5067,16 +5069,30 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           console.warn('Nhi calendar skipped malformed lesson',L&&L.id,e);
         }
       });
+      // One date, one bucket. Individual review states remain independent.
+      var dateBucket={};
+      waiting.forEach(function(L){dateBucket[L.date]='waiting';});
+      future.forEach(function(L){dateBucket[L.date]='future';});
+      active.forEach(function(L){dateBucket[L.date]='active';});
+      var allCalendarLessons=active.concat(future,waiting);
+      active=allCalendarLessons.filter(function(L){return dateBucket[L.date]==='active';});
+      future=allCalendarLessons.filter(function(L){return dateBucket[L.date]==='future';});
+      waiting=allCalendarLessons.filter(function(L){return dateBucket[L.date]==='waiting';});
       function groupedCards(target,entries) {
         var by={};entries.forEach(function(L){(by[L.date]=by[L.date]||[]).push(L);});
         Object.keys(by).sort().reverse().forEach(function(date){
-          var group=el('section','day-group nhi-day-separated'),ls=by[date],ids=[];
+          var ls=by[date],ids=[],multi=ls.length>1;
+          var group=el(multi?'details':'section','day-group nhi-day-separated'+(multi?' nhi-day-fold-v155':''));group.dataset.date=date;
           group.style.setProperty('--day',dayColor(date));
           ls.forEach(function(L){ids=ids.concat(L.ids);});
-          var c=liveCount(ids),label=el('div','pday');label.style.setProperty('--day',dayColor(date));
+          var c=liveCount(Array.from(new Set(ids))),label=el(multi?'summary':'div','pday');label.style.setProperty('--day',dayColor(date));
           label.appendChild(el('b',null,vn(date,true)));
           label.appendChild(el('span','wd',WEEKDAY[parse(date).getDay()]));
           label.appendChild(el('span',null,c[0]+' từ vựng · '+c[1]+' câu'));
+          if(multi){
+            label.appendChild(el('span','nhi-day-parts-v155',ls.length+' bài nhỏ'));
+            label.appendChild(el('span','nhi-day-arrow-v155','›'));
+          }
           group.appendChild(label);
           var lessonRows=el('div','nhi-day-lessons');
           ls.forEach(function(L){
@@ -5098,7 +5114,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
               var link=el('a','ptitle',cleanTitle||rawTitle);
               link.href='#/bai/'+encodeURIComponent(L.id);link.title=rawTitle;
               copy.appendChild(link);
-              copy.appendChild(el('span','listinfo','Bài học ngày '+vn(L.date,true)));
+              var counts=liveCount(L.ids);copy.appendChild(el('span','nhi-sublesson-count-v155',counts[0]+' từ vựng · '+counts[1]+' câu'));
               backup.appendChild(copy);
               backup.appendChild(btn('primary','Mở bài',function(){openLesson(L.id);}));
               var footer=el('div','nhi-next-review');
@@ -5116,7 +5132,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if(future.length){
         var futureSection=el('section','nhi-plan-current nhi-plan-future');
         futureSection.appendChild(el('h3','nhi-bucket-title','📅 Bài học sắp tới'));
-        futureSection.appendChild(el('p','listinfo',future.length+' bài mới chưa đến hạn · Có thể mở bài để xem trước. Lịch ôn không thay đổi.'));
+        futureSection.appendChild(el('p','listinfo',future.length+' học phần thuộc các ngày sắp tới · Có thể học ngay trước ngày dự kiến.'));
         var futureGrid=el('div','days-grid');
         groupedCards(futureGrid,future);
         futureSection.appendChild(futureGrid);
@@ -5131,7 +5147,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       v.appendChild(upcoming);
       var archived=el('section','nhi-plan-waiting');
       archived.appendChild(el('h3','nhi-bucket-title','🌷 Đã học · chờ lịch ôn tiếp theo'));
-      archived.appendChild(el('p','listinfo',waiting.length+' học phần đã học ít nhất một lần; tự quay lại Cần học khi đến hạn ôn nếu chưa hoàn thành đủ 5 lượt.'));
+      archived.appendChild(el('p','listinfo',waiting.length+' học phần thuộc các ngày đang chờ; tự quay lại Cần học khi đến hạn ôn.'));
       var details=el('details','nhi-waiting-details');
       details.appendChild(el('summary',null,'Xem '+waiting.length+' học phần đang chờ'));
       var waitingGrid=el('div','days-grid');groupedCards(waitingGrid,waiting);
@@ -5249,15 +5265,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var alreadyStudied=(val('done',L.id)||[]).length>0;
       var notDue=!!cur && (cur.st==='next'||cur.st==='future');
       var label = hasPending ? 'Tiếp tục' : rs.length ? 'Tiếp tục (còn ' + rs.length + ' thẻ)' :
-        !cur ? 'Học lại' : notDue ? (alreadyStudied ? 'Học lại' : 'Chờ đến ngày học') :
+        !cur ? 'Học lại' : notDue ? (alreadyStudied ? 'Học lại' : 'Học ngay') :
         (cur.step ? 'Học ' + STEP[cur.step].toLowerCase() : 'Học ngay');
       var row2 = el('div', 'prow');
       var launch=lbtn('primary big', 'bolt', label, function () {
         if(rs.length||hasPending)return startLesson(L);
-        if(!cur||notDue)return start('free',ordered(L.ids),titleMain(L)+' · Học lại',L);
+        if(!cur||(notDue&&alreadyStudied))return start('free',ordered(L.ids),titleMain(L)+' · Học lại',L);
         return startLesson(L);
       });
-      if(notDue&&!alreadyStudied&&!rs.length&&!hasPending){launch.disabled=true;launch.title='Bài mới sẽ mở học vào đúng ngày đến hạn';}
+      if(notDue&&!alreadyStudied)launch.title='Học trước ngày dự kiến; hoàn thành khi bấm Xong';
       row2.appendChild(launch);
       var completedRounds=doneSteps(L);
       row2.appendChild(btn('ghost nhi-mark-unlearned','↶ Chưa học bài này',function(){
@@ -5274,7 +5290,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var actions=el('div','nhi-v2-lesson-mode-buttons');
       var early=!!cur&&(cur.st==='next'||cur.st==='future')&&!alreadyStudied&&!rs.length&&!hasPending;
       var flash=btn('primary','📇 Học flashcard',function(){startLesson(L);});
-      if(early){flash.disabled=true;flash.title='Bài mới chỉ mở đúng ngày học, không tự học trước';}
+      if(early)flash.title='Học trước ngày dự kiến';
       actions.appendChild(flash);
       [['write','✍️ Luyện viết'],['quiz','🧩 Trắc nghiệm'],['listen','🎧 Nghe']].forEach(function(x){
         actions.appendChild(btn('ghost',x[1],function(){
@@ -5814,7 +5830,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function legendPop() {
       var p = el('div', 'legendpop'); p.setAttribute('role', 'note');
       var hh = el('div', 'lrow'); hh.appendChild(el('h3', null, 'Chú giải')); hh.appendChild(ibtn('iconbtn sm lclose', 'x', function () { legendOpen = false; render(); }, 'Đóng chú giải')); p.appendChild(hh);
-      [['Chuyển thẻ', ['←', '→']], ['Lật thẻ', ['Enter', 'Space']], ['Khó', ['S']], ['Bình thường', ['2']], ['Xoá từ', ['Delete']], ['Hoàn tác xoá', ['Ctrl+Z / Cmd+Z']], ['Chế độ tập trung', ['F']], ['Chỉnh sửa thẻ / thoát khi đang nhập', ['C', 'Esc']], ['Hỏi AI (mở / đóng)', ['A']]].forEach(function (x) {
+      [['Chuyển thẻ', ['←', '→']], ['Lật thẻ', ['Enter', 'Space']], ['Bật / tắt tự phát âm', ['L']], ['Khó', ['S']], ['Bình thường', ['2']], ['Xoá từ', ['Delete']], ['Hoàn tác xoá', ['Ctrl+Z / Cmd+Z']], ['Chế độ tập trung', ['F']], ['Chỉnh sửa thẻ / thoát khi đang nhập', ['C', 'Esc']], ['Hỏi AI (mở / đóng)', ['A']]].forEach(function (x) {
         var r = el('div', 'lrow'); r.appendChild(el('span', null, x[0])); var k = el('span'); x[1].forEach(function (key) { k.appendChild(el('kbd', null, key)); }); r.appendChild(k); p.appendChild(r);
       });
       p.appendChild(el('p', 'hint', 'Vuốt để chuyển thẻ · chạm thẻ để lật · chạm chữ Việt để tô sáng'));
@@ -6158,14 +6174,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           }
         });
       }
-      if (!s.flipped && !s.editing && !s.imagePicker && s.spoken !== s.pos) { s.spoken = s.pos; speak(it.vi, 'vi-VN'); }
+      if (!s.flipped && !s.editing && !s.imagePicker && s.spoken !== s.pos) { s.spoken = s.pos; if(state.autoVi)speak(it.vi, 'vi-VN'); }
     }
     function flip() {
       if(ratingPending&&pendingRatingFinish)pendingRatingFinish();
       if (!sess || sess.pos >= sess.queue.length || sess.editing || flipping) return;
       var pos0 = sess.pos, flipSession=sess, flipId=sess.queue[pos0], flipToken=ratingToken, c = document.querySelector('#planBox .pcard');
       stopSpeech(); haptic(8); legendOpen = false;
-      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; speak(sess.flipped?item.ko:item.vi,sess.flipped?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
+      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(sess.flipped?item.ko:item.vi,sess.flipped?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
       // V107 suppressed the old pre-flip animation when the FX engine existed.
       // Restore the classic exit BEFORE changing sides; the new face keeps
       // the original 350ms perspective/fade entrance in renderSession().
@@ -6449,7 +6465,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       function confirmCompletion(){
         if(s.recordOnDone && s.L && !s.recorded){
           var pendingRound=current(s.L);
-          if(pendingRound && pendingRound.due <= today()){
+          if(pendingRound && (pendingRound.due <= today()||pendingRound.step===0)){
             var dates=(val('done',s.L.id)||[]).slice();
             if(dates.length<OFFSETS.length){
               dates.push(today());put('done',s.L.id,dates);
@@ -6675,6 +6691,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if (key === 'arrowright') { consume(); go(1); }
       else if (key === 'arrowleft') { consume(); go(-1); }
       else if (key === 'enter' || key === ' ') { consume(); flip(); }
+      else if (key === 'l') { consume(); $('autoRead').checked=!state.autoVi; $('autoRead').dispatchEvent(new Event('change',{bubbles:true})); toast(state.autoVi?'Đã bật tự phát âm':'Đã tắt tự phát âm'); }
       else if (key === 's') { consume(); rate('hard'); }
       else if (key === '2') { consume(); rate('mid'); }
       else if (key === 'f') { consume(); setFocus(!document.body.classList.contains('focus')); render(); }
@@ -6799,7 +6816,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   $('reshuffle').addEventListener('click', function () { state.seed = Math.floor(Math.random() * 1e9); buildQueue(); saveUi(); renderAll(); ACTIVE_CARD.cards(); });
   $('autoRead').addEventListener('change', function () {
     state.autoVi = this.checked; saveUi();
-    if (!this.checked && canSpeak) { try { window.speechSynthesis.cancel(); } catch (e) { } }
+    if (!this.checked) stopSpeech();
   });
   $('showPron').addEventListener('change', function () {
     state.pron = this.checked; saveUi();
@@ -10231,5 +10248,16 @@ html body #planBox .pcard .pfront .answer.ko .ph{display:inline!important;white-
  /* High-specificity final hide rule: photo layout must not resurrect English. */
  html body.ai-open.nhi-in-study.nhi-ai-study-english-hidden-v150:not(.dictionary-open) #planBox .pcard[data-nhi-shared-height="v136"]>.pfront .nhi-english-v5{display:none!important}
 }
+</style>
+<style id="nhi-day-group-v155">
+#planBox details.nhi-day-fold-v155:not([open])>.nhi-day-lessons{display:none!important}
+#planBox details.nhi-day-fold-v155>summary.pday{cursor:pointer;list-style:none;display:flex;align-items:center;flex-wrap:wrap}
+#planBox details.nhi-day-fold-v155>summary.pday::-webkit-details-marker{display:none}
+#planBox details.nhi-day-fold-v155>summary.pday::marker{content:''}
+#planBox .nhi-day-parts-v155{font-weight:800!important}
+#planBox .nhi-day-arrow-v155{margin-left:auto;font-size:23px!important;line-height:1;flex:none}
+#planBox details.nhi-day-fold-v155[open]>summary .nhi-day-arrow-v155{transform:rotate(90deg)}
+#planBox .nhi-day-fold-v155[open]>.nhi-day-lessons{margin-top:10px}
+#planBox .nhi-sublesson-count-v155{display:block;color:var(--muted);font-size:12px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
 </style>
 </body></html>
