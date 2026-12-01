@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-11-28",
+  "generated": "2026-12-01",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -42625,6 +42625,184 @@
           "nhằm mục đích ...",
           "-는 것을 목표로 하다",
           1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-01-nhi-extracted",
+      "date": "2026-12-01",
+      "plan": "2026-12-01",
+      "title": "Bài ngày 01.12 · Ca trực, chụp ảnh định kỳ và bàn giao",
+      "items": [
+        [
+          "nhi20261201_auto_001",
+          "w",
+          "Ca trực & bảo vệ",
+          "nhân viên bảo vệ",
+          "경비 직원",
+          1
+        ],
+        [
+          "nhi20261201_auto_002",
+          "w",
+          "Chụp ảnh & thời gian",
+          "theo từng khung giờ",
+          "시간대별로",
+          1
+        ],
+        [
+          "nhi20261201_auto_003",
+          "w",
+          "Chụp ảnh & thời gian",
+          "tuân thủ chính xác thời gian đã quy định",
+          "정해진 시간을 정확히 지키다",
+          1
+        ],
+        [
+          "nhi20261201_auto_004",
+          "w",
+          "Chụp ảnh & thời gian",
+          "cứ mỗi 2 tiếng một lần; theo khoảng cách 2 tiếng",
+          "2시간 간격으로",
+          1
+        ],
+        [
+          "nhi20261201_auto_005",
+          "w",
+          "Chụp ảnh & thời gian",
+          "tiếp tục chụp ảnh; tiếp tục ghi hình",
+          "계속 촬영하다",
+          1
+        ],
+        [
+          "nhi20261201_auto_006",
+          "w",
+          "Ca trực & bàn giao",
+          "nhân viên ca tiếp theo",
+          "다음 근무자",
+          1
+        ],
+        [
+          "nhi20261201_auto_007",
+          "w",
+          "Ca trực & bàn giao",
+          "bàn giao cho nhân viên ca tiếp theo",
+          "다음 근무자에게 인수인계하다",
+          1
+        ],
+        [
+          "nhi20261201_auto_008",
+          "w",
+          "Ứng dụng & ghi nhận thời gian",
+          "ứng dụng Timework",
+          "타임워크 앱",
+          1
+        ],
+        [
+          "nhi20261201_auto_009",
+          "w",
+          "Ứng dụng & ghi nhận thời gian",
+          "cài đặt ứng dụng",
+          "앱을 설치하다",
+          1
+        ],
+        [
+          "nhi20261201_auto_010",
+          "w",
+          "Ứng dụng & ghi nhận thời gian",
+          "thời gian chụp được hiển thị",
+          "촬영 시간이 표시되다",
+          1
+        ],
+        [
+          "nhi20261201_auto_011",
+          "s",
+          "Ca trực & bảo vệ",
+          "SuA, hãy trao đổi với nhân viên bảo vệ và yêu cầu họ tuân thủ chính xác giờ chụp ảnh theo từng khung giờ.",
+          "수아 씨, 경비 직원에게 전달해서 시간대별로 사진을 찍을 때 정해진 시간을 정확히 지키도록 요청해 주세요.",
+          1,
+          [
+            [
+              "nhân viên bảo vệ",
+              "경비 직원"
+            ],
+            [
+              "theo từng khung giờ",
+              "시간대별로"
+            ],
+            [
+              "chụp ảnh",
+              "사진을 찍다"
+            ],
+            [
+              "tuân thủ thời gian đã quy định",
+              "정해진 시간을 지키다"
+            ],
+            [
+              "yêu cầu",
+              "요청해 주세요"
+            ]
+          ]
+        ],
+        [
+          "nhi20261201_auto_012",
+          "s",
+          "Ca trực & bàn giao",
+          "Hãy tiếp tục chụp ảnh cách nhau 2 tiếng một lần; khi nhân viên bảo vệ tan ca, hãy bàn giao cho nhân viên ca tiếp theo để họ tiếp tục chụp.",
+          "사진은 2시간 간격으로 계속 촬영하고, 경비원이 퇴근하면 다음 근무자에게 인수인계해 촬영을 이어가도록 해 주세요.",
+          1,
+          [
+            [
+              "cứ mỗi 2 tiếng một lần",
+              "2시간 간격으로"
+            ],
+            [
+              "tiếp tục chụp ảnh",
+              "계속 촬영하다"
+            ],
+            [
+              "nhân viên bảo vệ tan ca",
+              "경비원이 퇴근하다"
+            ],
+            [
+              "bàn giao cho nhân viên ca tiếp theo",
+              "다음 근무자에게 인수인계하다"
+            ],
+            [
+              "tiếp tục việc chụp ảnh",
+              "촬영을 이어가다"
+            ]
+          ]
+        ],
+        [
+          "nhi20261201_auto_013",
+          "s",
+          "Ứng dụng & ghi nhận thời gian",
+          "Hãy yêu cầu họ nhất định cài ứng dụng Timework và chụp ảnh sao cho thời gian chụp hiển thị trên ảnh.",
+          "타임워크 앱을 꼭 설치하고, 촬영 시간이 사진에 표시되도록 찍으라고 하세요.",
+          1,
+          [
+            [
+              "ứng dụng Timework",
+              "타임워크 앱"
+            ],
+            [
+              "cài đặt ứng dụng",
+              "앱을 설치하다"
+            ],
+            [
+              "thời gian chụp",
+              "촬영 시간"
+            ],
+            [
+              "hiển thị trên ảnh",
+              "사진에 표시되다"
+            ],
+            [
+              "nhất định phải",
+              "꼭"
+            ]
+          ]
         ]
       ]
     }
