@@ -35,7 +35,7 @@ function figure(it,value,onResize){
     // image within a fixed, clipped stage.
     f.style.setProperty('--nhi-frame-y',Math.round(offsetY)+'px');
     f.style.setProperty('--nhi-image-y','0px');
-    var onDesktop=window.matchMedia&&!window.matchMedia('(max-width:700px), (max-width:900px) and (pointer:coarse)').matches;
+    var onDesktop=window.NHI_NARROW_PHOTO_V157?!window.NHI_NARROW_PHOTO_V157(parent?.closest('.pcard')):!window.matchMedia('(max-width:700px), (max-width:900px) and (pointer:coarse)').matches;
     if(parent){
       parent.style.setProperty('--nhi-photo-shift-x',onDesktop?Math.round(offsetX)+'px':'0px');
       parent.style.setProperty('--nhi-image-width',Math.round(width)+'px');

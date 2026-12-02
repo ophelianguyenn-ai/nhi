@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="156">
+<html lang="vi" data-nhi-build="157">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -37,6 +37,18 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script id="nhi-phone-layout-v157">
+(function(){
+  function narrow(card){
+    var v=window.visualViewport;
+    return matchMedia('(max-width:700px), (max-width:1100px) and (orientation:portrait) and (any-pointer:coarse)').matches ||
+      (navigator.maxTouchPoints>0&&Math.min(screen.width,screen.height)<=600) ||
+      !!(card&&card.clientWidth>0&&card.clientWidth<620&&(!document.body.classList.contains('ai-open')||navigator.maxTouchPoints>0)) ||
+      !!(v&&v.width<=620&&v.scale<=1.05);
+  }
+  window.NHI_NARROW_PHOTO_V157=narrow;
+})();
+</script>
 <!-- Action controls initialize inline immediately after their settings section. -->
 <title>Nhi’s Learning Corner</title>
 <meta name="description" content="Góc học tiếng Hàn của Nhi: bài học theo ngày, thẻ ghi nhớ, ôn lặp lại ngắt quãng Việt–Hàn.">
@@ -634,7 +646,7 @@ section:not([hidden]) > .quiz, section:not([hidden]) > #cardWrap, .list > .row:n
 }
 </style>
 
-<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261126-v153"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=20261124-pale-border-v119"></script><script src="recorded-voices-v11.js?v=20261119-banmai-injoon-daily"></script>
+<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=20261124-pale-border-v119"></script><script src="recorded-voices-v11.js?v=20261119-banmai-injoon-daily"></script>
 <script src="qrcode.js" defer></script>
 <link rel="stylesheet" href="nhi-seven-fixes-20261117.css?v=1"><link rel="stylesheet" href="refresh-v9.css?v=13"><link rel="stylesheet" href="study-enhancements-v13.css?v=14"><link rel="stylesheet" href="nhi-updates-v1.css?v=1"><link rel="stylesheet" href="nhi-ai-resize-v2.css?v=1"><link rel="stylesheet" href="nhi-study-motion-v3.css?v=3"><link rel="stylesheet" href="nhi-interface-v4.css?v=4"><link rel="stylesheet" href="nhi-interface-v5.css?v=20261113-rollback-stable-v1"><link rel="stylesheet" href="nhi-seasons-v1.css?v=20261113-cartoon-soft-1">
 <link rel="stylesheet" href="nhi-living-garden-v1.css?v=20261113-cartoon-butterflies-v1">
@@ -1525,7 +1537,7 @@ html body #planBox .sdone .pstatus{
 <div class="sheet" id="setSheet" hidden>
   <div class="scrim" data-close></div>
   <div class="sheetbox" role="dialog" aria-modal="true" aria-labelledby="setTitle">
-    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V156</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
+    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V157</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
 
 <script id="nhi-settings-drag-v126">
 (function(){
@@ -8343,12 +8355,21 @@ html body #planBox .pcard:has(.pfront.nhi-with-image)>.prate.nhi-rating-v3{
     root.querySelectorAll('.pcard').forEach(function (card) {
       var front = card.querySelector('.pfront');
       if (!front) return;
-      if (front.classList.contains('nhi-with-image')&&window.matchMedia('(max-width:700px), (max-width:900px) and (pointer:coarse)').matches) {
+      var narrowPhoto=front.classList.contains('nhi-with-image')&&window.NHI_NARROW_PHOTO_V157(card);
+      card.classList.toggle('nhi-photo-centered-v157',narrowPhoto);
+      if (narrowPhoto) {
         // The image sits below the primary text on phones; a desktop left-lane
         // calculation would move the text and the toolbar off the viewport.
         front.style.removeProperty('grid-template-columns');
-        front.querySelectorAll(':scope>.nhi-ko-line,:scope>.vi-under,:scope>.hanja,:scope>.nhi-card-details,.nhi-english-v5').forEach(function(item){item.style.removeProperty('translate');});
-        card.querySelector(':scope>.card-top')?.style.removeProperty('translate');
+        front.style.removeProperty('--nhi-photo-shift-x');
+        // Inline-important transforms take precedence over stylesheet rules.
+        // Remove stale desktop geometry at its source without altering saved offsets.
+        var centered=Array.from(front.querySelectorAll(':scope>.nhi-ko-line,:scope>.vi-under,:scope>.hanja,:scope>.nhi-card-details,:scope>.card-illustration,.nhi-english-v5,.nhi-card-note,[data-nhi-movable],.nhi-card-dictionaries'));
+        var toolbar=card.querySelector(':scope>.card-top');if(toolbar)centered.push(toolbar);
+        centered.forEach(function(item){
+          ['translate','transform','left','right','top','bottom','inset','scale'].forEach(function(prop){item.style.removeProperty(prop);});
+        });
+        front.scrollLeft=0;card.scrollLeft=0;
         card.style.removeProperty('--nhi-rate-left');card.style.removeProperty('--nhi-rate-width');
         var phoneRate=card.querySelector(':scope>.prate');
         if(phoneRate){
@@ -8457,7 +8478,7 @@ html body #planBox .pcard:has(.pfront.nhi-with-image)>.prate.nhi-rating-v3{
       var expanded=front.querySelector('.nhi-english-v5.nhi-compare-expanded');
       var compareReady=!!expanded&&!!expanded.querySelector('.nhi-en-choice');
       front.classList.toggle('nhi-comparison-open',compareReady);
-      if(compareReady&&front.classList.contains('nhi-with-image')&&!window.matchMedia('(max-width:700px), (max-width:900px) and (pointer:coarse)').matches){
+      if(compareReady&&front.classList.contains('nhi-with-image')&&!narrowPhoto){
         var rateForClearance=card.querySelector(':scope>.prate');
         if(observedComparison!==expanded){
           if(comparisonResizeObserver)comparisonResizeObserver.disconnect();
@@ -8486,6 +8507,7 @@ html body #planBox .pcard:has(.pfront.nhi-with-image)>.prate.nhi-rating-v3{
   }
   new MutationObserver(schedule).observe(root,{childList:true,subtree:true});
   window.addEventListener('resize',schedule,{passive:true});
+  window.visualViewport?.addEventListener('resize',schedule,{passive:true});
   root.addEventListener('nhi:image-moved',schedule);
   root.addEventListener('nhi:image-layout',schedule);
   schedule();
@@ -10280,5 +10302,88 @@ html body #planBox .pcard .pfront .answer.ko .ph{display:inline!important;white-
 #planBox .nhi-day-summary-v156>.nhi-day-open-v156{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:0!important}
 #planBox .nhi-day-summary-v156 .nhi-compact-copy>.listinfo{font-size:11px;margin:0;white-space:normal}
 #planBox .nhi-day-fold-v156[open]>.nhi-day-lessons{padding-top:4px}
+</style>
+<style id="nhi-narrow-photo-centered-v157">
+/* Apply to the actual measured card width, not only a media-query breakpoint. */
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]{
+ box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:100%!important;
+ margin-inline:auto!important;align-items:stretch!important;justify-content:flex-start!important;
+}
+html body:not(.ai-open):not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]{
+ height:auto!important;max-height:none!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image{
+ display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;
+ width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;
+ position:relative!important;inset:auto!important;transform:none!important;translate:none!important;
+ padding:12px 8px 8px!important;margin:0 auto!important;gap:8px!important;
+ grid-template-columns:none!important;grid-template-rows:none!important;overflow-x:hidden!important;
+}
+html body:not(.ai-open):not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image{
+ flex:1 0 auto!important;height:auto!important;overflow-y:visible!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>:is(.nhi-ko-line,.vi-under,.hanja,.nhi-card-details,.nhi-card-note,.nhi-english-v5,.card-illustration){
+ position:relative!important;inset:auto!important;transform:none!important;translate:none!important;scale:none!important;
+ flex:0 0 auto!important;align-self:center!important;min-width:0!important;max-width:100%!important;
+ box-sizing:border-box!important;margin:0 auto!important;float:none!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image :is([data-nhi-movable],.nhi-english-v5,.nhi-card-details,.nhi-card-note,.nhi-card-dictionaries){
+ --nhi-move-x:0px!important;--nhi-move-y:0px!important;--nhi-en-offset-y:0px!important;--nhi-safe-margin:0px!important;
+ transform:none!important;translate:none!important;scale:none!important;inset:auto!important;min-width:0!important;max-width:100%!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.nhi-ko-line{
+ display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;gap:4px!important;
+ width:100%!important;padding:0!important;min-height:0!important;order:0!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.nhi-ko-line>.answer.ko{
+ position:static!important;width:100%!important;min-width:0!important;max-width:100%!important;height:auto!important;
+ margin:0!important;padding:0!important;text-align:center!important;word-break:keep-all!important;overflow-wrap:break-word!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.nhi-ko-line>.nhi-card-dictionaries{
+ position:static!important;transform:none!important;translate:none!important;flex:0 0 auto!important;margin:0 auto!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.hanja{order:1!important}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.vi-under{
+ order:2!important;width:100%!important;height:auto!important;text-align:center!important;white-space:normal!important;overflow-wrap:anywhere!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>:is(.nhi-card-details,.nhi-card-note,.nhi-english-v5){order:3!important}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.nhi-card-details{
+ display:flex!important;flex-direction:column!important;align-items:center!important;gap:7px!important;width:100%!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image .nhi-english-v5{
+ width:fit-content!important;max-width:100%!important;margin:0 auto!important;overflow-wrap:anywhere!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image .nhi-card-note{
+ width:fit-content!important;max-width:100%!important;margin:0 auto!important;white-space:normal!important;overflow-wrap:anywhere!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.card-illustration{
+ order:4!important;width:min(65%,var(--nhi-image-width,180px),180px)!important;height:auto!important;
+ --nhi-frame-x:0px!important;--nhi-frame-y:0px!important;--nhi-image-height:auto!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image .card-illustration :is(.nhi-image-stage,img){
+ width:100%!important;height:auto!important;min-height:0!important;max-height:140px!important;object-fit:contain!important;
+ position:static!important;transform:none!important;translate:none!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.card-top{
+ position:relative!important;inset:auto!important;transform:none!important;translate:none!important;
+ width:100%!important;max-width:100%!important;min-width:0!important;margin-inline:auto!important;flex-shrink:0!important;box-sizing:border-box!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.card-top>.cicons{
+ position:static!important;transform:none!important;translate:none!important;max-width:100%!important;flex-wrap:wrap!important;
+}
+html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.prate{
+ align-self:center!important;max-width:calc(100% - 24px)!important;flex-shrink:0!important;transform:none!important;translate:none!important;
+}
+html body.ai-open.nhi-in-study.nhi-ai-study-compact-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image{
+ padding:12px 8px 5px!important;gap:5px!important;
+}
+html body.ai-open.nhi-in-study.nhi-ai-study-compact-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image>.card-illustration{
+ width:min(52%,var(--nhi-image-width,130px),130px)!important;
+}
+html body.ai-open.nhi-in-study.nhi-ai-study-compact-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image .card-illustration :is(.nhi-image-stage,img){
+ max-height:clamp(42px,calc(var(--nhi-phone-ai-card-height,200px)*.28),100px)!important;
+}
+html body.ai-open.nhi-in-study.nhi-ai-study-english-hidden-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront .nhi-english-v5{display:none!important}
+html body.ai-open.nhi-in-study.nhi-ai-study-chrome-hidden-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.card-top{display:none!important}
 </style>
 </body></html>

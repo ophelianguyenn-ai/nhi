@@ -1,0 +1,56 @@
+name: Verify phone photo layout V157
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'card-images-v11.js', '.github/workflows/verify-phone-photo-v157.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  photo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock puppeteer-core@24
+      - name: Check photo card on narrow and tall viewports
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/nhi-photo.log 2>&1 &
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:8765/index.html >/dev/null && break; sleep 1; done
+          node --input-type=module <<'JS'
+          import puppeteer from 'puppeteer-core';
+          const browser=await puppeteer.launch({headless:true,executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--disable-dev-shm-usage']});
+          try{
+            for(const [width,height,touch] of [[320,740,true],[360,920,true],[393,960,true],[430,1000,true],[800,1200,true],[360,900,false]]){
+              const ctx=await browser.createBrowserContext(),page=await ctx.newPage();
+              await page.setViewport({width,height,isMobile:touch,hasTouch:touch,deviceScaleFactor:1});
+              await page.evaluateOnNewDocument(()=>sessionStorage.setItem('nlc-cover-seen','1'));
+              await page.goto('http://127.0.0.1:8765/#/lich-hoc',{waitUntil:'domcontentloaded'});
+              await page.waitForFunction(()=>window.NHI_PLAN_V2?.snapshot().items.length>10,{timeout:30000});
+              await page.evaluate(async()=>{
+                const presets=await fetch('technical-images.json').then(r=>r.json());
+                const d=window.NHI_PLAN_V2.snapshot(),item=d.items.find(x=>presets[x.ko]);
+                if(!item)throw Error('No existing photo card');
+                window.NHI_PLAN_V2.startPractice([item.id],'Photo test');
+                window.NHI_COVER?.close();
+              });
+              await page.waitForSelector('#planBox .pcard',{visible:true});
+              await page.evaluate(()=>document.activeElement?.blur());
+              await page.keyboard.press('Enter');
+              await page.waitForSelector('#planBox .pcard .pfront.nhi-with-image',{visible:true,timeout:15000});
+              await page.waitForFunction(()=>document.querySelector('#planBox .pcard')?.classList.contains('nhi-photo-centered-v157'));
+              await new Promise(r=>setTimeout(r,800));
+              const stats=await page.evaluate(()=>{
+                const card=document.querySelector('#planBox .pcard'),front=card.querySelector('.pfront'),r=card.getBoundingClientRect();
+                const blocks=[...card.querySelectorAll('.card-top,.cicons,.nhi-ko-line,.answer.ko,.vi-under,.nhi-card-note,.nhi-english-v5,.card-illustration,.prate')].filter(e=>e.getClientRects().length).map(e=>{const b=e.getBoundingClientRect();return {name:e.className,left:b.left,right:b.right,center:(b.left+b.right)/2};});
+                return {viewport:innerWidth,card:{left:r.left,right:r.right,center:(r.left+r.right)/2},blocks,scroll:front.scrollWidth-front.clientWidth,layout:getComputedStyle(front).display};
+              });
+              if(stats.scroll>3||stats.layout!=='flex'||stats.blocks.some(x=>x.left<stats.card.left-2||x.right>stats.card.right+2))throw Error('Clipped photo card '+JSON.stringify(stats));
+              for(const x of stats.blocks.filter(x=>/answer ko|vi-under|card-illustration/.test(x.name)))if(Math.abs(x.center-stats.card.center)>12)throw Error('Off-center '+JSON.stringify(stats));
+              console.log('PASS',width,height,JSON.stringify(stats));await ctx.close();
+            }
+          }finally{await browser.close();}
+          JS
