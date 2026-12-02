@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="157">
+<html lang="vi" data-nhi-build="158">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -1537,7 +1537,7 @@ html body #planBox .sdone .pstatus{
 <div class="sheet" id="setSheet" hidden>
   <div class="scrim" data-close></div>
   <div class="sheetbox" role="dialog" aria-modal="true" aria-labelledby="setTitle">
-    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V157</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
+    <div class="sheethead" id="nhiSettingsDragHeader"><div id="nhiSettingsDragHandle" tabindex="0" role="button" aria-label="Di chuyển cửa sổ Cài đặt bằng cách kéo hoặc dùng phím mũi tên"><span aria-hidden="true">✥</span> Kéo để di chuyển</div><h2 id="setTitle">Cài đặt <small style="font-size:11px;font-weight:600;color:var(--muted)" id="nhiBuildVersion">V158</small></h2><button type="button" class="iconbtn sm" data-close aria-label="Đóng" data-ic="x"></button></div>
 
 <script id="nhi-settings-drag-v126">
 (function(){
@@ -6034,14 +6034,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       c.dataset.nhiSharedHeight='v136';
       c.dataset.nhiCardFace=s.flipped?'back':'front';
       c.style.setProperty('min-height','var(--nhi-split-card-height,var(--nhi-card-effective-height))','important');
-      c.style.setProperty('height',f.classList.contains('nhi-with-image')&&!s.editing&&!s.imagePicker?'var(--nhi-split-card-height,var(--nhi-card-effective-height))':'var(--nhi-split-card-height,auto)','important');
+      c.style.setProperty('height',f.classList.contains('nhi-with-image')&&!s.editing&&!s.imagePicker?'var(--nhi-split-card-height,var(--nhi-photo-fit-height,var(--nhi-card-effective-height)))':'var(--nhi-split-card-height,auto)','important');
       c.style.setProperty('max-height','var(--nhi-split-card-height,none)','important');
       // Content without pictures grows naturally; pictured cards keep the existing
       // scrolling content area so notes/comparison never collide with the buttons.
       f.style.setProperty('min-height','0','important');
       f.style.setProperty('height','auto','important');
       f.style.setProperty('max-height','none','important');
-      f.style.setProperty('flex',f.classList.contains('nhi-with-image')&&!s.editing&&!s.imagePicker?'1 1 0':'var(--nhi-split-front-flex,1 0 auto)','important');
+      f.style.setProperty('flex',f.classList.contains('nhi-with-image')&&!s.editing&&!s.imagePicker?'var(--nhi-split-front-flex,var(--nhi-photo-fit-flex,1 1 0))':'var(--nhi-split-front-flex,1 0 auto)','important');
       // The unused background around the entire card should also flip it.
       c.addEventListener('click', function(e) {
         if(e.target.closest('.pfront,.pdel,.pundo,.legendpop,.nhi-card-dictionaries,.nhi-english-v5,figure,button,input,textarea,select,a,[contenteditable]'))return;
@@ -10310,6 +10310,7 @@ html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]
  margin-inline:auto!important;align-items:stretch!important;justify-content:flex-start!important;
 }
 html body:not(.ai-open):not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]{
+ --nhi-photo-fit-height:auto;--nhi-photo-fit-flex:1 0 auto;
  height:auto!important;max-height:none!important;
 }
 html body #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront.nhi-with-image{
