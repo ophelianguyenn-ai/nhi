@@ -11037,6 +11037,686 @@
       "en": "Final payment",
       "ipa": "",
       "source": "manual"
+    },
+    "nhi20261203_acid_1_w1": {
+      "en": "acid replacement trial",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w2": {
+      "en": "experiment plan",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w3": {
+      "en": "control group",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w4": {
+      "en": "experimental group",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w5": {
+      "en": "same lot",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w6": {
+      "en": "lot number",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w7": {
+      "en": "distilled water",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w8": {
+      "en": "electronic balance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w9": {
+      "en": "zero adjustment",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w10": {
+      "en": "glass beaker",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w11": {
+      "en": "hotplate stirrer",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w12": {
+      "en": "magnetic stir bar",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w13": {
+      "en": "dropper",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w14": {
+      "en": "syringe",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w15": {
+      "en": "sample bottle",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w16": {
+      "en": "graduated cylinder",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w17": {
+      "en": "aluminium foil",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w18": {
+      "en": "empty beaker weight",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w19": {
+      "en": "labeling",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_1_w20": {
+      "en": "instrument check",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w1": {
+      "en": "sulfuric acid",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w2": {
+      "en": "oxalic acid",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w3": {
+      "en": "acid solution",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w4": {
+      "en": "undiluted stock solution",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w5": {
+      "en": "diluted solution",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w6": {
+      "en": "acid dosage",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w7": {
+      "en": "mass ratio",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w8": {
+      "en": "mixing ratio",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w9": {
+      "en": "purity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w10": {
+      "en": "anhydrous oxalic acid",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w11": {
+      "en": "oxalic acid dihydrate",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w12": {
+      "en": "dissolution",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w13": {
+      "en": "dilution",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w14": {
+      "en": "stirring speed",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w15": {
+      "en": "stirring time",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w16": {
+      "en": "reaction temperature",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w17": {
+      "en": "temperature deviation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w18": {
+      "en": "heat generation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w19": {
+      "en": "addition conditions",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_2_w20": {
+      "en": "actual dosage",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w1": {
+      "en": "stirring stop",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w2": {
+      "en": "start of settling",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w3": {
+      "en": "settling time",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w4": {
+      "en": "sediment layer",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w5": {
+      "en": "sediment layer height",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w6": {
+      "en": "upper oil layer",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w7": {
+      "en": "phase interface",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w8": {
+      "en": "front-view photography",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w9": {
+      "en": "sampling",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w10": {
+      "en": "sampling time",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w11": {
+      "en": "cumulative sampling mass",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w12": {
+      "en": "sampling position",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w13": {
+      "en": "settling condition",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w14": {
+      "en": "completion of settling",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w15": {
+      "en": "settling rate",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w16": {
+      "en": "phase separation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w17": {
+      "en": "sediment disturbance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w18": {
+      "en": "observation log",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w19": {
+      "en": "night shift duty",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_3_w20": {
+      "en": "water evaporation loss",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w1": {
+      "en": "in-house testing",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w2": {
+      "en": "external analysis",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w3": {
+      "en": "moisture content",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w4": {
+      "en": "acid value",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w5": {
+      "en": "ash content",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w6": {
+      "en": "sulfur content",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w7": {
+      "en": "phosphorus content",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w8": {
+      "en": "potassium",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w9": {
+      "en": "calcium",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w10": {
+      "en": "sodium",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w11": {
+      "en": "viscosity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w12": {
+      "en": "Karl Fischer moisture determination",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w13": {
+      "en": "analytical testing request",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w14": {
+      "en": "test report",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w15": {
+      "en": "testing laboratory",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w16": {
+      "en": "detection limit",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w17": {
+      "en": "measurement unit",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w18": {
+      "en": "analytical method",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w19": {
+      "en": "initial feedstock analysis",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_4_w20": {
+      "en": "analytical result",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w1": {
+      "en": "recovered oil",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w2": {
+      "en": "residual oil",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w3": {
+      "en": "sludge mass",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w4": {
+      "en": "oil recovery rate",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w5": {
+      "en": "loss rate",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w6": {
+      "en": "material balance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w7": {
+      "en": "total input mass",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w8": {
+      "en": "residue",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w9": {
+      "en": "room temperature",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w10": {
+      "en": "sludge test",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w11": {
+      "en": "separated oil volume",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w12": {
+      "en": "scale reading",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w13": {
+      "en": "total sludge generation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w14": {
+      "en": "oil content",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w15": {
+      "en": "mass difference",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w16": {
+      "en": "calculation omission",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w17": {
+      "en": "cumulative sample mass",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_5_w18": {
+      "en": "actual oil loss",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w1": {
+      "en": "quality maintenance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w2": {
+      "en": "acceptance criterion",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w3": {
+      "en": "quality specification",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w4": {
+      "en": "mean value",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w5": {
+      "en": "individual sample",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w6": {
+      "en": "result variation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w7": {
+      "en": "allowable error",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w8": {
+      "en": "specification exceedance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w9": {
+      "en": "equivalent level",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w10": {
+      "en": "reduction effect",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w11": {
+      "en": "estimated value",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w12": {
+      "en": "measured value",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w13": {
+      "en": "reproducibility",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w14": {
+      "en": "repeat experiment",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w15": {
+      "en": "scientific basis",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w16": {
+      "en": "result assessment",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w17": {
+      "en": "preliminary result",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w18": {
+      "en": "additional verification",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w19": {
+      "en": "experiment progress",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_6_w20": {
+      "en": "final report",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w1": {
+      "en": "personal protective equipment",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w2": {
+      "en": "safety goggles",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w3": {
+      "en": "acid-resistant gloves",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w4": {
+      "en": "heat-resistant gloves",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w5": {
+      "en": "protective apron",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w6": {
+      "en": "safety data sheet",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w7": {
+      "en": "risk assessment",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w8": {
+      "en": "chemical splashing",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w9": {
+      "en": "worker exposure",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w10": {
+      "en": "overheating",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w11": {
+      "en": "equipment failure",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w12": {
+      "en": "emergency response",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w13": {
+      "en": "waste acid",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w14": {
+      "en": "waste disposal",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w15": {
+      "en": "no sewer discharge",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w16": {
+      "en": "safety management criteria",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w17": {
+      "en": "work stoppage",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi20261203_acid_7_w18": {
+      "en": "abnormal condition",
+      "ipa": "",
+      "source": "manual"
     }
   }
 }

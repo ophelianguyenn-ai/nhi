@@ -45395,6 +45395,1630 @@
           1
         ]
       ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-01",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · Chuẩn bị thí nghiệm và dụng cụ",
+      "items": [
+        [
+          "nhi20261203_acid_1_w1",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Thí nghiệm thay thế axit",
+          "산 교체 실험",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w2",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Bảng kế hoạch thí nghiệm",
+          "실험 계획표",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w3",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Nhóm đối chứng",
+          "대조군",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w4",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Nhóm thí nghiệm",
+          "실험군",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w5",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Cùng lô nguyên liệu",
+          "동일 로트",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w6",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Mã số lô",
+          "로트 번호",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w7",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Nước cất",
+          "증류수",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w8",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Cân điện tử",
+          "전자저울",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w9",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Chỉnh cân về 0",
+          "영점 조정",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w10",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Cốc thủy tinh thí nghiệm",
+          "유리 비커",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w11",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Máy khuấy từ gia nhiệt",
+          "가열 교반기",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w12",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Cá từ",
+          "자석 교반봉",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w13",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Ống nhỏ giọt",
+          "스포이트",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w14",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Xi lanh",
+          "주사기",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w15",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Chai đựng mẫu",
+          "샘플병",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w16",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Ống đong chia vạch",
+          "눈금 실린더",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w17",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Giấy bạc",
+          "알루미늄 호일",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w18",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Khối lượng cốc rỗng",
+          "빈 비커 무게",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w19",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Dán nhãn",
+          "라벨 부착",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_w20",
+          "w",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Kiểm tra thiết bị đo",
+          "측정기기 점검",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s21",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Chúng tôi sẽ sử dụng nguyên liệu CNSL cùng lô",
+          "같은 로트의 CNSL 원료를 사용하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s22",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Nhóm đối chứng gồm A1 và A2, nhóm thí nghiệm gồm B1 và B2",
+          "대조군은 A1과 A2, 실험군은 B1과 B2로 구분합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s23",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Tôi sẽ cân và ghi lại khối lượng cốc rỗng",
+          "빈 비커의 무게를 재서 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s24",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Cần kiểm tra điểm 0 của cân trước khi thí nghiệm",
+          "실험 전에 저울의 영점을 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s25",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Tôi sẽ ghi trước mã cốc và thời gian lấy mẫu trên chai",
+          "샘플병에 비커 번호와 채취 시간을 미리 표시하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s26",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Đã kiểm tra tình trạng nhiệt kế và máy khuấy gia nhiệt chưa?",
+          "온도계와 가열 교반기의 상태를 확인했습니까?",
+          1
+        ],
+        [
+          "nhi20261203_acid_1_s27",
+          "s",
+          "Chuẩn bị thí nghiệm và dụng cụ",
+          "Tôi sẽ kiểm tra xem đã chuẩn bị đầy đủ dụng cụ thí nghiệm chưa",
+          "실험에 필요한 준비물이 모두 갖춰졌는지 확인하겠습니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-02",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · Axit, điều kiện phản ứng và khuấy",
+      "items": [
+        [
+          "nhi20261203_acid_2_w1",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Axit sulfuric",
+          "황산",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w2",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Axit oxalic",
+          "수산",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w3",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Dung dịch axit",
+          "산 용액",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w4",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Dung dịch gốc trước pha loãng",
+          "희석 전 원액",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w5",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Dung dịch sau pha loãng",
+          "희석 후 용액",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w6",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Lượng axit cấp vào",
+          "산 투입량",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w7",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Tỷ lệ theo khối lượng",
+          "중량비",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w8",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Tỷ lệ phối trộn",
+          "혼합 비율",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w9",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Độ tinh khiết",
+          "순도",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w10",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Axit oxalic khan",
+          "무수 수산",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w11",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Axit oxalic ngậm hai phân tử nước",
+          "수산 이수화물",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w12",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Hòa tan",
+          "용해",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w13",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Pha loãng",
+          "희석",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w14",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Tốc độ khuấy",
+          "교반 속도",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w15",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Thời gian khuấy",
+          "교반 시간",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w16",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Nhiệt độ phản ứng",
+          "반응 온도",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w17",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Độ lệch nhiệt độ",
+          "온도 편차",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w18",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Sự tỏa nhiệt",
+          "발열",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w19",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Điều kiện cấp hóa chất",
+          "투입 조건",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_w20",
+          "w",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Lượng cấp thực tế",
+          "실제 투입량",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s21",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Nhờ xác nhận lượng axit sulfuric tính trước hay sau pha loãng",
+          "황산 사용량이 희석 전 기준인지 희석 후 기준인지 확인 부탁드립니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s22",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Cần xác nhận dạng hóa học và độ tinh khiết của axit oxalic",
+          "수산 제품의 화학적 형태와 순도를 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s23",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Tỷ lệ phối trộn 5:5 có tính theo khối lượng không?",
+          "5대 5의 혼합 비율은 중량 기준입니까?",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s24",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Lượng axit cấp vào vẫn chưa được xác nhận",
+          "산 투입량이 아직 확정되지 않았습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s25",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Cần kiểm soát tốc độ khuấy và nhiệt độ phản ứng ở cùng điều kiện",
+          "교반 속도와 반응 온도를 동일한 조건으로 관리해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s26",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Tôi sẽ ghi lượng cấp thực tế và giờ bắt đầu",
+          "실제 투입량과 시작 시각을 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s27",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Nếu phát sinh sai lệch nhiệt độ khi khuấy tôi sẽ báo ngay",
+          "교반 중 온도 편차가 발생하면 바로 보고하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_2_s28",
+          "s",
+          "Axit, điều kiện phản ứng và khuấy",
+          "Tôi sẽ không bắt đầu công việc trước khi điều kiện thí nghiệm được phê duyệt",
+          "실험 조건이 승인되기 전에는 작업을 시작하지 않겠습니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-03",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · Lắng, lấy mẫu và nhật ký hình ảnh",
+      "items": [
+        [
+          "nhi20261203_acid_3_w1",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Dừng khuấy",
+          "교반 중단",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w2",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Bắt đầu lắng",
+          "침전 시작",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w3",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Thời gian lắng",
+          "침전 시간",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w4",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Lớp cặn lắng",
+          "침전물층",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w5",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Chiều cao lớp cặn",
+          "찌꺼기 층 높이",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w6",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Lớp dầu phía trên",
+          "상부 오일층",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w7",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Ranh giới phân lớp",
+          "층 경계",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w8",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Chụp ảnh chính diện",
+          "정면 촬영",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w9",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Lấy mẫu",
+          "샘플 채취",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w10",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Thời điểm lấy mẫu",
+          "채취 시각",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w11",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Khối lượng mẫu lấy lũy kế",
+          "누적 채취량",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w12",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Vị trí lấy mẫu",
+          "채취 위치",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w13",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Trạng thái lắng",
+          "침전 상태",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w14",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Hoàn thành quá trình lắng",
+          "침전 완료",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w15",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Tốc độ lắng",
+          "침전 속도",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w16",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Sự phân lớp",
+          "층 분리",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w17",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Xáo trộn lớp cặn",
+          "침전층 교란",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w18",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Nhật ký quan sát",
+          "관찰 기록",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w19",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Người trực đêm",
+          "야간 당번",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_w20",
+          "w",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Lượng nước bay hơi",
+          "수분 증발량",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s21",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Tôi sẽ ghi thời điểm dừng khuấy là thời điểm bắt đầu lắng",
+          "교반을 중단한 시각을 침전 시작 시각으로 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s22",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Kế hoạch quy định kiểm tra trạng thái lắng mỗi hai giờ",
+          "계획표에는 침전 상태를 2시간마다 확인하도록 되어 있습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s23",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Tôi sẽ ghi riêng ảnh và kết quả đo theo từng cốc",
+          "비커별로 사진과 측정 결과를 구분해서 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s24",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Tôi sẽ đo chiều cao lớp cặn và lưu ảnh",
+          "찌꺼기 층의 높이를 측정하고 사진을 남기겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s25",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Ranh giới giữa lớp cặn và lớp dầu đã rõ hơn",
+          "침전층과 오일층의 경계가 뚜렷해졌습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s26",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Cần ghi lũy kế khối lượng thực tế của mẫu đã lấy",
+          "채취한 샘플의 실제 중량을 누적 기록해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s27",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Nhờ kiểm tra xem việc kiểm tra tại mốc 20 giờ có bị trùng lặp không",
+          "20시간 시점의 확인이 중복되는지 검토 부탁드립니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s28",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Việc lấy mẫu có thể ảnh hưởng đến trạng thái lắng",
+          "샘플 채취가 침전 상태에 영향을 줄 수 있습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s29",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Tiêu chí xác định hoàn thành lắng vẫn chưa rõ",
+          "침전 완료를 판단하는 기준이 아직 명확하지 않습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_3_s30",
+          "s",
+          "Lắng, lấy mẫu và nhật ký hình ảnh",
+          "Tôi sẽ xác nhận người trực đêm và nội dung bàn giao",
+          "야간 실험의 담당자와 인수인계 사항을 확인하겠습니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-04",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · Kiểm nghiệm nội bộ và phân tích ngoài",
+      "items": [
+        [
+          "nhi20261203_acid_4_w1",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Kiểm nghiệm nội bộ",
+          "사내 검사",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w2",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Phân tích bên ngoài",
+          "외부 분석",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w3",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Hàm lượng nước",
+          "수분 함량",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w4",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Chỉ số axit",
+          "산가",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w5",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Hàm lượng tro",
+          "회분",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w6",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Hàm lượng lưu huỳnh",
+          "황 함량",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w7",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Hàm lượng phốt pho",
+          "인 함량",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w8",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Kali",
+          "칼륨",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w9",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Canxi",
+          "칼슘",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w10",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Natri",
+          "나트륨",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w11",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Độ nhớt",
+          "점도",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w12",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Đo độ ẩm Karl Fischer",
+          "칼피셔 수분 측정",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w13",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Yêu cầu phân tích",
+          "분석 의뢰",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w14",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Phiếu kết quả thử nghiệm",
+          "시험성적서",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w15",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Đơn vị kiểm nghiệm",
+          "분석 기관",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w16",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Giới hạn phát hiện",
+          "검출한계",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w17",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Đơn vị đo",
+          "측정 단위",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w18",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Phương pháp phân tích",
+          "분석 방법",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w19",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Phân tích nguyên liệu ban đầu",
+          "원료 초기 분석",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_w20",
+          "w",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Kết quả phân tích",
+          "분석 결과",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s21",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Tôi sẽ tổng hợp kết quả đo độ ẩm và chỉ số axit theo từng cốc",
+          "수분과 산가 측정 결과를 비커별로 정리하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s22",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Mẫu dầu cuối kỳ được chia riêng cho phân tích tro và phân tích bên ngoài",
+          "최종 오일 샘플은 회분 분석과 외부 분석용으로 구분합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s23",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Các chỉ tiêu phân tích ngoài gồm lưu huỳnh, phốt pho, kali, canxi, natri và độ nhớt",
+          "외부 분석 항목은 황, 인, 칼륨, 칼슘, 나트륨 및 점도입니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s24",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Vui lòng kiểm tra xem có cùng phương pháp phân tích với phiếu kết quả trước đây không",
+          "기존 성적서와 동일한 분석 방법인지 확인해 주세요",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s25",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Cần xác nhận phương pháp phân tích có phù hợp với mẫu CNSL này hay không",
+          "해당 CNSL 시료에 적합한 분석 방법인지 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s26",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Tôi sẽ ghi rõ nhiệt độ và đơn vị đo độ nhớt",
+          "점도의 측정 온도와 단위를 명확히 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s27",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Kết quả phân tích bên ngoài vẫn chưa có",
+          "외부 분석 결과는 아직 나오지 않았습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_4_s28",
+          "s",
+          "Kiểm nghiệm nội bộ và phân tích ngoài",
+          "Ngay khi nhận phiếu kết quả tôi sẽ so sánh và báo cáo",
+          "성적서를 받는 대로 결과를 비교하여 보고하겠습니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-05",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · Thu hồi dầu, thử bùn và hao hụt",
+      "items": [
+        [
+          "nhi20261203_acid_5_w1",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Dầu thu hồi",
+          "회수 오일",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w2",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Dầu tồn dư",
+          "잔류 오일",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w3",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Khối lượng bùn",
+          "슬러지 무게",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w4",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Tỷ lệ thu hồi dầu",
+          "오일 회수율",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w5",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Tỷ lệ hao hụt",
+          "손실률",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w6",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Cân bằng vật chất",
+          "물질수지",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w7",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Tổng khối lượng đầu vào",
+          "전체 투입량",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w8",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Chất tồn dư",
+          "잔류물",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w9",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Nhiệt độ phòng",
+          "상온",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w10",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Thử nghiệm bùn",
+          "슬러지 테스트",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w11",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Thể tích dầu phân tách",
+          "분리된 오일 부피",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w12",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Đọc vạch chia",
+          "눈금 판독",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w13",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Tổng lượng bùn phát sinh",
+          "총 슬러지 발생량",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w14",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Hàm lượng dầu",
+          "오일 함유량",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w15",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Chênh lệch khối lượng",
+          "질량 차이",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w16",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Bỏ sót khi tính toán",
+          "계산 누락",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w17",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Khối lượng mẫu lũy kế",
+          "누적 샘플 중량",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_w18",
+          "w",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Lượng dầu hao hụt thực tế",
+          "실제 오일 손실량",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s19",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Tôi sẽ ghi riêng khối lượng dầu thu hồi và bùn còn lại",
+          "회수된 오일과 남은 슬러지의 무게를 각각 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s20",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Cần kiểm tra mọi mẫu dầu đã lấy đều được tính vào công thức",
+          "채취한 모든 오일 샘플이 계산에 포함되었는지 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s21",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Cần loại trừ khối lượng dụng cụ khi tính khối lượng bùn",
+          "슬러지 중량을 계산할 때 실험기구의 무게를 제외해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s22",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Quan sát trạng thái dầu phân tách từ bùn ở nhiệt độ phòng",
+          "상온에서 슬러지의 오일 분리 상태를 관찰합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s23",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Tôi sẽ ghi thể tích dầu phân tách tại từng mốc thời gian",
+          "각 시간대의 분리된 오일 부피를 기록하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s24",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Khó đánh giá tỷ lệ thu hồi tổng thể chỉ dựa vào lượng dầu phân tách từ bùn mẫu",
+          "슬러지에서 분리된 오일의 양만으로 전체 회수율을 판단하기 어렵습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s25",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Không thể coi toàn bộ nước và tạp chất bị loại bỏ là dầu hao hụt",
+          "제거된 수분과 불순물을 모두 오일 손실로 간주할 수 없습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_5_s26",
+          "s",
+          "Thu hồi dầu, thử bùn và hao hụt",
+          "Cần xác nhận lại cơ sở cân bằng vật chất và tính tỷ lệ hao hụt",
+          "물질수지와 손실률 계산 기준을 다시 확인해야 합니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-06",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · Đánh giá kết quả và báo cáo với sếp",
+      "items": [
+        [
+          "nhi20261203_acid_6_w1",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Duy trì chất lượng",
+          "품질 유지",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w2",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tiêu chí đạt",
+          "합격 기준",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w3",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tiêu chuẩn chất lượng",
+          "품질 기준",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w4",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Giá trị trung bình",
+          "평균값",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w5",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Mẫu riêng lẻ",
+          "개별 시료",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w6",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Độ phân tán kết quả",
+          "결과 편차",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w7",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Sai số cho phép",
+          "허용 오차",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w8",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Vượt giới hạn",
+          "기준 초과",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w9",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Mức tương đương",
+          "동등 수준",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w10",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Hiệu quả giảm",
+          "감소 효과",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w11",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Số liệu dự kiến",
+          "예상 수치",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w12",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Giá trị đo thực tế",
+          "실측값",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w13",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Khả năng tái lập",
+          "재현성",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w14",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Thí nghiệm lặp",
+          "반복 실험",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w15",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Cơ sở khoa học",
+          "과학적 근거",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w16",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Đánh giá kết quả",
+          "결과 판정",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w17",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Kết quả sơ bộ",
+          "잠정 결과",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w18",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Kiểm chứng bổ sung",
+          "추가 검증",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w19",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tiến độ thí nghiệm",
+          "실험 진행 상황",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_w20",
+          "w",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Báo cáo cuối cùng",
+          "최종 보고서",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s21",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Mục tiêu thí nghiệm là duy trì chất lượng, giảm lưu huỳnh, giảm hao hụt và rút ngắn thời gian lắng",
+          "이번 실험의 목적은 품질 유지, 황 함량 감소, 손실률 감소 및 침전 시간 단축입니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s22",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tôi sẽ so sánh cả giá trị trung bình và kết quả đo riêng lẻ của hai nhóm",
+          "대조군과 실험군의 평균값뿐만 아니라 개별 측정값도 비교하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s23",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tiêu chí phốt pho trong kế hoạch là không vượt quá 35 ppm",
+          "계획표의 인 함량 합격 기준은 35ppm 이하입니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s24",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Mức giảm lưu huỳnh phải được xác nhận bằng kết quả phân tích thực tế",
+          "황 함량 감소는 실제 분석 결과를 통해 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s25",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tôi sẽ báo cáo phân biệt số liệu dự kiến và giá trị đo thực tế",
+          "예상 수치와 실측값을 구분하여 보고하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s26",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Khó khẳng định hiệu quả cải thiện chỉ dựa trên kết quả hiện tại",
+          "현재 결과만으로 개선 효과를 단정하기 어렵습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s27",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Cần kiểm chứng bổ sung để xác nhận khả năng tái lập kết quả",
+          "실험 결과의 재현성을 확인하기 위해 추가 검증이 필요합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s28",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Thưa sếp, tôi sẽ tổng hợp tiến độ thí nghiệm đến hiện tại và hình ảnh để báo cáo",
+          "대표님, 현재까지의 실험 진행 상황과 사진을 정리하여 보고드리겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s29",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Tôi sẽ đánh dấu riêng các mục chưa xác nhận",
+          "아직 확인되지 않은 항목은 별도로 표시하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s30",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Khi có kết quả phân tích cuối cùng tôi sẽ so sánh với đối chứng và báo cáo",
+          "최종 분석 결과가 나오면 대조군과 비교하여 보고드리겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_6_s31",
+          "s",
+          "Đánh giá kết quả và báo cáo với sếp",
+          "Kế hoạch còn điểm chưa rõ nên cần xác nhận điều kiện trước khi tiến hành",
+          "실험 계획서에 불명확한 부분이 있어 조건을 확정한 후 진행해야 합니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-acid-07",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài ngày 03.12 · An toàn, sai lệch và xử lý chất thải",
+      "items": [
+        [
+          "nhi20261203_acid_7_w1",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Trang bị bảo hộ",
+          "보호구",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w2",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Kính bảo hộ",
+          "보안경",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w3",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Găng tay chống axit",
+          "내산 장갑",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w4",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Găng tay chịu nhiệt",
+          "내열 장갑",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w5",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Tạp dề bảo hộ",
+          "보호 앞치마",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w6",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Phiếu an toàn hóa chất",
+          "물질안전보건자료",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w7",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Đánh giá rủi ro",
+          "위험성 평가",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w8",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Bắn tóe hóa chất",
+          "화학물질 비산",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w9",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Phơi nhiễm người lao động",
+          "작업자 노출",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w10",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Quá nhiệt",
+          "과열",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w11",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Hư hỏng thiết bị",
+          "장비 고장",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w12",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Ứng phó sự cố",
+          "비상 대응",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w13",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Axit thải",
+          "폐산",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w14",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Xử lý chất thải",
+          "폐기물 처리",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w15",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Cấm xả vào cống",
+          "하수구 배출 금지",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w16",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Tiêu chí quản lý an toàn",
+          "안전관리 기준",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w17",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Dừng công việc",
+          "작업 중단",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_w18",
+          "w",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Phát sinh bất thường",
+          "이상 발생",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s19",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Cần kiểm tra SDS và quy trình an toàn đã phê duyệt trước khi thí nghiệm",
+          "실험 전에 물질안전보건자료와 승인된 안전 절차를 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s20",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Cần đánh giá rủi ro đối với pha loãng axit và công việc ở nhiệt độ cao",
+          "산 희석과 고온 작업에 대한 위험성 평가가 필요합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s21",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Tôi sẽ kiểm tra tình trạng trang bị bảo hộ và thiết bị ứng phó sự cố",
+          "보호구 착용 상태와 비상 대응 장비를 확인하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s22",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Nếu nhiệt độ bất thường hoặc thiết bị hỏng tôi sẽ dừng công việc và báo quản lý",
+          "온도 이상이나 장비 고장이 발생하면 작업을 중단하고 관리자에게 보고하겠습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s23",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Quy trình ứng phó sự cố khi làm việc ban đêm chưa rõ ràng",
+          "야간 작업의 비상 대응 절차가 명확하지 않습니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s24",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Phương pháp xử lý axit thải và bùn phải được người phụ trách phê duyệt",
+          "폐산과 슬러지의 처리 방법은 담당자의 승인을 받아야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s25",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Cần xác nhận hệ thống chứa bùn hiện hữu có thể tiếp nhận axit thải hay không",
+          "기존 슬러지 저장시설이 폐산을 수용할 수 있는지 확인해야 합니다",
+          1
+        ],
+        [
+          "nhi20261203_acid_7_s26",
+          "s",
+          "An toàn, sai lệch và xử lý chất thải",
+          "Không thể tiến hành thí nghiệm nếu điều kiện an toàn chưa được đáp ứng",
+          "안전 조건이 충족되지 않으면 실험을 진행할 수 없습니다",
+          1
+        ]
+      ]
     }
   ]
 }
