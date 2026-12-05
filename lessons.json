@@ -47043,6 +47043,126 @@
           1
         ]
       ]
+    },
+    {
+      "id": "daily-2026-12-05-qc-01",
+      "date": "2026-12-05",
+      "plan": "2026-12-05",
+      "title": "Bài ngày 05.12 · Kiểm soát chất lượng, đóng gói và xuất hàng",
+      "items": [
+        [
+          "nhi20261205_qc_01",
+          "w",
+          "Nhóm & giao tiếp",
+          "nhóm chat toàn thể nhân viên",
+          "전 직원 단체방",
+          1
+        ],
+        [
+          "nhi20261205_qc_02",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "dầu nhập vào và xuất đi",
+          "입고·출고 오일",
+          1
+        ],
+        [
+          "nhi20261205_qc_03",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "người phụ trách đo kiểm chất lượng",
+          "품질 측정 담당자",
+          1
+        ],
+        [
+          "nhi20261205_qc_04",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "trước khi kết thúc ca làm việc",
+          "근무 종료 전까지",
+          1
+        ],
+        [
+          "nhi20261205_qc_05",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "đóng gói bằng thùng/hộp",
+          "박스 포장",
+          1
+        ],
+        [
+          "nhi20261205_qc_06",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "ảnh mẫu trước khi đóng gói",
+          "포장 전 샘플 사진",
+          1
+        ],
+        [
+          "nhi20261205_qc_07",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "bồn ISO tank (bồn chứa vận chuyển)",
+          "아이소탱크",
+          1
+        ],
+        [
+          "nhi20261205_qc_08",
+          "w",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "túi Flexibag dùng vận chuyển hàng lỏng",
+          "플렉시백",
+          1
+        ],
+        [
+          "nhi20261205_qc_09",
+          "s",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "Khi đo chất lượng tất cả các loại dầu nhập vào và xuất đi, hãy đăng kết quả lên nhóm chat toàn thể nhân viên.",
+          "입고·출고되는 모든 오일의 품질을 측정할 때는 측정 결과를 전 직원 단체방에 올려 주세요.",
+          1
+        ],
+        [
+          "nhi20261205_qc_10",
+          "s",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "Hôm nay cũng không thấy ghi chép; đây rõ ràng là nội dung đã được chỉ đạo.",
+          "오늘도 기록이 누락되어 있더군요. 분명히 지시한 사항입니다.",
+          1
+        ],
+        [
+          "nhi20261205_qc_11",
+          "s",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "Người trực tiếp đo chất lượng chỉ cần đăng kết quả lên nhóm là được.",
+          "품질을 측정한 담당자가 결과를 단체방에 올리면 됩니다.",
+          1
+        ],
+        [
+          "nhi20261205_qc_12",
+          "s",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "Hãy tiến hành kiểm tra theo cách này cho đến trước khi kết thúc ca làm việc.",
+          "근무 종료 전까지 이와 같은 방식으로 테스트해 주세요.",
+          1
+        ],
+        [
+          "nhi20261205_qc_13",
+          "s",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "Cần đóng gói bằng thùng; trước khi đóng gói mẫu, hãy chụp ảnh mẫu và chia sẻ.",
+          "박스 포장이 필요하니 샘플 포장 전에 사진을 찍어 공유해 주세요.",
+          1
+        ],
+        [
+          "nhi20261205_qc_14",
+          "s",
+          "Kiểm soát chất lượng, đóng gói và xuất hàng",
+          "Hiện tại giá bồn ISO tank quá cao nên trước mắt có lẽ chỉ xuất hàng bằng Flexibag.",
+          "현재 아이소탱크 가격이 너무 높아서 당분간은 플렉시백으로만 출고할 것 같습니다.",
+          1
+        ]
+      ]
     }
   ]
 }
