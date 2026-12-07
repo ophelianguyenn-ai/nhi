@@ -47163,6 +47163,94 @@
           1
         ]
       ]
+    },
+    {
+      "id": "daily-2026-12-07-logistics-01",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Bài ngày 07.12 · Vận chuyển, giao nhận & kiểm tra CCTV",
+      "items": [
+        [
+          "nhi20261207_logistics_01",
+          "w",
+          "Vận chuyển & giao nhận",
+          "bị móp, bị móp méo (container)",
+          "찌그러지다",
+          1
+        ],
+        [
+          "nhi20261207_logistics_02",
+          "w",
+          "Vận chuyển & giao nhận",
+          "hãng tàu, phía hãng tàu",
+          "선사",
+          1
+        ],
+        [
+          "nhi20261207_logistics_03",
+          "w",
+          "Vận chuyển & giao nhận",
+          "quy trách nhiệm, yêu cầu chịu trách nhiệm",
+          "책임을 묻다",
+          1
+        ],
+        [
+          "nhi20261207_logistics_04",
+          "w",
+          "Vận chuyển & giao nhận",
+          "tại thời điểm xuất container/giao hàng",
+          "출고 당시",
+          1
+        ],
+        [
+          "nhi20261207_logistics_05",
+          "w",
+          "Vận chuyển & giao nhận",
+          "không có bất thường, không có vấn đề gì",
+          "이상이 없다",
+          1
+        ],
+        [
+          "nhi20261207_logistics_06",
+          "w",
+          "Vận chuyển & giao nhận",
+          "hình ảnh/video camera CCTV",
+          "CCTV 영상",
+          1
+        ],
+        [
+          "nhi20261207_logistics_07",
+          "w",
+          "Vận chuyển & giao nhận",
+          "được ghi hình, được quay lại",
+          "촬영되다",
+          1
+        ],
+        [
+          "nhi20261207_logistics_08",
+          "w",
+          "Thiết bị & đo đạc",
+          "kích thước hai bên, kích thước cả hai phía",
+          "양쪽 치수",
+          1
+        ],
+        [
+          "nhi20261207_logistics_09",
+          "s",
+          "Thiết bị & đo đạc",
+          "Hãy gửi lại chiều cao và chiều dài của bồn bùn. Vui lòng gửi kèm kích thước ở cả hai bên.",
+          "슬러지 탱크의 높이와 길이를 다시 보내 주세요. 양쪽 치수도 함께 보내 주세요.",
+          1
+        ],
+        [
+          "nhi20261207_logistics_10",
+          "s",
+          "Vận chuyển & giao nhận",
+          "Sau giờ nghỉ trưa, hãy báo với Trưởng nhóm Đô rằng container Shinheung chuyến 17 bị móp. Để yêu cầu hãng tàu chịu trách nhiệm, cần xác nhận lúc xuất container không có bất thường hay không; hãy hỏi phòng bảo vệ xem có video CCTV ghi lại lúc xuất container chuyến 17 của Shinheung không.",
+          "점심시간이 끝나면 도 팀장님께 신흥 17차 컨테이너가 찌그러져 있다고 전달해 주세요. 선사 측에 책임을 묻기 위해 출고 당시에는 이상이 없었는지 확인해야 하니, 신흥 17차 컨테이너 출고 시 촬영된 CCTV 영상이 있는지 경비실에 확인해 주세요.",
+          1
+        ]
+      ]
     }
   ]
 }
