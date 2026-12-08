@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="158">
+<html lang="vi" data-nhi-build="159">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -646,7 +646,7 @@ section:not([hidden]) > .quiz, section:not([hidden]) > #cardWrap, .list > .row:n
 }
 </style>
 
-<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=20261124-pale-border-v119"></script><script src="recorded-voices-v11.js?v=20261119-banmai-injoon-daily"></script>
+<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=20261124-pale-border-v119"></script><script src="recorded-voices-v11.js?v=159"></script>
 <script src="qrcode.js" defer></script>
 <link rel="stylesheet" href="nhi-seven-fixes-20261117.css?v=1"><link rel="stylesheet" href="refresh-v9.css?v=13"><link rel="stylesheet" href="study-enhancements-v13.css?v=14"><link rel="stylesheet" href="nhi-updates-v1.css?v=1"><link rel="stylesheet" href="nhi-ai-resize-v2.css?v=1"><link rel="stylesheet" href="nhi-study-motion-v3.css?v=3"><link rel="stylesheet" href="nhi-interface-v4.css?v=4"><link rel="stylesheet" href="nhi-interface-v5.css?v=20261113-rollback-stable-v1"><link rel="stylesheet" href="nhi-seasons-v1.css?v=20261113-cartoon-soft-1">
 <link rel="stylesheet" href="nhi-living-garden-v1.css?v=20261113-cartoon-butterflies-v1">
@@ -2359,35 +2359,34 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   }
   async function speak(text, lang, onend, speed) {
     text=speechWithoutBrackets(text);
-    var request = ++speechRequest;
-    speaking = true; pausedSpeech = false;
-    var complete = function () { if (request !== speechRequest) return; speaking = false; if (onend) onend(); };
+    var request=++speechRequest; speaking=true; pausedSpeech=false;
+    var complete=function(){if(request!==speechRequest)return;speaking=false;if(onend)onend();};
     if(!text){complete();return;}
-    lang = lang || 'ko-KR';
-    var pre = lang.slice(0, 2).toLowerCase();
-    if (canSpeak) window.speechSynthesis.cancel();
-    if (window.NHI_AUDIO) {
-      window.NHI_AUDIO.stop();
-      await window.NHI_AUDIO.ready;
-      if (request !== speechRequest) return;
-      var hasChosenVoice=!!(VOICE_PREF[pre]&&voicesFor(pre).some(function(v){return v.voiceURI===VOICE_PREF[pre];}));
-       var hasRegionalVoice=!!preferredRegionalVoice(pre);
-       // Prefer downloaded, verified MP3s for both selected voices:
-       // Vietnamese Ban Mai and Korean InJoon, regardless of installed OS voices.
-       // When a phrase has no recording, the existing device voice stays as fallback.
-       if ((pre==='vi'||pre==='ko'||(!hasChosenVoice&&!hasRegionalVoice)) &&
-           window.NHI_AUDIO.play(text, lang, speed || RATE[state.rate] || 1, complete)) return;
+    lang=lang||'ko-KR';var pre=lang.slice(0,2).toLowerCase(),rate=speed||RATE[state.rate]||1;
+    if(canSpeak){window.speechSynthesis.cancel();if(window.speechSynthesis.paused)window.speechSynthesis.resume();}
+    function deviceFallback(){
+      if(request!==speechRequest)return;
+      if(!canSpeak){toast('Không phát được MP3 Neural và chưa có giọng dự phòng.');complete();return;}
+      try{
+        var u=new SpeechSynthesisUtterance(text.replace(/\[\s*\]/g,' '));
+        u.lang=lang;u.rate=rate;u.onend=complete;
+        u.onerror=function(e){if(request!==speechRequest)return;if(e.error!=='canceled'&&e.error!=='interrupted')toast('Không phát được âm thanh. Hãy kiểm tra quyền âm thanh của trình duyệt.');complete();};
+        var v=pickVoice(pre);
+        if(!v){toast('Câu này chưa có MP3 Neural hoặc giọng dự phòng.');complete();return;}
+        u.voice=v;u.lang=v.lang;window.speechSynthesis.speak(u);
+      }catch(e){complete();}
     }
-    if (!canSpeak) { toast('Câu này chưa có MP3 Neural; trình duyệt chưa có giọng dự phòng.'); complete(); return; }
-    try {
-      var u = new SpeechSynthesisUtterance(text.replace(/\[\s*\]/g, ' '));
-      u.lang = lang; u.rate = (speed || RATE[state.rate] || 1);
-      u.onend = complete; u.onerror = complete;
-      var v = pickVoice(pre);
-      if (!v) { toast('Câu này chưa có MP3 Neural hoặc giọng dự phòng. Bản gốc có âm thanh vẫn nghe được.'); complete(); return; }
-      u.voice = v; u.lang = v.lang;
-      window.speechSynthesis.speak(u);
-    } catch (e) { complete(); }
+    if(window.NHI_AUDIO){
+      window.NHI_AUDIO.stop();
+      // Do not yield the trusted key/click event once the manifest is ready.
+      if(!window.NHI_AUDIO.isReady())await window.NHI_AUDIO.ready;
+      if(request!==speechRequest)return;
+      var hasChosenVoice=!!(VOICE_PREF[pre]&&voicesFor(pre).some(function(v){return v.voiceURI===VOICE_PREF[pre];}));
+      var hasRegionalVoice=!!preferredRegionalVoice(pre);
+      if((pre==='vi'||pre==='ko'||(!hasChosenVoice&&!hasRegionalVoice))&&
+         window.NHI_AUDIO.play(text,lang,rate,complete,deviceFallback))return;
+    }
+    deviceFallback();
   }
   document.addEventListener('visibilitychange',function(){if(document.hidden)stopSpeech();});
   window.NHI_SPEECH = {speak:speak, clean:speechWithoutBrackets, stop:stopSpeech, toggle:toggleSpeech,
@@ -3868,7 +3867,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var previousOffsets=normalizedOffsets(JSON.parse(lsGet(REVIEW_OFFSET_KEY)||'null'));
       if(previousOffsets)OFFSETS=previousOffsets;
     }catch(_e){}
-    var SECS = ['done', 'known', 'hard', 'del', 'rate', 'hl', 'hl2', 'hlc', 'ed', 'hj', 'img', 'note', 'fmt', 'enHard', 'merged', 'reviewOffsets'];
+    var SECS = ['done', 'known', 'hard', 'del', 'rate', 'hl', 'hl2', 'hlc', 'ed', 'hj', 'img', 'note', 'fmt', 'enHard', 'merged', 'reviewOffsets', 'added'];
     var RATE_NAME = { known: 'Biết rồi', hard: 'Khó', mid: 'Bình thường' };
     var ST_ICON = { done: '✓', today: '●', late: '!', next: '○', future: '○' };
     // every colour here is dark enough for white text; no reds or oranges, so a day never looks "overdue"
@@ -4167,8 +4166,58 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         });
       });
     }
+    // User-added words are independent per-card records, not snapshots of lessons.json.
+    function applyAddedVocabulary(){
+      Object.keys(ps.added).sort(function(a,b){return (ps.added[a].t||0)-(ps.added[b].t||0)||a.localeCompare(b);}).forEach(function(id){
+        var r=val('added',id), L=r&&BY_LESSON[r.lesson];
+        if(!L||!r.vi||!r.ko||!/^uv[a-z0-9]+$/.test(id))return;
+        if(ITEMS[id]&&L.ownIds.indexOf(id)<0)return;
+        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,note:String(r.note||'')};
+        applyEd(id);
+        if(L.ownIds.indexOf(id)<0)L.ownIds.push(id);
+        if(L.ids.indexOf(id)<0)L.ids.push(id);
+      });
+    }
+    function addVocabulary(L,vi,ko,topic,note){
+      L=BY_LESSON[L.id];
+      vi=String(vi||'').trim();ko=String(ko||'').trim();
+      if(!L||!loaded)throw Error('Không tìm thấy học phần.');
+      if(!vi||!ko)throw Error('Nhập đầy đủ tiếng Việt và tiếng Hàn.');
+      if(L.ids.some(function(id){var it=ITEMS[id];return alive(id)&&it.vi.trim().normalize('NFC').toLowerCase()===vi.normalize('NFC').toLowerCase()&&it.ko.trim().normalize('NFC')===ko.normalize('NFC');}))throw Error('Từ vựng này đã có trong học phần.');
+      var id;do{id=uid('uv');}while(ITEMS[id]||ps.added[id]);
+      put('added',id,{lesson:L.id,vi:vi,ko:ko,topic:String(topic||'Từ thông dụng'),note:String(note||'').trim()});
+      applyMergedLessons();
+      // Preserve completed reviews and the existing queue/order. New words are
+      // appended to a paused scheduled session when it is resumed.
+      onData();SYNC.flush();return id;
+    }
+    function appendNewWords(L,q){
+      if(!L)return q;
+      return q.concat(L.ids.filter(function(id){return alive(id)&&val('added',id)&&q.indexOf(id)<0;}));
+    }
+    function openAddVocabulary(L){
+      var old=document.getElementById('nhiAddVocabulary');if(old)old.remove();
+      var dlg=el('dialog');dlg.id='nhiAddVocabulary';dlg.setAttribute('aria-labelledby','nhiAddVocabularyTitle');
+      dlg.style.cssText='width:min(520px,calc(100% - 24px));box-sizing:border-box;max-height:90dvh;overflow:auto;border:2px solid var(--line);border-radius:24px;padding:20px;background:var(--surface);color:var(--ink);box-shadow:var(--sh-2)';
+      var form=el('form','panel');form.style.cssText='display:grid;gap:12px;min-width:0';
+      var head=el('div','sheethead'),title=el('h2',null,'Thêm từ vựng');title.id='nhiAddVocabularyTitle';head.appendChild(title);head.appendChild(btn('ghost','×',function(){dlg.close();},'Đóng'));form.appendChild(head);
+      form.appendChild(el('p','listinfo',titleMain(L)));
+      var vi=txt('vi','Nhập nghĩa tiếng Việt'),ko=txt('ko','Nhập từ tiếng Hàn');
+      vi.required=ko.required=true;vi.maxLength=ko.maxLength=600;ko.lang='ko';
+      form.appendChild(labeled('Tiếng Việt',vi));form.appendChild(labeled('Tiếng Hàn',ko));
+      var topic=el('select','field');topic.name='topic';
+      var topics=Array.from(new Set(topTopics(L,100).concat(Object.keys(TOPIC_COLORS))));
+      topics.forEach(function(t){topic.appendChild(new Option(t,t));});
+      form.appendChild(labeled('Chủ đề',topic));
+      var note=el('textarea','field');note.name='note';note.rows=3;note.maxLength=3000;form.appendChild(labeled('Ghi chú (không bắt buộc)',note));
+      var error=el('p','notice');error.setAttribute('role','alert');form.appendChild(error);
+      var submit=el('button','primary','Lưu từ vựng');submit.type='submit';form.appendChild(submit);
+      form.addEventListener('submit',function(e){e.preventDefault();error.textContent='';try{addVocabulary(L,vi.value,ko.value,topic.value,note.value);dlg.close();render();toast('Đã thêm từ vựng vào học phần.');}catch(ex){error.textContent=ex.message;}});
+      dlg.appendChild(form);document.body.appendChild(dlg);dlg.addEventListener('close',function(){dlg.remove();});dlg.showModal();vi.focus();
+    }
     function applyMergedLessons() {
       resetMergedOwnership();
+      applyAddedVocabulary();
       LESSONS.forEach(function (from) {
         var toId = mergeDestination(from.id), to = toId && BY_LESSON[toId];
         if (!to || to.id === from.id) return;
@@ -4800,6 +4849,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         } else if (oldCard.childNodes.length) v.appendChild(oldCard);
         else v.appendChild(el('p','notice','Đã xảy ra lỗi hiển thị. Hãy tải lại trang để tiếp tục học; tiến độ không bị xoá.'));
       }
+      if(inSess&&sess&&v.querySelector('.pcard'))readPlanFace(sess);
       // Do not jump to the top when the learner flips or moves to the next card.
       if (inSess && !fresh && previousScroll > 12) {
         requestAnimationFrame(function () {
@@ -4892,6 +4942,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         q = before > 0 ? original.slice(0, before).concat(rs) : rs.slice();
         if (before > 0) restored = { queue: q.slice(), pos: before };
       } else q = ordered(L.ids);
+      if(restored&&(!restored.kind||restored.kind==='lesson'))q=appendNewWords(L,q);
       delete resume[L.id]; delete resumeFull[L.id]; save();
       if (location.hash !== '#/bai/' + L.id) { history.pushState(null, '', location.pathname + location.search + '#/bai/' + L.id); page = L.id; document.body.classList.add('plan-page'); }
       start(restored && restored.kind ? restored.kind : (!cur || (cur.step>0&&(cur.st==='next'||cur.st==='future')) ? 'free' : 'lesson'),
@@ -5324,7 +5375,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       });
       modes.appendChild(actions);hd.appendChild(modes);
       wrap.appendChild(hd);
-      var body = el('div', 'quiz'); body.appendChild(contentBlock(L.ids,L.id)); wrap.appendChild(body);
+      var body = el('div', 'quiz');
+      var addWord=btn('ghost nhi-add-vocabulary','+ Thêm từ vựng',function(){openAddVocabulary(L);});
+      addWord.id='nhiAddVocabularyBtn';body.appendChild(addWord);body.appendChild(contentBlock(L.ids,L.id)); wrap.appendChild(body);
       v.appendChild(wrap);
     }
 
@@ -5392,6 +5445,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           leave();
           return;
         }
+        if(sess.kind==='lesson'&&!sess.recorded)sess.queue=appendNewWords(sess.L,sess.queue);
         state.mode='plan';
       } catch (e) { sess = null; }
     }
@@ -5412,7 +5466,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         celebrated: !!(restored && restored.celebrated),
         recordOnDone: !!(restored && restored.recordOnDone) || kind === 'lesson' };
       expireUndo(); stopSpeech();
-      anim = 'next'; saveSess(); render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      anim = 'next'; readPlanFace(sess); saveSess(); render(); window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     function leave() {
       if (!sess) return;
@@ -6198,7 +6252,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           }
         });
       }
-      if (!s.flipped && !s.editing && !s.imagePicker && s.spoken !== s.pos) { s.spoken = s.pos; if(state.autoVi)speak(it.vi, 'vi-VN'); }
+      // Speech is triggered by navigation or render() after a successful card mount.
+    }
+    function readPlanFace(s){
+      if(!s||s.editing||s.imagePicker||s.spoken===s.pos||s.pos>=s.queue.length||!alive(s.queue[s.pos]))return;
+      s.spoken=s.pos;
+      var it=ITEMS[s.queue[s.pos]];
+      if(state.autoVi)speak(s.flipped?it.ko:it.vi,s.flipped?'ko-KR':'vi-VN');
     }
     function flip() {
       if(ratingPending&&pendingRatingFinish)pendingRatingFinish();
@@ -6233,7 +6293,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear();
       sess.selectedKo=''; sess.pos = n; sess.spoken=-1; sess.flipped = false; sess.hanja = false; sess.editing = false; sess.imagePicker = false;
       legendOpen = false; flipping = false; anim = d > 0 ? 'next' : 'prev';
-      haptic(6); saveSess(); render();
+      readPlanFace(sess);haptic(6); saveSess(); render();
     }
     function rate(k) {
       if(!sess||ratingPending||sess.pos>=sess.queue.length)return;
@@ -6296,7 +6356,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         else if(k==='mid'&&s.kind==='hard'&&val('hard',id))put('hard',id,null);
         advanceUndoOnNavigation();haptic(14);s.selectedKo='';s.spoken=-1;s.pos++;
         s.flipped=false;s.hanja=false;s.editing=false;s.imagePicker=false;
-        legendOpen=false;flipping=false;anim='next';saveSess();render();
+        legendOpen=false;flipping=false;anim='next';readPlanFace(s);saveSess();render();
       }
       pendingRatingFinish=finish;
       if(animated)setTimeout(finish,430);else finish();
