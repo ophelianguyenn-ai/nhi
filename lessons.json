@@ -37813,6 +37813,998 @@
           "chỉ cần nhận là được",
           "받기만 하면 되다",
           1
+        ],
+        [
+          "nhi_backfill_20261208_0144",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Đã xem xét nguyên nhân hao hụt theo chất lượng nguyên liệu, tải sản xuất, tồn kho và cân đo, công đoạn phân tách và thu hồi.",
+          "생산 손실의 원인을 원료 품질, 생산부하, 재고·계량, 분리·회수 공정으로 나누어 검토했습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0145",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Lượng bùn xuất chỉ là chỉ số hỗ trợ, không đồng nhất với khối lượng CNSL bị mất.",
+          "슬러지 반출량은 보조 지표이며 손실된 CNSL의 질량과 동일하지 않습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0146",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Do đó cần đối chiếu thời điểm chốt trước khi xác nhận chính thức.",
+          "따라서 최종 확정 전 마감시각을 대조해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0147",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Hai tỷ lệ là kết quả tính lại có điều kiện, không phải số liệu chính thức.",
+          "두 비율은 조건부 재계산이며 공식 수치가 아닙니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0148",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Do đó không thể khẳng định các số liệu là mức tăng hao hụt chính xác theo thời gian.",
+          "따라서 수치를 시간에 따른 확정적 손실률 상승으로 단정할 수 없습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0149",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Đã tính trung bình gia quyền các mẫu QC theo khối lượng nhập thực tế để so sánh độ ẩm và hàm lượng cặn.",
+          "QC 파일의 샘플을 실제 입고중량으로 가중평균하여 수분과 침전물 함량을 비교했습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0150",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Tuy nhiên chưa bảo đảm lô nguyên liệu, điều kiện lấy mẫu và phương pháp thử giống nhau; không được quy trực tiếp mức tăng hao hụt cho chênh lệch này.",
+          "다만 원료 로트·시료 채취 조건·시험방법이 동일하다는 보증은 없으며, 이를 손실률 증가분과 직접 일대일 대응시키면 안 됩니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0151",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Tro và cặn có thể trùng nhau nên không cộng hai chỉ tiêu nếu chưa kiểm chứng riêng.",
+          "회분(Ash)과 침전물은 중복될 수 있으므로 별도의 검증 없이 서로 더하지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0152",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Khi tải sản xuất cao, nếu không đủ thời gian phân tách, lọc, gia nhiệt và luân chuyển bồn thì dầu tồn dư và biến động quy trình có thể tăng.",
+          "생산부하가 높을 때 분리·여과·가열·탱크 순환시간이 충분하지 않으면 잔류유 증가 및 공정 변동성이 생길 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0153",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần dữ liệu công suất thiết kế và tải thực tế của từng thiết bị.",
+          "설비별 설계용량과 실제 부하 자료가 필요합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0154",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Nếu thời điểm đo tồn nguyên liệu và thành phẩm không khớp giờ nhập xuất, tỷ lệ hao hụt sẽ thay đổi lớn.",
+          "원료·제품 재고의 측정시각이 다른 입출고 시간과 맞지 않으면 손실률이 크게 달라집니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0155",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần khảo sát lượng bám lại, rò rỉ và lịch sử vệ sinh của thiết bị cũ.",
+          "노후 설비의 부착잔량, 누출 및 청소 이력도 같이 조사해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0156",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Khối lượng xuất là tổng khối lượng chất thải, không phải khối lượng CNSL nguyên chất bị mất.",
+          "반출량은 배출물 총중량이며 순수 CNSL 손실량이 아닙니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0157",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Giả thuyết chính là mỗi khi bồn đầy có thể phải xuất hỗn hợp trước khi hoàn tất phân tách.",
+          "핵심 가설은 저장탱크가 찰 때마다 분리 완료 전에 혼합물을 반출해야 할 수 있다는 점입니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0158",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Tuy nhiên tổng khối lượng bùn xuất không đồng nghĩa lượng CNSL bị mất có thể thu hồi.",
+          "하지만 반출 슬러지의 총중량이 곧 회수 가능한 CNSL 손실량은 아닙니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0159",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Để đánh giá chính xác cần đo phần trăm khối lượng dầu tồn dư.",
+          "정확한 평가를 위해서는 잔류 유분의 질량백분율 측정이 필요합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0160",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Nước và cặn không liên quan đến sản lượng thành phẩm cũng nằm trong khối lượng xuất.",
+          "완제품 생산과 무관한 물·침전물도 반출 중량에 포함됩니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0161",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Đây là chỉ số so sánh vận hành, không phải tỷ lệ hao hụt.",
+          "이는 운영 비교지표이지 손실률이 아닙니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0162",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Do thiếu dung tích hữu dụng, lưu lượng vào thực tế và lưu lượng dầu thu hồi lúc vận hành, không thể tính thời gian lưu.",
+          "가동 중 유효용량·실제 유입유량·분리유 회수유량이 없으므로 체류시간은 산출할 수 없습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0163",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Nếu chỉ chia dung tích bồn cho lượng xuất thì chỉ tính được số ngày quy đổi theo lượng xuất.",
+          "단순히 탱크용적을 반출량으로 나누면 “반출량에 대한 환산일수”만 계산됩니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0164",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Chưa xác định bùn xuất chứa bao nhiêu phần trăm dầu.",
+          "반출 슬러지에 유분이 몇 % 포함되는지는 아직 확인되지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0165",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Đây chỉ là ví dụ, không phải kết quả phân tích mẫu.",
+          "이는 예시일 뿐 시료 분석결과가 아닙니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0166",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Lấy mẫu đầu, giữa và cuối ở từng xe xuất bùn để tạo mẫu đại diện hỗn hợp rồi đo dầu, nước, chất rắn và khối lượng riêng.",
+          "반출 차량별로 초기·중간·종료 시점의 시료를 채취해 혼합 대표시료를 만들고, 유분·수분·고형물 함량과 밀도를 측정합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0167",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần ghi tồn nguyên liệu, thành phẩm và tồn trung gian cùng thời điểm để đối chiếu cân bằng vật chất.",
+          "같은 시점의 원료·제품·중간재고량을 기록하여 물질수지를 대조해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0168",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Lượng mẫu, nhiệt độ và thời gian của từng điều kiện không giống nhau; độ tinh khiết và tính lặp lại của lớp tách cũng chưa được kiểm chứng.",
+          "각 조건의 시료량·온도·시간이 동일하지 않고, 분리층의 순도나 반복성도 검증되지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0169",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần đánh giá an toàn nhiệt, độ phù hợp của thiết bị và chi phí năng lượng trước khi áp dụng tại hiện trường.",
+          "현장 적용 전 열안전·설비적합성·에너지비용 검토가 필요합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0170",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần so sánh từng tháng bằng dữ liệu cùng mốc thời gian.",
+          "동일 기준 시각의 데이터로 월별 비교를 해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0171",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Thử nghiệm thể hiện quan sát bằng mắt thường khi lắng tự nhiên và ở các mức nhiệt gia nhiệt khác nhau.",
+          "시험은 자연 침전과 서로 다른 가열온도에서의 육안 관찰을 보여줍니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0172",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Thử nghiệm lắng tự nhiên khác về lượng mẫu và thời gian quan sát.",
+          "자연 침전 시험은 시료량과 관찰시간이 다릅니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0173",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Nếu chỉ lắp ống gia nhiệt mà bồn vẫn nhanh đầy thì hiệu quả thu hồi có thể bị hạn chế.",
+          "가열 배관만 설치해도 탱크가 빨리 차면 회수효과가 제한될 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0174",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Trước khi áp dụng nhiệt độ cao cần đánh giá riêng biến đổi tính chất mẫu, độ an toàn, năng lực trao đổi nhiệt, nhiệt độ chất lỏng thực tế và chi phí vận hành.",
+          "고온 적용 전에는 시료 성상변화, 안전성, 열교환능력, 실제액온 및 운전비를 별도 검토해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0175",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần đánh giá tổng hợp QC nguyên liệu, thời gian lưu, đo dầu thu hồi và bổ sung thiết bị thay vì chỉ xét ống gia nhiệt.",
+          "단일 가열 배관 방안보다 원료 QC, 체류시간 확보, 회수유 측정과 설비 보완을 통합하여 판단해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0176",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Để tính lượng hao hụt có thể giảm nhờ thiết bị mới, cần đo hàm lượng dầu trong bùn xuất, tỷ lệ thu hồi khả thi, chi phí duy trì thêm và giá trị kinh tế dầu thu hồi.",
+          "새 설비로 절감할 수 있는 손실량을 계산하려면 반출 슬러지 내 실제 유분 함량, 기술적 회수가능율, 추가 유지비 및 회수유의 경제적 가치를 측정해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0177",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Do thiếu dữ liệu, chưa xác định số tấn có thể thu hồi hoặc thời gian hoàn vốn.",
+          "자료가 없으므로 회수가능 톤수나 투자회수기간을 확정하지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0178",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Dữ liệu QC cho thấy khả năng cặn tăng; thử gia nhiệt cho thấy lượng lớp phân tách tăng ở một số điều kiện.",
+          "원료 QC 자료는 침전물 증가 가능성을 보여주며, 가열시험은 일부 조건에서 분리층 형성량이 증가함을 보여줍니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0179",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Tuy nhiên chưa kiểm chứng được chỉ gia nhiệt có thể giảm hao hụt thực tế đến mức nào.",
+          "그러나 가열 단독으로 현장 손실이 어느 정도 줄어드는지는 아직 검증되지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0180",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Cần kiểm tra đồng thời tải sản xuất, sai số tồn kho, thời gian lưu và tình trạng thiết bị.",
+          "생산부하·재고오차·체류시간·설비상태를 함께 점검해야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0181",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Giai đoạn này là đánh giá kỹ thuật và kinh tế, chưa phải đề nghị phê duyệt đầu tư cuối cùng.",
+          "본 단계는 기술·경제성 검토이며 최종 투자 승인 요청이 아닙니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0182",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Khi thay đổi số liệu, sửa ô nhập màu vàng trên Google Sheets thì biểu đồ tự cập nhật.",
+          "수치 변경 시 아래 Google Sheets에서 노란색 입력셀을 수정하면 차트가 자동 갱신됩니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0183",
+          "s",
+          "Báo cáo hao hụt 20/11 · Bản nguồn Drive",
+          "Hình ảnh trong tài liệu hiện tại không tự thay đổi nên phải sao chép và dán biểu đồ mới.",
+          "현재 문서의 이미지는 자동으로 바뀌지 않으므로 새 차트를 복사하여 붙여넣어야 합니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0184",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tồn kho và cân đo",
+          "재고·계량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0185",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Chỉ số hỗ trợ",
+          "보조 지표",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0186",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thời điểm cân hoàn tất",
+          "계근 완료시각",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0187",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thời điểm chốt",
+          "마감시각",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0188",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Xác nhận cuối cùng",
+          "최종 확정",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0189",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thời điểm ghi nhận giao dịch",
+          "거래 귀속시점",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0190",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tính toán lại có điều kiện",
+          "조건부 재계산",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0191",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Số liệu chính thức",
+          "공식 수치",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0192",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Cân bằng tồn kho tổng hợp",
+          "통합 재고수지",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0193",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Công thức tính có phân tách",
+          "구분 산식",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0194",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Mẫu số",
+          "분모",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0195",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Theo thời gian",
+          "시간에 따른",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0196",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Mang tính khẳng định",
+          "확정적",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0197",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Khẳng định dứt khoát",
+          "단정하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0198",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Trung bình gia quyền",
+          "가중평균",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0199",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Khối lượng nhập",
+          "입고중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0200",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Mẫu tham chiếu",
+          "참조 시료",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0201",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Điều kiện lấy mẫu",
+          "시료 채취 조건",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0202",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Đối ứng một-một",
+          "일대일 대응시키다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0203",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Biến động chất lượng nguyên liệu",
+          "원료 품질 변동",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0204",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Dầu bị cuốn theo",
+          "유분이 동반되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0205",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Vận hành liên tục thời gian dài",
+          "장시간 연속운전",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0206",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thời gian luân chuyển bồn",
+          "탱크 순환시간",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0207",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tăng lượng dầu tồn dư",
+          "잔류유 증가",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0208",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Biến động quy trình",
+          "공정 변동성",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0209",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Công suất/dung tích thiết kế",
+          "설계용량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0210",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tải thực tế",
+          "실제 부하",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0211",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Sai lệch tồn kho trung gian",
+          "중간재고 불일치",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0212",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thiết bị xuống cấp",
+          "노후 설비",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0213",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Lượng còn bám lại",
+          "부착잔량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0214",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Lịch sử vệ sinh",
+          "청소 이력",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0215",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Dầu chưa thu hồi",
+          "미회수 오일",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0216",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tổng khối lượng chất thải",
+          "배출물 총중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0217",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Khối lượng CNSL nguyên chất thất thoát",
+          "순수 CNSL 손실량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0218",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Dung tích danh nghĩa",
+          "명목용적",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0219",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Dầu chưa phân tách",
+          "미분리 유분",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0220",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Giả thuyết trọng tâm",
+          "핵심 가설",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0221",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Phần trăm khối lượng",
+          "질량백분율",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0222",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Lưu lượng đầu vào",
+          "유입유량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0223",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Số ngày quy đổi",
+          "환산일수",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0224",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Công đoạn gây điểm nghẽn",
+          "병목공정",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0225",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tỷ lệ khối lượng",
+          "질량비율",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0226",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tỷ lệ thu hồi khả thi về kỹ thuật",
+          "기술적 회수가능율",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0227",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Mẫu hỗn hợp đại diện",
+          "혼합 대표시료",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0228",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Độ tinh khiết của lớp tách",
+          "분리층의 순도",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0229",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tính lặp lại",
+          "반복성",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0230",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "An toàn nhiệt",
+          "열안전",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0231",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Mức độ phù hợp của thiết bị",
+          "설비적합성",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0232",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Chi phí năng lượng",
+          "에너지비용",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0233",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thời gian quan sát giống nhau",
+          "동일 관찰시간",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0234",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Số lần lặp",
+          "반복횟수",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0235",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Lượng năng lượng đưa vào",
+          "에너지 투입량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0236",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Định lượng nguyên nhân hao hụt",
+          "손실 원인을 정량화하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0237",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tiêu chí ra quyết định",
+          "의사결정 기준",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0238",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Chỉ số quản lý",
+          "관리지표",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0239",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Lượng nhiệt sử dụng",
+          "열사용량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0240",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Quan sát bằng mắt thường",
+          "육안 관찰",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0241",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tổng thể tích mẫu",
+          "시료 총부피",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0242",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Phân tích độ tinh khiết dầu",
+          "유분순도 분석",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0243",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Lượng nhiệt tiêu thụ",
+          "열소비량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0244",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Biến đổi tính chất mẫu",
+          "시료 성상변화",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0245",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Năng lực trao đổi nhiệt",
+          "열교환능력",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0246",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Nhiệt độ chất lỏng thực tế",
+          "실제액온",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0247",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Chi phí vận hành",
+          "운전비",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0248",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Chi phí duy trì bổ sung",
+          "추가 유지비",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0249",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thời gian hoàn vốn",
+          "투자회수기간",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0250",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Sai số tồn kho",
+          "재고오차",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0251",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Tính toán lại hao hụt",
+          "손실 재정산",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0252",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Thiết kế cơ sở",
+          "기본설계",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0253",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Đề nghị phê duyệt",
+          "결재 요청",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0254",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Phê duyệt đầu tư cuối cùng",
+          "최종 투자 승인",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0255",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Quy tắc chốt số liệu",
+          "마감규칙",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0256",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Ô nhập dữ liệu",
+          "입력셀",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0257",
+          "w",
+          "Báo cáo hao hụt 20/11 · Từ và cụm từ",
+          "Được cập nhật tự động",
+          "자동 갱신되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0258",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Không đồng nhất với",
+          "-와/과 동일하지 않다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0259",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Nếu giả định rằng",
+          "-라고 가정하면",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0260",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Không thể khẳng định là",
+          "-로 단정할 수 없다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0261",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Không có gì bảo đảm rằng",
+          "-다는 보증은 없다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0262",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Không có, không thực hiện",
+          "-없이",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0263",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Chỉ là",
+          "-일 뿐",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0264",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Vẫn chưa xác định liệu",
+          "-는지 아직 확인되지 않았다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0265",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Nếu muốn làm thì",
+          "-으려면",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0266",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Vẫn chưa được kiểm chứng liệu",
+          "-는지는 아직 검증되지 않았다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0267",
+          "w",
+          "Ngữ pháp · Báo cáo hao hụt",
+          "Là ... chứ không phải ...",
+          "-이지 ... 아니다",
+          1
         ]
       ]
     },
@@ -47248,6 +48240,1478 @@
           "Vận chuyển & giao nhận",
           "Sau giờ nghỉ trưa, hãy báo với Trưởng nhóm Đô rằng container Shinheung chuyến 17 bị móp. Để yêu cầu hãng tàu chịu trách nhiệm, cần xác nhận lúc xuất container không có bất thường hay không; hãy hỏi phòng bảo vệ xem có video CCTV ghi lại lúc xuất container chuyến 17 của Shinheung không.",
           "점심시간이 끝나면 도 팀장님께 신흥 17차 컨테이너가 찌그러져 있다고 전달해 주세요. 선사 측에 책임을 묻기 위해 출고 당시에는 이상이 없었는지 확인해야 하니, 신흥 17차 컨테이너 출고 시 촬영된 CCTV 영상이 있는지 경비실에 확인해 주세요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0268",
+          "s",
+          "Thi công · Hội thoại nguồn 07/12",
+          "Có thể thi công, nhưng khi phá vách ngăn giữa thì gạch, đá và mảnh bê tông chắc chắn sẽ rơi xuống.",
+          "공사는 가능하지만, 중간 칸막이 벽을 철거할 때 벽돌이나 돌, 콘크리트 파편이 아래로 떨어질 수밖에 없어요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0269",
+          "s",
+          "Thi công · Hội thoại nguồn 07/12",
+          "Dù che chắn kỹ đến đâu cũng không thể ngăn hoàn toàn.",
+          "아무리 보양 작업을 철저히 해도 완전히 막을 수는 없어요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0270",
+          "s",
+          "Thi công · Hội thoại nguồn 07/12",
+          "Khi kỳ nghỉ Tết đến gần, công nhân thường về quê.",
+          "설 연휴가 다가오면 보통 인부들이 고향으로 돌아가요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0271",
+          "s",
+          "Thi công · Dịch lại câu nguồn 07/12",
+          "Nếu trả lương cao hơn thì họ có thể ở lại làm, nhưng dịp Tết trạm bê tông không hoạt động nên chưa biết lấy bê tông ở đâu.",
+          "인건비를 더 많이 지급하면 남아서 일할 수도 있겠지만, 설 연휴에는 레미콘 공장도 가동하지 않아서 어디서 콘크리트를 공급받아야 할지 모르겠어요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0272",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Vách ngăn trung gian",
+          "중간 칸막이 벽",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0273",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Phá dỡ vách ngăn",
+          "칸막이 벽을 철거하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0274",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Mảnh vỡ bê tông",
+          "콘크리트 파편",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0275",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Công tác che chắn bảo vệ",
+          "보양 작업",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0276",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Che chắn bảo vệ kỹ lưỡng",
+          "보양 작업을 철저히 하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0277",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Kỳ nghỉ Tết",
+          "설 연휴",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0278",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Công nhân lao động",
+          "인부",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0279",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Chi trả chi phí nhân công",
+          "인건비를 지급하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0280",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Trạm bê tông thương phẩm",
+          "레미콘 공장",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0281",
+          "w",
+          "Thi công · Từ và cụm từ",
+          "Được cung cấp, nhận nguồn cung",
+          "공급받다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0282",
+          "w",
+          "Ngữ pháp · Hội thoại",
+          "Không thể tránh khỏi, buộc phải",
+          "-을 수밖에 없다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0283",
+          "w",
+          "Ngữ pháp · Hội thoại",
+          "Dù ... đến mức nào",
+          "아무리 -아/어도",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0284",
+          "w",
+          "Ngữ pháp · Hội thoại",
+          "Có thể ... nhưng",
+          "-을 수도 있겠지만",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0285",
+          "w",
+          "Ngữ pháp · Hội thoại",
+          "Không biết nên/phải làm gì",
+          "-아/어야 할지 모르겠다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-11-30-nhi-extracted",
+      "date": "2026-11-30",
+      "plan": "2026-11-30",
+      "title": "Bài ngày 30.11 · Quy trình sản xuất CNSL và phụ lục",
+      "items": [
+        [
+          "nhi_backfill_20261208_0000",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Tiếp nhận nguyên liệu CNSL thô đạt tiêu chuẩn chất lượng, xác nhận khối lượng nhập thực tế và chuẩn bị hóa chất cần thiết cho công đoạn khử muối.",
+          "품질 기준에 적합한 Crude CNSL 원료를 입고하고 실제 입고 중량을 확인하며, 탈염 공정에 필요한 화학약품을 준비한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0001",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "CNSL là dầu chiết xuất từ vỏ hạt điều; sản phẩm đã xử lý được lưu chứa và xuất theo yêu cầu chất lượng.",
+          "CNSL은 캐슈넛 껍질에서 추출한 오일이며, 처리된 제품은 품질 요구사항에 따라 저장 및 출고한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0002",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Khi xe bồn đến nhà máy, kiểm tra thông tin lô nhập, nhà cung cấp và biển số xe.",
+          "탱크로리가 공장에 도착하면 입고 로트 정보, 공급업체 및 차량번호를 확인한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0003",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Lấy mẫu kiểm tra độ ẩm và hàm lượng bùn, cặn.",
+          "샘플을 채취하여 수분 및 슬러지·침전물 함량을 검사한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0004",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Chỉ nhập hàng khi đạt chuẩn; nếu không đạt, tạm giữ lô nhập và báo QA/QC.",
+          "기준에 적합한 경우에만 입고하며, 부적합한 경우 해당 로트의 입고를 보류하고 QA/QC에 보고한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0005",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Cân xe trước khi dỡ hàng và cân lại sau khi dỡ xong để tính khối lượng dầu nhập thực tế.",
+          "하역 전 계근대에서 차량 중량을 측정하고, 하역 완료 후 재계근하여 실제 오일 입고 중량을 산출한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0006",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Kiểm tra dung tích lưu chứa còn lại và chọn bồn theo yêu cầu hiện tại.",
+          "탱크의 잔여 저장 용량을 확인하고 현재 요구사항에 따라 저장 탱크를 선택한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0007",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Kiểm tra đường ống, van, bơm và tình trạng nối đất xe.",
+          "배관, 밸브, 펌프 및 차량 접지 상태를 확인한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0008",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Nối ống mềm và bộ lọc, chuyển dầu qua bơm vào bồn nguyên liệu.",
+          "플렉시블 호스와 필터를 연결하고 펌프를 통해 오일을 원료탱크로 이송한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0009",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Kiểm tra áp suất bộ lọc và lượng dầu chuyển.",
+          "필터 압력과 오일 이송량을 확인한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0010",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Sau khi dỡ hàng, kiểm tra lượng còn lại và thực hiện cô lập thiết bị, xả áp dư, tháo đầu nối theo SOP đã duyệt.",
+          "하역 완료 후 잔량을 확인하고 승인된 SOP에 따라 설비 격리, 잔압 제거 및 연결부 해체를 실시한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0011",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Ghi giờ làm việc, bồn nhận và khối lượng nhập.",
+          "작업 시간, 입고 탱크 및 입고 중량을 기록한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0012",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Theo tài liệu quy trình, nước thu hồi có thể cấp lại vào bồn pha dung dịch axit sulfuric.",
+          "공정 자료에 따르면 회수된 물은 황산 희석액 제조 탱크로 재공급할 수 있다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0013",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Axit sulfuric là hóa chất ăn mòn nên phải tuân thủ SOP xử lý hóa chất và mang đồ bảo hộ.",
+          "황산(H₂SO₄)은 부식성 화학물질이므로 화학물질 취급 SOP를 준수하고 보호구를 착용해야 한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0014",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Phải cho axit vào nước, không được thực hiện theo thứ tự ngược lại.",
+          "반드시 물에 황산을 투입해야 하며, 반대 순서로 투입해서는 안 된다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0015",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Không được áp dụng tỷ lệ pha loãng trong tài liệu cũ làm tiêu chuẩn vận hành mới nếu chưa được duyệt.",
+          "기존 문서의 희석 비율은 승인 없이 새로운 운전 기준으로 적용해서는 안 된다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0016",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Dầu trong bồn nguyên liệu được chuyển bằng bơm qua bộ trao đổi nhiệt để gia nhiệt sơ bộ rồi cấp vào thiết bị phản ứng.",
+          "원료탱크에 저장된 오일은 펌프를 통해 열교환기에서 예열된 후 반응설비로 공급된다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0017",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Dung dịch axit trong bồn chứa được cấp qua bơm tới thiết bị phản ứng.",
+          "저장 탱크에 저장된 황산 희석액은 펌프를 통해 반응설비로 공급된다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0018",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Khuấy dầu và hóa chất để tách khoáng chất, tạp chất, bùn và nước.",
+          "오일과 화학약품을 교반하여 무기질, 불순물, 슬러지 및 수분을 분리한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0019",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Chuyển lớp dầu trên về bồn chứa; lớp dưới gồm bùn, nước và dầu bị cuốn theo được đưa vào hệ thống thu hồi.",
+          "상부 오일층은 저장 탱크로 이송하고, 슬러지와 물 및 이에 동반된 오일을 포함하는 하부층은 회수 시스템으로 이송한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0020",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Thực hiện lắng và phân tách bổ sung dựa vào chênh lệch tỷ trọng.",
+          "비중 차이를 이용하여 추가 침전 및 분리를 실시한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0021",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Bồn nhận bùn tiếp nhận dòng đáy; tại bồn thu hồi dầu, tiếp tục phân lớp để thu hồi dầu.",
+          "슬러지 수용 탱크는 하부 배출물을 수용하며, 오일 회수 탱크에서는 오일 회수를 위해 추가 층분리를 진행한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0022",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Bùn thải được lưu trong bồn và chỉ xuất khi đạt giới hạn lưu chứa cho phép.",
+          "폐슬러지는 저장 탱크에 보관하며, 허용 저장 한도에 도달했을 때에만 반출한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0023",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Trong quá trình lưu chứa, bảo đảm tối đa thời gian lắng để dầu, nước và bùn tự phân tách.",
+          "보관 중에는 침전 시간을 최대한 확보하여 오일, 물 및 슬러지가 자연적으로 분리되도록 한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0024",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Qua đó tối đa hóa lượng dầu thu hồi, giảm thiểu hao hụt nguyên liệu, nâng cao hiệu suất và tối ưu chi phí xử lý chất thải.",
+          "이를 통해 오일 회수량을 극대화하고 원료 손실률을 최소화하며, 생산 효율을 향상시키고 폐기물 처리 비용을 최적화한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0025",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Dầu qua khử muối được gia nhiệt rồi loại bỏ nước trong thiết bị bay hơi.",
+          "탈염 공정을 거친 오일은 가열한 후 증발기에서 수분을 제거한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0026",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Hơi nước đi qua bộ trao đổi nhiệt đến bình tách nước ngưng; bơm chân không tạo chân không.",
+          "수증기는 열교환기를 거쳐 응축수 분리기로 이동하며, 진공 펌프는 진공을 형성한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0027",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Nước ngưng có thể được cấp trở lại bồn pha axit bằng bơm.",
+          "응축수는 펌프를 통해 황산 희석액 제조 탱크로 재공급할 수 있다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0028",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Sau khi nạp sản phẩm xong, bảo đảm thời gian lắng và ổn định, lấy mẫu ở vị trí quy định.",
+          "제품 투입이 완료되면 침전·안정화 시간을 확보하고 지정된 위치에서 샘플을 채취한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0029",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "QA/QC xác nhận độ ẩm và hàm lượng bùn cặn rồi mới cho xuất hàng.",
+          "QA/QC가 수분 및 슬러지·침전물 함량을 확인한 후 출고를 허용한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0030",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Xác nhận QC Release, ghi biển số xe, số container, kết quả cân trước và sau xuất, khối lượng xuất tịnh, ảnh chứng từ và các mục xác nhận PLC.",
+          "QC Release 여부를 확인하고 차량번호, 컨테이너번호, 출고 전후 계근값, 순출고 중량, 증빙 사진 및 PLC 확인 사항을 기록한다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0031",
+          "s",
+          "Quy trình CNSL · Bản dịch gốc (ẩn thông tin nội bộ)",
+          "Đây là thông tin tham chiếu, không phải cam kết về thời gian xuất hàng.",
+          "이는 참고용 정보이며 출고 소요 시간을 보장하는 것은 아니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0032",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Sơ đồ quy trình sản xuất",
+          "생산 공정도",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0033",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Chỉnh sửa sơ đồ quy trình trực tuyến",
+          "온라인 공정도 수정",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0034",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Đáp ứng tiêu chuẩn chất lượng",
+          "품질 기준에 적합하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0035",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Khối lượng nhập thực tế",
+          "실제 입고 중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0036",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Vỏ hạt điều",
+          "캐슈넛 껍질",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0037",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Chiết xuất",
+          "추출하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0038",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Yêu cầu chất lượng",
+          "품질 요구사항",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0039",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thông tin lô hàng nhập",
+          "입고 로트 정보",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0040",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Phiếu nhập hàng",
+          "입고전표",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0041",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Biển số xe",
+          "차량번호",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0042",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Không phù hợp, không đạt chuẩn",
+          "부적합하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0043",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tạm hoãn tiếp nhận hàng",
+          "입고를 보류하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0044",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Lô hàng tương ứng",
+          "해당 로트",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0045",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Dỡ hàng",
+          "하역",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0046",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Cân lại",
+          "재계근하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0047",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Khối lượng tịnh",
+          "순중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0048",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Khối lượng xe lúc vào",
+          "입차 중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0049",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Khối lượng xe lúc ra",
+          "출차 중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0050",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Dung tích lưu chứa còn lại",
+          "잔여 저장 용량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0051",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tình trạng nối đất xe",
+          "차량 접지 상태",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0052",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Ống mềm",
+          "플렉시블 호스",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0053",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Áp suất bộ lọc",
+          "필터 압력",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0054",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Lượng dầu được chuyển",
+          "오일 이송량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0055",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Quy trình thao tác chuẩn đã phê duyệt",
+          "승인된 SOP",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0056",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Cô lập thiết bị",
+          "설비 격리",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0057",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Loại bỏ áp suất dư",
+          "잔압 제거",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0058",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tháo đầu nối",
+          "연결부 해체",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0059",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Nhật ký nhập hàng",
+          "입고일지",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0060",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Hồ sơ QC",
+          "QC 기록",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0061",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Pha dung dịch axit sulfuric",
+          "황산 희석액 제조",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0062",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Chuyển hóa chất",
+          "화학약품 이송",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0063",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Cấp lại",
+          "재공급하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0064",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Hóa chất ăn mòn",
+          "부식성 화학물질",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0065",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thao tác, xử lý hóa chất",
+          "화학물질 취급",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0066",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Mang trang bị bảo hộ",
+          "보호구를 착용하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0067",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thứ tự ngược lại",
+          "반대 순서",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0068",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tỷ lệ pha loãng",
+          "희석 비율",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0069",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tiêu chuẩn vận hành",
+          "운전 기준",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0070",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Công đoạn khuấy lắng khử muối",
+          "탈염 교반·침전 공정",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0071",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Được gia nhiệt sơ bộ",
+          "예열되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0072",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thiết bị phản ứng",
+          "반응설비",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0073",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Khoáng chất, chất vô cơ",
+          "무기질",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0074",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Nhiệt độ dầu trong bồn phản ứng",
+          "반응 탱크 내부 오일 온도",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0075",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thông số vận hành",
+          "운전 변수",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0076",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thời gian chu kỳ mẻ",
+          "배치 사이클 시간",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0077",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bị cuốn theo, đi kèm",
+          "동반되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0078",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Lớp dưới",
+          "하부층",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0079",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Chênh lệch tỷ trọng",
+          "비중 차이",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0080",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bùn thải",
+          "폐슬러지",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0081",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Giới hạn lưu chứa cho phép",
+          "허용 저장 한도",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0082",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Đạt đến giới hạn",
+          "한도에 도달하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0083",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bảo đảm thời gian lắng",
+          "침전 시간을 확보하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0084",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Phân tách tự nhiên",
+          "자연적으로 분리되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0085",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tối đa hóa",
+          "극대화하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0086",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tối thiểu hóa",
+          "최소화하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0087",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Chi phí xử lý chất thải",
+          "폐기물 처리 비용",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0088",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tối ưu hóa chi phí",
+          "비용을 최적화하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0089",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tách nước chân không",
+          "진공 탈수",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0090",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tạo chân không",
+          "진공을 형성하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0091",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bình tách nước ngưng",
+          "응축수 분리기",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0092",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Giá trị tham chiếu",
+          "참고 수치",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0093",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Hàm lượng nước trong thành phẩm",
+          "제품 수분 함량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0094",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Ổn định chất lượng",
+          "품질 안정화",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0095",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Vị trí được chỉ định",
+          "지정된 위치",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0096",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Cho phép xuất hàng",
+          "출고를 허용하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0097",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Giá trị cân trước và sau xuất hàng",
+          "출고 전후 계근값",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0098",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Khối lượng xuất tịnh",
+          "순출고 중량",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0099",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Ảnh chứng từ",
+          "증빙 사진",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0100",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thông tin dùng để tham chiếu",
+          "참고용 정보",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0101",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thời gian cần để xuất hàng",
+          "출고 소요 시간",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0102",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bảo đảm, cam kết",
+          "보장하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0103",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Mã thiết bị",
+          "설비 태그",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0104",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Tên gọi",
+          "명칭",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0105",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bồn đệm dầu",
+          "오일 버퍼 탱크",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0106",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bồn tiếp nhận bùn và nước thải",
+          "슬러지 및 폐수 수용 탱크",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0107",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bồn lắng tách và thu hồi dầu",
+          "침전·분리 및 오일 회수 탱크",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0108",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thiết bị bay hơi tách nước chân không",
+          "진공 탈수용 증발기",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0109",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bơm nhập nguyên liệu",
+          "원료 입고 펌프",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0110",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bơm xuất thành phẩm",
+          "완제품 출고 펌프",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0111",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Dầu đã tách nước",
+          "탈수된 오일",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0112",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Ngưng tụ hơi nước",
+          "수증기 응축",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0113",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bơm tuần hoàn nước làm mát",
+          "냉각수 순환 펌프",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0114",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Máy nén khí",
+          "공기 압축기",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0115",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Phần tử cảm biến nhiệt độ",
+          "온도 검출 소자",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0116",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bộ truyền tín hiệu mức chất lỏng",
+          "액위 트랜스미터",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0117",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Bộ truyền tín hiệu lưu lượng",
+          "유량 트랜스미터",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0118",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Thiết bị đo mức chất lỏng",
+          "액위계",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0119",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Trích hình ảnh gốc",
+          "원본 이미지 발췌",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0120",
+          "w",
+          "Quy trình CNSL · Từ và cụm từ",
+          "Sơ đồ quy trình chi tiết",
+          "상세 공정도",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0121",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Quy trình nhập nguyên liệu",
+          "원료 입고 절차",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0122",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Hệ thống pha và cấp dung dịch axit",
+          "황산 희석액 제조 및 공급 시스템",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0123",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Thu hồi dầu từ bùn và nước thải",
+          "슬러지 및 폐수에서 오일 회수",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0124",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Tách nước, lưu chứa và xuất thành phẩm",
+          "탈수, 저장 및 완제품 출고",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0125",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Ổn định chất lượng trong bồn thành phẩm",
+          "제품탱크 내 품질 안정화",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0126",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Danh mục bồn, thiết bị và hệ thống phụ trợ",
+          "탱크, 설비 및 유틸리티 목록",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0127",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Danh mục theo mã thiết bị",
+          "설비 태그별 목록",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0128",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Tên gọi / chức năng",
+          "명칭 / 기능",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0129",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Dung tích / ghi chú",
+          "용량 / 비고",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0130",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Bơm, bộ trao đổi nhiệt và thiết bị phụ trợ",
+          "펌프, 열교환기 및 유틸리티 설비",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0131",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Phụ lục: hình ảnh tài liệu nguồn",
+          "부록: 원본 자료 이미지",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0132",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Sơ đồ chi tiết tài liệu nguồn: nhập dầu, pha axit, khử muối, tách nước và thu hồi dầu.",
+          "원본 자료의 상세 공정도: 오일 입고, 황산 희석액 제조, 탈염, 탈수 및 오일 회수.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0133",
+          "w",
+          "Quy trình CNSL · Bảng biểu và phụ lục",
+          "Thiết bị thực tế, trích hình ảnh gốc.",
+          "실제 설비, 원본 이미지 발췌.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0134",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Phù hợp với, đáp ứng",
+          "-에 적합한",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0135",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Theo, căn cứ vào",
+          "-에 따라",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0136",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Chỉ trong trường hợp",
+          "-는 경우에만",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0137",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Trong trường hợp",
+          "-는 경우",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0138",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Thông qua",
+          "-을/를 통해",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0139",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Sau khi được thực hiện",
+          "-된 후",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0140",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Không được làm gì",
+          "-아/어서는 안 되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0141",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Làm sao để, bảo đảm cho",
+          "-도록 하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0142",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Theo như nguồn nào đó",
+          "-에 따르면",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0143",
+          "w",
+          "Ngữ pháp · Quy trình",
+          "Không có nghĩa là",
+          "-는 것은 아니다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-nhi-extracted",
+      "date": "2026-12-08",
+      "plan": "2026-12-08",
+      "title": "Bài ngày 08.12 · Bố trí thiết bị, ghi chép và bàn giao",
+      "items": [
+        [
+          "nhi_backfill_20261208_0286",
+          "s",
+          "Trao đổi công việc · Bản dịch gốc (ẩn tên)",
+          "Đây là sơ đồ phác họa bố trí thiết bị trao đổi nhiệt.",
+          "열교환기 배치 스케치입니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0287",
+          "s",
+          "Trao đổi công việc · Bản dịch gốc (ẩn tên)",
+          "Nhờ trưởng nhóm kiểm tra lại giúp.",
+          "팀장님, 다시 한번 확인 부탁드립니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0288",
+          "s",
+          "Trao đổi công việc · Bản dịch gốc (ẩn tên)",
+          "Các bảng tính còn lại chỉ cần lập theo tình hình thực tế tại hiện trường.",
+          "나머지 스프레드시트는 실제 현장 상황에 맞춰 작성하면 됩니다.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0289",
+          "s",
+          "Trao đổi công việc · Bản dịch gốc (ẩn tên)",
+          "Cập nhật dữ liệu nhập nguyên liệu, xuất thành phẩm và chất lượng, hoàn tất ghi chép trước khi tan làm.",
+          "원료 입고, 제품 출고 및 품질 관련 데이터를 업데이트하고 퇴근 전에 기록을 완료해 주세요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0290",
+          "s",
+          "Trao đổi công việc · Bản dịch gốc (ẩn tên)",
+          "Kiểm tra lại nội dung và ghi chép những mục còn lại.",
+          "내용을 다시 확인하고 나머지 사항을 기록해 주세요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0291",
+          "s",
+          "Trao đổi công việc · Bản dịch gốc (ẩn tên)",
+          "Cập nhật các chỉ số của ca làm việc do mình phụ trách.",
+          "본인이 담당하는 근무조의 각종 지표를 업데이트해 주세요.",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0292",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Bố trí thiết bị trao đổi nhiệt",
+          "열교환기 배치",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0293",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Sơ đồ phác họa bố trí",
+          "배치 스케치",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0294",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Kính nhờ kiểm tra lại một lần nữa",
+          "다시 한번 확인 부탁드립니다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0295",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Bảng tính",
+          "스프레드시트",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0296",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Tình hình thực tế tại hiện trường",
+          "실제 현장 상황",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0297",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Lập theo tình hình thực tế tại hiện trường",
+          "현장 상황에 맞춰 작성하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0298",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Dữ liệu liên quan chất lượng",
+          "품질 관련 데이터",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0299",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Hoàn tất ghi chép",
+          "기록을 완료하다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0300",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Các mục còn lại",
+          "나머지 사항",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0301",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Ca làm việc mình phụ trách",
+          "담당하는 근무조",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0302",
+          "w",
+          "Trao đổi công việc · Từ và cụm từ",
+          "Các loại chỉ số",
+          "각종 지표",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0303",
+          "w",
+          "Ngữ pháp · Trao đổi công việc",
+          "Điều chỉnh theo, phù hợp với",
+          "-에 맞춰",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0304",
+          "w",
+          "Ngữ pháp · Trao đổi công việc",
+          "Chỉ cần làm là được",
+          "-으면 되다",
+          1
+        ],
+        [
+          "nhi_backfill_20261208_0305",
+          "w",
+          "Ngữ pháp · Trao đổi công việc",
+          "Trước khi",
+          "-기 전에",
           1
         ]
       ]
