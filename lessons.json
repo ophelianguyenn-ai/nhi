@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-08",
+  "generated": "2026-12-09T14:38:00Z",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -50400,6 +50400,1374 @@
           "Trao đổi công việc · Bản dịch ngày 08.12",
           "Không phải họ làm không kỹ, mà do nhà cung cấp đã trộn một chất nào đó vào F0 từ trước nên họ cũng không thể biết được.",
           "그쪽에서 작업을 꼼꼼하게 하지 않은 것이 아니라, 공급업체가 F0에 어떤 물질을 미리 혼합해 놓았기 때문에 그들도 알 수 없었던 것입니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-03-chat-frp-03",
+      "date": "2026-12-03",
+      "plan": "2026-12-03",
+      "title": "Bài bổ sung ngày 03.12 · Báo giá composite FRP và thanh toán",
+      "items": [
+        [
+          "nhi_chat_03_frp_s001",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Xử lý đánh gỉ bề mặt bồn sắt cũ. Lau hóa chất. Vệ sinh mặt bằng.",
+          "기존 철제 탱크 표면의 녹 제거 처리. 화학약품을 이용한 세정. 작업 현장 청소.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s002",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Phủ FRP mặt trong bồn chứa hóa chất.",
+          "화학물질 저장탱크 내부 FRP 라이닝.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s003",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Quy cách: phủ FRP nguyên khối 5 lớp.",
+          "규격: 일체형 FRP 5겹 라이닝 시공.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s004",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Lớp lót và lớp tĩnh điện bám dính tốt trên bề mặt thép.",
+          "프라이머층과 정전기층은 철제 표면에 우수한 접착력을 갖습니다.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s005",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Vật liệu gốc liên kết polymer chuyên dùng cho công nghệ kháng hóa chất, kết hợp sợi thủy tinh tạo thành hệ thống hoàn chỉnh có chức năng gia cường tốt.",
+          "내화학 공정 전용 폴리머 결합재를 유리섬유와 결합하여 우수한 보강 기능을 갖춘 일체형 시스템을 구성합니다.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s006",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Lớp hoàn thiện được phủ đầy và tạo bóng theo màu nhà sản xuất.",
+          "마감층은 제조사 색상으로 빈틈없이 도포하고 광택 처리합니다.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s007",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Vật tư sử dụng: nhựa Vinylester 2963 Đài Loan, 8201 Malaysia, sợi thủy tinh Jushi Trung Quốc và phụ gia nhập khẩu.",
+          "사용 자재: Vinylester 2963(대만), 8201(말레이시아) 수지, Jushi(중국) 유리섬유 및 수입 첨가제.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s008",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Kháng hóa chất pH khoảng 2, mức ăn mòn axit 55%, chịu nhiệt 90°C (theo báo giá, chưa xác nhận).",
+          "내화학성: pH 약 2, 산 부식 수준 55%에 해당하며 내열 온도 90°C (견적서 기재 기준).",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s009",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Bảo hành 5 năm.",
+          "보증 기간: 5년.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s010",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Báo giá có hiệu lực trong vòng 7 ngày.",
+          "견적 유효기간: 7일 이내.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s011",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Thời gian thi công trong vòng 11 ngày.",
+          "시공 기간: 11일 이내.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_s012",
+          "s",
+          "Báo giá composite FRP và thanh toán",
+          "Điều kiện thanh toán: tạm ứng 50%, 30% khi toàn bộ vật tư đến công trình, 20% còn lại sau khi hoàn thành.",
+          "지급 조건: 선급금 50% – 모든 자재가 현장에 도착하면 30% – 공사 완료 후 잔금 20% 지급.",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w013",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Lớp phủ nguyên khối",
+          "일체형 라이닝",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w014",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Loại bỏ gỉ bề mặt",
+          "표면 녹 제거",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w015",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Làm sạch bằng hóa chất",
+          "화학약품 세정",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w016",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Lớp lót",
+          "프라이머층",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w017",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Lớp tĩnh điện",
+          "정전기층",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w018",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Khả năng bám dính",
+          "접착력",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w019",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Chất kết dính polymer",
+          "폴리머 결합재",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w020",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Sợi thủy tinh",
+          "유리섬유",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w021",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Phụ gia nhập khẩu",
+          "수입 첨가제",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w022",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Xử lý tạo bóng",
+          "광택 처리",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w023",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Nhiệt độ chịu được",
+          "내열 온도",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w024",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Hiệu lực báo giá",
+          "견적 유효기간",
+          1
+        ],
+        [
+          "nhi_chat_03_frp_w025",
+          "w",
+          "Báo giá composite FRP và thanh toán",
+          "Số tiền còn lại sau hoàn thành công trình",
+          "공사 완료 후 잔금",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-04-chat-container-03",
+      "date": "2026-12-04",
+      "plan": "2026-12-04",
+      "title": "Bài bổ sung ngày 04.12 · Container bị móp và xác minh hư hỏng",
+      "items": [
+        [
+          "nhi_chat_04_container_s001",
+          "s",
+          "Container bị móp và xác minh hư hỏng",
+          "SH đợt 17, container CAAU2702010: nhận được yêu cầu xác minh hư hỏng liên quan đến vỏ ngoài bị móp méo.",
+          "SH 17차 CAAU2702010 컨테이너 외관 찌그러짐 관련 데미지 확인요청이 왔습니다.",
+          1
+        ],
+        [
+          "nhi_chat_04_container_s002",
+          "s",
+          "Container bị móp và xác minh hư hỏng",
+          "Bộ phận sản xuất có lưu ảnh container chụp lúc xuất hàng không?",
+          "생산팀에선 출고하면서 찍어둔 컨테이너 사진이 있나요?",
+          1
+        ],
+        [
+          "nhi_chat_04_container_w003",
+          "w",
+          "Container bị móp và xác minh hư hỏng",
+          "Vỏ ngoài bị móp méo",
+          "외관 찌그러짐",
+          1
+        ],
+        [
+          "nhi_chat_04_container_w004",
+          "w",
+          "Container bị móp và xác minh hư hỏng",
+          "Yêu cầu xác minh hư hỏng",
+          "데미지 확인 요청",
+          1
+        ],
+        [
+          "nhi_chat_04_container_w005",
+          "w",
+          "Container bị móp và xác minh hư hỏng",
+          "Ảnh chụp khi xuất hàng",
+          "출고 시 촬영 사진",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-chat-wifi-03",
+      "date": "2026-12-05",
+      "plan": "2026-12-05",
+      "title": "Bài bổ sung ngày 05.12 · Internet nhà máy và phương án hai đường truyền",
+      "items": [
+        [
+          "nhi_chat_05_wifi_s001",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Về vấn đề wifi, nhà mạng có giải thích thêm.",
+          "와이파이 문제와 관련해서 인터넷 업체에서 추가로 설명해 줬어요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s002",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Nếu nối thêm hai dây LAN vào bộ phát wifi hiện tại thì mạng toàn nhà máy có thể chậm.",
+          "현재 사용 중인 와이파이 공유기에 랜선을 2개 더 연결하면 공장 전체의 인터넷 속도가 느려질 수 있다고 해요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s003",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Vì nhà máy hiện dùng hơn 15 camera CCTV kết nối wifi.",
+          "지금 공장에서 15대가 넘는 CCTV 카메라를 와이파이로 연결해서 사용하고 있기 때문이에요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s004",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Nhà mạng đề xuất phương án hai là lắp bộ phát wifi riêng và đăng ký thêm đường truyền.",
+          "그래서 업체에서 두 번째 방안으로 와이파이 공유기를 별도로 설치하고 인터넷 회선을 하나 더 가입하는 방법을 제안했어요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s005",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Như vậy sẽ dùng tổng cộng hai đường truyền internet.",
+          "이렇게 하면 총 2개의 인터넷 회선을 사용하게 돼요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s006",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Kết nối trực tiếp hai máy tính văn phòng vào bộ phát mới bằng dây LAN nên không cần mua switch riêng.",
+          "사무실 컴퓨터 2대를 새 공유기에 랜선으로 직접 연결하면 되기 때문에 별도의 스위치 허브도 구매할 필요가 없어요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s007",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Gói cước mạng bổ sung do nhà mạng đề xuất như hình dưới.",
+          "업체에서 추천한 추가 인터넷 요금제는 아래 사진과 같아요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s008",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Anh chọn gói cước nào nhé.",
+          "어떤 요금제로 할지 선택해 주세요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_s009",
+          "s",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Tổng phí internet hằng tháng sẽ là phí mạng cũ cộng phí mạng mới.",
+          "이렇게 하면 매월 납부해야 하는 총 인터넷 요금은 기존 인터넷 요금 + 신규 인터넷 요금이 돼요.",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w010",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Đường truyền internet",
+          "인터넷 회선",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w011",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Bộ phát wifi",
+          "와이파이 공유기",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w012",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Dây mạng LAN",
+          "랜선",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w013",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Bộ chia mạng switch",
+          "스위치 허브",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w014",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Gói cước internet",
+          "인터넷 요금제",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w015",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Lắp đặt riêng",
+          "별도로 설치하다",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w016",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Thanh toán hằng tháng",
+          "매월 납부하다",
+          1
+        ],
+        [
+          "nhi_chat_05_wifi_w017",
+          "w",
+          "Internet nhà máy và phương án hai đường truyền",
+          "Phí internet mới",
+          "신규 인터넷 요금",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-chat-weekly-03",
+      "date": "2026-12-05",
+      "plan": "2026-12-05",
+      "title": "Bài bổ sung ngày 05.12 · Báo cáo tuần sản xuất 30/11–05/12",
+      "items": [
+        [
+          "nhi_chat_05_weekly_s001",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Báo cáo công việc tuần của bộ phận sản xuất.",
+          "생산팀 주간 업무 보고.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s002",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Công việc đã thực hiện trong tuần 30/11–05/12/2026.",
+          "금주 업무 실적 (2026.11.30 ~ 2026.12.05).",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s003",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Hoàn thành vệ sinh EV-200.",
+          "EV-200 내부 청소 완료.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s004",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Hoàn thành vệ sinh T-100B.",
+          "T-100B 내부 청소 완료.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s005",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Hoàn thành loại bỏ cáu cặn và chất lắng đọng lò hơi.",
+          "보일러 내부 스케일 및 침전물 제거 작업 완료.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s006",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Thực hiện vệ sinh nhà xưởng và các bồn chứa nước.",
+          "공장 내부 및 용수 저장탱크 청소 실시.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s007",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Bắt đầu nhập nguyên liệu CNSL sản xuất đơn hàng SH19.",
+          "SH19 주문 생산을 위한 CNSL 원료 입고 시작.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s008",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Kế hoạch công việc tuần tới 07/12–12/12/2026.",
+          "차주 업무 계획 (2026.12.07 ~ 2026.12.12).",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s009",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Nhập nguyên liệu và sản xuất đơn hàng SH19.",
+          "SH19 주문 생산을 위한 원료 입고 및 생산 진행.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_s010",
+          "s",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Mọi người chú ý. Từ hôm nay lấy mẫu kiểm tra đạt yêu cầu mới cho nhập.",
+          "모두 주의해 주세요. 오늘부터 원료 샘플을 채취하여 검사한 후, 검사 결과가 적합한 경우에만 입고를 허용해 주세요.",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_w011",
+          "w",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Cáu cặn bên trong lò hơi",
+          "보일러 내부 스케일",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_w012",
+          "w",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Bồn chứa nước sử dụng",
+          "용수 저장탱크",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_w013",
+          "w",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Kết luận đạt yêu cầu",
+          "적합 판정",
+          1
+        ],
+        [
+          "nhi_chat_05_weekly_w014",
+          "w",
+          "Báo cáo tuần sản xuất 30/11–05/12",
+          "Cho phép nhập hàng",
+          "입고 허용",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-chat-meeting-03",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Bài bổ sung ngày 07.12 · Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+      "items": [
+        [
+          "nhi_chat_07_meeting_s001",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Tuần này chưa có lịch nhập hàng nên tiếp tục vệ sinh nhà máy, hút và xuất bùn cặn khoảng 2 xe (70–80 tấn).",
+          "이번 주에는 아직 원료 입고 일정이 없어서 공장 청소를 계속 진행하고, 슬러지와 침전물을 차량 2대 분량(약 70~80톤) 정도 흡입하여 반출할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s002",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "HLP sáng nay vệ sinh máy móc nhưng lượng cặn vẫn cao nên đang tạm hoãn lịch giao.",
+          "HLP 측은 오늘 오전에 설비 청소를 진행했지만 슬러지 함량이 여전히 높아서 현재 납품 일정을 잠정 보류하고 있습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s003",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Về nâng thành bồn bê tông và lắp ống gia nhiệt, Phó giám đốc nói tuần này không có đơn hàng sản xuất nên tranh thủ lắp ngay.",
+          "콘크리트 저류조 벽체 증축 및 가열 배관 설치와 관련하여 부사장님께서는 이번 주에 생산할 주문 물량이 없으니 이 기간을 활용해서 가열 배관을 바로 설치하자고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s004",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Vì sang tuần sản xuất rồi lại di dời bùn sẽ rất mất công, lắp ống gia nhiệt cũng không mất nhiều thời gian.",
+          "다음 주에 생산을 시작한 후 다시 슬러지를 옮기려면 많은 수고가 들고, 가열 배관 설치에도 시간이 많이 걸리지 않기 때문입니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s005",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Hai tuần không sản xuất nên dầu và bùn có lẽ đã lắng tách đủ.",
+          "지난 2주 동안 생산하지 않았기 때문에 오일과 슬러지도 충분히 분리되었을 것으로 보입니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s006",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Thu hồi dầu T-500, T-600 chuyển sang T-100A, sau đó chuyển bùn T-400 sang T-500, T-600 để làm trống T-400 rồi lắp ống gia nhiệt.",
+          "우선 T-500과 T-600에 있는 오일을 회수하여 T-100A로 이송한 후, T-400에 있는 슬러지를 T-500과 T-600으로 옮겨 T-400을 비우고 바로 가열 배관을 설치하는 방안입니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s007",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Trưởng nhóm Đô nói nếu dùng T-100C thay thế chứa bùn thì cần chuẩn bị đề xuất mua van, đường ống và vật tư để làm kịp.",
+          "도 팀장님께서는 T-100C를 대체 슬러지 저장탱크로 사용할 경우, 일정에 맞춰 작업을 진행할 수 있도록 필요한 밸브와 배관 등의 자재 구매 품의서를 미리 작성해야 한다고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s008",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Phó giám đốc yêu cầu trưởng nhóm Đô giải quyết sớm đồ bảo hộ và tổ chức đào tạo an toàn lao động trong tuần.",
+          "부사장님께서는 도 팀장님에게 이번 주 안으로 작업자들의 개인보호구 관련 문제를 신속하게 해결하고, 산업안전보건 교육 등 안전 관련 교육도 함께 진행하라고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s009",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Về thí nghiệm bùn của team, Phó giám đốc đề nghị thực hiện sớm để triển khai các phương án.",
+          "저희 팀의 슬러지 실험과 관련하여 부사장님께서는 관련 방안들을 조속히 추진할 수 있도록 실험을 최대한 빨리 진행하자고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s010",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Trưởng nhóm Đô nói sẽ theo dõi thêm vì hiện không sản xuất, làm thí nghiệm có thể không phản ánh đúng tính chất bùn thực tế.",
+          "도 팀장님께서는 현재 생산하지 않고 있기 때문에 지금 실험을 진행하면 실제 생산 과정에서 발생하는 슬러지의 특성을 제대로 반영하지 못할 수 있어 상황을 좀 더 지켜보겠다고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s011",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Phó giám đốc yêu cầu xác định rõ phương pháp, quy trình thí nghiệm trước, chuẩn bị để làm thành công ngay, tránh làm đi làm lại.",
+          "또한 부사장님께서는 실험을 여러 번 반복하지 않도록 실험 방법과 절차를 사전에 명확하게 정하고, 한 번에 성공할 수 있도록 준비하라고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s012",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Khi EMOI mua tài sản thanh lý nhà máy cần có biên bản thanh lý ghi rõ nội dung bán.",
+          "EMOI 측에서 공장의 불용 자산을 매입할 때는 매각 내역이 명확하게 기재된 자산 처분 확인서를 작성해야 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s013",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Chuyển chứng từ đó cho kế toán lưu trữ, đối chiếu về sau.",
+          "해당 서류는 추후 보관 및 대조 확인을 위해 회계팀에 전달해야 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s014",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Phó giám đốc nói cần cân nhắc kỹ phương án nâng thành bồn bê tông.",
+          "부사장님께서는 콘크리트 저류조의 벽체를 증축하는 방안도 신중하게 검토해야 한다고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s015",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Hiện chi phí thi công rẻ nhưng lâu dài có thể xảy ra nhiều vấn đề, nên cân nhắc phương án khác như làm bồn sắt riêng chứa bùn rồi phủ composite bên trong.",
+          "현재는 공사 비용이 저렴하지만 장기적으로 사용하다 보면 여러 가지 문제가 발생할 수 있기 때문에, 슬러지 저장 전용 철제 탱크를 별도로 제작하고 내부에 FRP(Composite) 라이닝을 시공하는 등의 다른 방안도 함께 검토할 필요가 있다고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s016",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Từ nay nếu tổng cặn và độ ẩm vượt 3,7% thì không nhập và trả hàng.",
+          "앞으로는 슬러지와 수분 함량의 합계가 3.7%를 초과할 경우 해당 원료는 입고하지 않고 반품할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s017",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Dự toán nâng thành bể bê tông 2m (4 bể).",
+          "콘크리트 저류조 벽체 2m 증축 공사 견적서 (저류조 4기).",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_s018",
+          "s",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Nâng thành 2m – 3 bể T400, T500, T600.",
+          "벽체 2m 증축 – 저류조 3기: T-400, T-500, T-600.",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w019",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Khối lượng tương đương hai xe",
+          "차량 2대 분량",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w020",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Hút và chuyển ra ngoài",
+          "흡입하여 반출하다",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w021",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Tạm hoãn lịch giao hàng",
+          "납품 일정 잠정 보류",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w022",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Nâng cao thành bể",
+          "벽체 증축",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w023",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Tận dụng khoảng thời gian này",
+          "이 기간을 활용하다",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w024",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Thu hồi dầu tồn dư",
+          "잔류 오일 회수",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w025",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Bồn chứa thay thế",
+          "대체 저장탱크",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w026",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Phiếu đề xuất mua vật tư",
+          "자재 구매 품의서",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w027",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Đào tạo an toàn vệ sinh lao động",
+          "산업안전보건 교육",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w028",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Nhanh chóng triển khai",
+          "조속히 추진하다",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w029",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Phản ánh đặc tính thực tế",
+          "실제 특성을 반영하다",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w030",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Xác định rõ từ trước",
+          "사전에 명확하게 정하다",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w031",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Tài sản không còn sử dụng",
+          "불용 자산",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w032",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Biên bản xác nhận thanh lý tài sản",
+          "자산 처분 확인서",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w033",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Chi tiết bán thanh lý",
+          "매각 내역",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w034",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Bồn thép chuyên dụng",
+          "전용 철제 탱크",
+          1
+        ],
+        [
+          "nhi_chat_07_meeting_w035",
+          "w",
+          "Họp sản xuất, xử lý bùn và kế hoạch cải tạo bồn",
+          "Tiêu chuẩn trả hàng",
+          "반품 기준",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-chat-docs-03",
+      "date": "2026-12-08",
+      "plan": "2026-12-08",
+      "title": "Bài bổ sung ngày 08.12 · Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+      "items": [
+        [
+          "nhi_chat_08_docs_s001",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Đề xuất thanh toán chi phí phân tích ba mẫu CNSL tại SGS Việt Nam.",
+          "SGS 베트남에 의뢰한 CNSL 오일 샘플 3건의 분석 비용 지급 요청.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s002",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Kính đề nghị phê duyệt chuyển khoản 28.382.400 VND cho SGS Việt Nam để phân tích ba mẫu CNSL.",
+          "CNSL 오일 샘플 3건의 분석 비용으로 SGS 베트남에 28,382,400 VND를 계좌이체로 지급할 수 있도록 승인 부탁드립니다.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s003",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Sơ đồ phác họa bố trí thiết bị trao đổi nhiệt. Nhờ trưởng nhóm Đô kiểm tra lại giúp.",
+          "열교환기 배치 스케치입니다. @도 팀장님, 다시 한번 확인 부탁드립니다.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s004",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Việc này Kim sẽ trình cấp trên phê duyệt.",
+          "이 건은 @Kim 님이 상부에 보고하여 승인을 받을 예정입니다.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s005",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Sàn thao tác mới quá nhỏ so với bồn nên bố trí thiết bị không đẹp.",
+          "새로 설치한 작업 발판이 탱크 크기에 비해 너무 작아서 설비 배치가 깔끔하지 않습니다.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s006",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Phó giám đốc yêu cầu trước mắt nhập tối đa nguyên liệu cho đơn hàng này.",
+          "부사장님께서는 이번 주문 건의 생산을 위해 우선 원료를 최대한 확보하라고 말씀하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s007",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Tiêu chuẩn nhập tạm thời như hàng sáng nay: chỉ nhập nếu tổng nước và cặn dưới 4%.",
+          "원료 입고 기준은 당분간 오늘 오전에 입고한 원료와 동일하게 수분과 슬러지 함량의 합계가 4% 미만인 경우에만 입고하는 것으로 정하셨습니다.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s008",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Nhi: cập nhật nhập nguyên liệu, xuất hàng, chất lượng và ghi hoàn thành trước khi về.",
+          "니(Nhi): 원료 입고, 제품 출고 및 품질 관련 데이터를 업데이트하고 퇴근 전에 기록을 완료해 주세요.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s009",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Luân: kiểm tra lại và ghi các vấn đề còn lại.",
+          "루안(Luân): 내용을 다시 확인하고 나머지 사항을 기록해 주세요.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_s010",
+          "s",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Kim: cập nhật các chỉ số của ca mình quản lý.",
+          "김(Kim): 본인이 담당하는 근무조의 각종 지표를 업데이트해 주세요.",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w011",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Đề nghị thanh toán phí phân tích",
+          "분석 비용 지급 요청",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w012",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Hóa đơn chiếu lệ",
+          "견적송장",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w013",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Chuyển khoản ngân hàng",
+          "계좌이체",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w014",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Chứng từ",
+          "증빙 서류",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w015",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Phác thảo bố trí thiết bị",
+          "설비 배치 스케치",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w016",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Phê duyệt của cấp trên",
+          "상부 승인",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w017",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Sàn thao tác",
+          "작업 발판",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w018",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Chỉ số theo ca",
+          "근무조별 지표",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w019",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Theo tình hình thực tế hiện trường",
+          "현장 상황에 맞춰",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w020",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Bộ trao đổi nhiệt cho hệ thống ejector chân không",
+          "진공 이젝터 시스템용 열교환기",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w021",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Bồn EV mới",
+          "신규 EV 탱크",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w022",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Bồn EV cũ",
+          "기존 EV 탱크",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w023",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Bồn gia nhiệt dầu",
+          "오일 가열 탱크",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w024",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Bồn dầu ngầm",
+          "지하 오일 탱크",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w025",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Hình chiếu đứng phía trước",
+          "정면도",
+          1
+        ],
+        [
+          "nhi_chat_08_docs_w026",
+          "w",
+          "Đề xuất thanh toán, bố trí thiết bị và phân công cập nhật",
+          "Hình chiếu phía sau",
+          "후면도",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-chat-concrete-03",
+      "date": "2026-12-09",
+      "plan": "2026-12-09",
+      "title": "Bài bổ sung ngày 09.12 · Thi công bồn bê tông theo giai đoạn",
+      "items": [
+        [
+          "nhi_chat_09_concrete_s001",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Làm hai bồn nhỏ trước mất khoảng 15 ngày, hai bồn lớn tiếp theo 30–35 ngày, tổng cộng khoảng 50 ngày.",
+          "작은 저류조 2기를 먼저 시공할 경우 약 15일이 소요되고, 이후 큰 저류조 2기를 시공하는 데 약 30~35일이 더 소요되어 전체 공사 기간은 약 50일 정도라고 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_s002",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Nếu thi công đồng thời bốn bồn thì chỉ đổ bê tông một lần, nhưng chia hai bồn một đợt phải đổ hai lần.",
+          "저류조 4기를 동시에 시공하면 콘크리트 타설을 한 번에 진행할 수 있지만, 2기씩 나누어 시공할 경우 콘크리트 타설을 두 번에 걸쳐 진행해야 하기 때문입니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_s003",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Việc xử lý mối tiếp giáp bê tông mới và cũ rất khó.",
+          "또한 기존 콘크리트와 신규 콘크리트의 접합부를 처리하는 작업도 매우 어렵다고 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_s004",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Nếu làm bồn ngoài trước thì chỉ thi công được ba cạnh ngoài như hình.",
+          "외측 저류조를 먼저 시공할 경우 그림과 같이 바깥쪽 3개 면만 시공할 수 있다고 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_s005",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Khi thi công hai bồn trong, khối lượng gần ba phần tư tổng khối lượng nên mất nhiều thời gian.",
+          "이후 안쪽 저류조 2기를 시공할 때는 공사 물량이 전체 공사 물량의 약 4분의 3을 차지하기 때문에 상당한 시간이 소요된다고 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_s006",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Phải di chuyển và lắp lại vật tư, giàn giáo nên thời gian kéo dài, nhân công có thể tăng gấp 1,5 lần.",
+          "또한 자재와 비계(작업용 발판)를 다시 이동하고 설치해야 하기 때문에 공사 기간이 길어지고, 인건비도 기존 대비 약 1.5배까지 증가할 수 있다고 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_s007",
+          "s",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Đồng thời khó đảm bảo hoàn toàn không có vật thể lạ rơi vào bồn khi thi công.",
+          "아울러 공사 과정에서 저류조 내부로 이물질이 떨어지는 것을 완전히 방지하기는 어렵다고 합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w008",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Xử lý mối tiếp giáp",
+          "접합부 처리",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w009",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Bê tông hiện hữu",
+          "기존 콘크리트",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w010",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Bê tông mới",
+          "신규 콘크리트",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w011",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Bể phía ngoài",
+          "외측 저류조",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w012",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Khối lượng thi công",
+          "공사 물량",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w013",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Tổng thời gian thi công",
+          "전체 공사 기간",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w014",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Giàn giáo",
+          "비계",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w015",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "So với ban đầu",
+          "기존 대비",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w016",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Ngăn vật thể lạ lọt vào",
+          "이물질 유입 방지",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w017",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Qua hai đợt",
+          "두 번에 걸쳐",
+          1
+        ],
+        [
+          "nhi_chat_09_concrete_w018",
+          "w",
+          "Thi công bồn bê tông theo giai đoạn",
+          "Chiếm ba phần tư",
+          "4분의 3을 차지하다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-chat-vacuum-plc-03",
+      "date": "2026-12-09",
+      "plan": "2026-12-09",
+      "title": "Bài bổ sung ngày 09.12 · Bơm chân không, vật liệu và số liệu PLC",
+      "items": [
+        [
+          "nhi_chat_09_vacuum-plc_s001",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Thưa Giám đốc, khi mua bơm chân không anh đã kiểm tra đúng thông số kỹ thuật chưa? (nguyên văn có lỗi gõ 상향; ý là 사양).",
+          "@Lee Sang Woo Tablet 대표님 저희 진공펌프 구매하실때 상향을 제대로 확인 해주신거 맞나요?",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s002",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Vừa kiểm tra bơm chân không thì được biết bơm mới là kim loại thường, trong khi thiết bị bên mình là inox. (nguyên văn có lỗi gõ 기게; ý là 기계).",
+          "방금 진공펌프를 확인을 했는데 새로 들어온 진공펌프는 일반 금속 재질 이라고합니다 저희는 스테인리스 재질의 기게입니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s003",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Theo tôi biết EMOI liên tục kiểm tra bơm chân không này, nhờ kiểm tra lại.",
+          "진공펌프는 emoi 업체측에서 계속 확인을한걸로 아는데 다시 확인 해주세요.",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s004",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Nếu dùng kim loại thường, do đặc tính CNSL, thiết bị nhanh bị ăn mòn và không dùng lâu được.",
+          "일반 금속을 사용하게될 경우 CNSL 특성 상 얼마 버티지 못하고 부식이 되면서 얼마 사용 못하게됩니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s005",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Tôi cũng đã gửi báo giá, nên nghĩ chắc chắn vật liệu đã được xác nhận.",
+          "견적서도 보내드리고 재질은 분명 확인 되었을거라고 생각합니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s006",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Bồn T-100C hiển thị 170,8 tấn, số liệu đúng không?",
+          "T-100 C 에 170.8 톤이라고 나와있는데 이거 맞는거에요?",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s007",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Tôi đã nhập chính xác số liệu đầu và cuối theo PLC.",
+          "PLC에 표시된 초기 수량과 최종 수량을 기준으로 데이터를 정확하게 입력했습니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s008",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Hình như hiển thị đã chuyển sang R-110; tôi muốn có thêm mục hiển thị lưu lượng chuyển sang bồn đó.",
+          "이게 R-110 으로 옮겨졌다고 나온거같은데 옮겨지는 유량도 나올수있는게 있었으면 좋겠습니다.",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_s009",
+          "s",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Ngoài ra hôm nay không có hàng nhập à? Sao ngày 9/12 không ghi dữ liệu gì?",
+          "그리고 오늘은 입고 들어온게 없나요? 왜 12월 9일은 아무것도 기재가 안 돼어있죠?",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w010",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Thông số kỹ thuật bơm chân không",
+          "진공펌프 사양",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w011",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Vật liệu kim loại thông thường",
+          "일반 금속 재질",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w012",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Vật liệu thép không gỉ",
+          "스테인리스 재질",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w013",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Xác nhận vật liệu chế tạo",
+          "재질 확인",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w014",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Do đặc tính của CNSL",
+          "CNSL 특성상",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w015",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Bị ăn mòn",
+          "부식되다",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w016",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Lượng đầu kỳ",
+          "초기 수량",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w017",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Lượng cuối kỳ",
+          "최종 수량",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w018",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Giá trị hiển thị trên PLC",
+          "PLC 표시값",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w019",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Lưu lượng chuyển bồn",
+          "이송 유량",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w020",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Khối lượng chuyển bồn",
+          "이송량",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w021",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Thiếu ghi chép",
+          "기재 누락",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w022",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Kiểm tra kỹ thông số kỹ thuật",
+          "사양을 제대로 확인하다",
+          1
+        ],
+        [
+          "nhi_chat_09_vacuum-plc_w023",
+          "w",
+          "Bơm chân không, vật liệu và số liệu PLC",
+          "Không trụ được lâu",
+          "얼마 버티지 못하다",
           1
         ]
       ]

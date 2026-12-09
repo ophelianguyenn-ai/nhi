@@ -11717,6 +11717,436 @@
       "en": "abnormal condition",
       "ipa": "",
       "source": "manual"
+    },
+    "nhi_chat_03_frp_w013": {
+      "en": "integral lining",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w014": {
+      "en": "surface rust removal",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w015": {
+      "en": "chemical cleaning",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w016": {
+      "en": "primer layer",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w017": {
+      "en": "electrostatic layer",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w018": {
+      "en": "adhesion",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w019": {
+      "en": "polymer binder",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w020": {
+      "en": "glass fiber",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w021": {
+      "en": "imported additive",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w022": {
+      "en": "gloss finishing",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w023": {
+      "en": "heat resistance temperature",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w024": {
+      "en": "quotation validity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_03_frp_w025": {
+      "en": "final payment after completion",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_04_container_w003": {
+      "en": "exterior dent",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_04_container_w004": {
+      "en": "damage verification request",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_04_container_w005": {
+      "en": "photo taken at dispatch",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w010": {
+      "en": "internet connection",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w011": {
+      "en": "Wi-Fi router",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w012": {
+      "en": "LAN cable",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w013": {
+      "en": "network switch",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w014": {
+      "en": "internet plan",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w015": {
+      "en": "install separately",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w016": {
+      "en": "pay monthly",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_wifi_w017": {
+      "en": "new internet fee",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_weekly_w011": {
+      "en": "boiler scale",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_weekly_w012": {
+      "en": "service water storage tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_weekly_w013": {
+      "en": "pass decision",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_05_weekly_w014": {
+      "en": "receiving authorization",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w019": {
+      "en": "two truckloads",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w020": {
+      "en": "suction and removal",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w021": {
+      "en": "temporary delivery postponement",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w022": {
+      "en": "wall height extension",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w023": {
+      "en": "make use of this period",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w024": {
+      "en": "residual oil recovery",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w025": {
+      "en": "alternative storage tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w026": {
+      "en": "material purchase approval request",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w027": {
+      "en": "occupational safety and health training",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w028": {
+      "en": "expedite implementation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w029": {
+      "en": "reflect actual characteristics",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w030": {
+      "en": "define clearly in advance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w031": {
+      "en": "disused asset",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w032": {
+      "en": "asset disposal record",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w033": {
+      "en": "sale details",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w034": {
+      "en": "dedicated steel tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_07_meeting_w035": {
+      "en": "return criteria",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w011": {
+      "en": "analysis fee payment request",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w012": {
+      "en": "pro forma invoice",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w013": {
+      "en": "bank transfer",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w014": {
+      "en": "supporting document",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w015": {
+      "en": "equipment layout sketch",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w016": {
+      "en": "management approval",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w017": {
+      "en": "working platform",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w018": {
+      "en": "shift metrics",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w019": {
+      "en": "according to site conditions",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w020": {
+      "en": "heat exchanger for vacuum ejector system",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w021": {
+      "en": "new EV tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w022": {
+      "en": "old EV tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w023": {
+      "en": "oil heating tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w024": {
+      "en": "underground oil tank",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w025": {
+      "en": "front view",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_08_docs_w026": {
+      "en": "back view",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w008": {
+      "en": "joint treatment",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w009": {
+      "en": "existing concrete",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w010": {
+      "en": "new concrete",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w011": {
+      "en": "outer reservoir",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w012": {
+      "en": "construction work quantity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w013": {
+      "en": "total construction duration",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w014": {
+      "en": "scaffolding",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w015": {
+      "en": "compared with the original",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w016": {
+      "en": "foreign matter ingress prevention",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w017": {
+      "en": "in two stages",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_concrete_w018": {
+      "en": "account for three quarters",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w010": {
+      "en": "vacuum pump specifications",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w011": {
+      "en": "ordinary metal material",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w012": {
+      "en": "stainless steel material",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w013": {
+      "en": "material verification",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w014": {
+      "en": "due to CNSL characteristics",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w015": {
+      "en": "corrode",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w016": {
+      "en": "initial quantity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w017": {
+      "en": "final quantity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w018": {
+      "en": "PLC displayed value",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w019": {
+      "en": "transfer flow rate",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w020": {
+      "en": "transferred quantity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w021": {
+      "en": "missing record",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w022": {
+      "en": "verify specifications properly",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_chat_09_vacuum-plc_w023": {
+      "en": "not last long",
+      "ipa": "",
+      "source": "manual"
     }
   }
 }
