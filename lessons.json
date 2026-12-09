@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-09T14:38:00Z",
+  "generated": "2026-12-09",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -51768,6 +51768,182 @@
           "Bơm chân không, vật liệu và số liệu PLC",
           "Không trụ được lâu",
           "얼마 버티지 못하다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-internet-01",
+      "date": "2026-12-09",
+      "plan": "2026-12-09",
+      "title": "Bài ngày 09.12 · Internet, gói cước và thiết bị mạng",
+      "items": [
+        [
+          "nhi20261209_internet_w01",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "gói cước",
+          "요금제",
+          1
+        ],
+        [
+          "nhi20261209_internet_w02",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "gói cước Internet doanh nghiệp",
+          "기업용 인터넷 요금제",
+          1
+        ],
+        [
+          "nhi20261209_internet_w03",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "cước phí hàng tháng",
+          "월 이용료",
+          1
+        ],
+        [
+          "nhi20261209_internet_w04",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "thay đổi gói cước",
+          "요금제 변경",
+          1
+        ],
+        [
+          "nhi20261209_internet_w05",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "nâng cấp gói cước",
+          "요금제 업그레이드",
+          1
+        ],
+        [
+          "nhi20261209_internet_w06",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "phí đăng ký",
+          "가입비",
+          1
+        ],
+        [
+          "nhi20261209_internet_w07",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "thời hạn cam kết",
+          "약정 기간",
+          1
+        ],
+        [
+          "nhi20261209_internet_w08",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "quà tặng khuyến mãi",
+          "사은품",
+          1
+        ],
+        [
+          "nhi20261209_internet_w09",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "chi phí phát sinh",
+          "추가 비용",
+          1
+        ],
+        [
+          "nhi20261209_internet_w10",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "thanh toán trước",
+          "선납하다",
+          1
+        ],
+        [
+          "nhi20261209_internet_w11",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "ưu đãi bổ sung",
+          "추가 혜택",
+          1
+        ],
+        [
+          "nhi20261209_internet_w12",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "thiết bị bắt sóng Wi-Fi",
+          "와이파이 수신 장치",
+          1
+        ],
+        [
+          "nhi20261209_internet_w13",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "bản thân hiệu năng",
+          "성능 자체",
+          1
+        ],
+        [
+          "nhi20261209_internet_w14",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "hiệu năng kém, suy giảm",
+          "성능이 떨어지다",
+          1
+        ],
+        [
+          "nhi20261209_internet_w15",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "không có khác biệt gì đáng kể",
+          "별 차이가 없다",
+          1
+        ],
+        [
+          "nhi20261209_internet_w16",
+          "w",
+          "Internet · Gói cước và thiết bị mạng",
+          "riêng, tính riêng",
+          "별도로",
+          1
+        ],
+        [
+          "nhi20261209_internet_s17",
+          "s",
+          "Internet · Gói cước và thiết bị mạng",
+          "Tôi muốn nâng cấp lên gói cước cao hơn gói hiện tại một chút.",
+          "기존 요금제보다 조금 더 높은 요금제로 변경하려고 해요.",
+          1
+        ],
+        [
+          "nhi20261209_internet_s18",
+          "s",
+          "Internet · Gói cước và thiết bị mạng",
+          "Tôi đang tìm hiểu các gói cước đắt hơn khoảng 100.000–200.000 đồng mỗi tháng.",
+          "월 10만~20만 동 정도 더 비싼 요금제를 알아보고 있어요.",
+          1
+        ],
+        [
+          "nhi20261209_internet_s19",
+          "s",
+          "Internet · Gói cước và thiết bị mạng",
+          "Gói cước này có tính riêng phí lắp đặt và phí đăng ký không?",
+          "이 요금제는 설치비와 가입비가 별도로 있나요?",
+          1
+        ],
+        [
+          "nhi20261209_internet_s20",
+          "s",
+          "Internet · Gói cước và thiết bị mạng",
+          "Nếu thanh toán trước 12 tháng thì có thêm ưu đãi gì không?",
+          "12개월 선납하면 추가 혜택이 있나요?",
+          1
+        ],
+        [
+          "nhi20261209_internet_s21",
+          "s",
+          "Internet · Gói cước và thiết bị mạng",
+          "Thiết bị bắt sóng Wi-Fi vốn đã yếu rồi nên dù nâng cấp gói cước Internet thì cũng không có khác biệt gì nhiều.",
+          "와이파이 수신 장치의 성능 자체가 이미 떨어져 있어서 인터넷 요금제를 업그레이드해도 별 차이가 없어요.",
           1
         ]
       ]
