@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-09",
+  "generated": "2026-12-09T14:38:00Z",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -51944,6 +51944,2446 @@
           "Internet · Gói cước và thiết bị mạng",
           "Thiết bị bắt sóng Wi-Fi vốn đã yếu rồi nên dù nâng cấp gói cước Internet thì cũng không có khác biệt gì nhiều.",
           "와이파이 수신 장치의 성능 자체가 이미 떨어져 있어서 인터넷 요금제를 업그레이드해도 별 차이가 없어요.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-report-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+      "items": [
+        [
+          "nhi_practice_07_report_s001",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Tôi xin báo cáo kết quả công việc tuần trước và kế hoạch tuần này của bộ phận sản xuất.",
+          "생산팀의 지난주 업무 실적과 이번 주 업무 계획을 보고드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s002",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Tuần trước đã hoàn thành vệ sinh EV-200, T-100B và loại bỏ cáu cặn lò hơi.",
+          "지난주에는 EV-200과 T-100B 내부 청소를 완료했으며, 보일러 내부의 스케일과 침전물 제거 작업도 완료했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s003",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Ngoài ra cũng tiến hành vệ sinh nhà xưởng và các bồn chứa nước.",
+          "또한 공장 내부와 용수 저장탱크 청소 작업을 진행했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s004",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã bắt đầu nhập CNSL cần cho sản xuất SH19.",
+          "SH19 생산에 필요한 CNSL 원료 입고도 시작했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s005",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Tuần này dự kiến tiếp tục nhập nguyên liệu và sản xuất SH19.",
+          "이번 주에는 원료를 계속 입고하면서 SH19 생산을 진행할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s006",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Tôi xin kết thúc báo cáo tuần của bộ phận sản xuất.",
+          "이상으로 생산팀 주간 업무 보고를 마치겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s007",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Việc vệ sinh bên trong EV-200 đã hoàn tất chưa?",
+          "EV-200 내부 청소는 완전히 끝났나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s008",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã loại bỏ hết chất tồn dư tích tụ bên trong chưa?",
+          "내부에 쌓여 있던 잔여물은 모두 제거했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s009",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Tình trạng nhiễm bẩn bên trong ở mức độ nào?",
+          "내부 오염 상태는 어느 정도였나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s010",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Việc vệ sinh mất bao lâu?",
+          "청소하는 데 얼마나 걸렸나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s011",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Có chụp ảnh trước và sau vệ sinh không?",
+          "청소 전후 사진을 찍어 놓았나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s012",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã kiểm tra bên trong sau vệ sinh chưa?",
+          "청소 후에 내부 상태를 확인했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s013",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Hiện có thể vận hành ngay chưa?",
+          "현재 바로 가동할 수 있는 상태인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s014",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Trong quá trình vệ sinh có vấn đề bất thường không?",
+          "청소하면서 특이사항은 없었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s015",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Vâng, vệ sinh bên trong EV-200 đã hoàn thành.",
+          "네, EV-200 내부 청소 작업은 모두 완료했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s016",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã vệ sinh xong nhưng cần xác nhận thêm khả năng vận hành.",
+          "청소는 완료했지만 가동 가능 여부는 추가로 확인해야 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s017",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã loại bỏ cặn dầu và chất lắng đọng còn lại bên trong.",
+          "내부에 남아 있던 오일 찌꺼기와 침전물을 제거했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s018",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Tôi sẽ xác nhận lại tình trạng chính xác với người phụ trách.",
+          "정확한 상태는 담당자에게 다시 확인해 보겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s019",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Dự kiến kiểm tra lần cuối trước khi vận hành.",
+          "가동 전에 최종 점검을 실시할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s020",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Lý do vệ sinh T-100B là gì?",
+          "T-100B를 청소한 이유가 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s021",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Có nhiều bùn tích tụ dưới đáy bồn không?",
+          "탱크 바닥에 슬러지가 많이 쌓여 있었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s022",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Dầu tồn dư bên trong bồn được xử lý thế nào?",
+          "탱크 내부에 남아 있던 오일은 어떻게 처리했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s023",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Bùn đã loại bỏ chuyển đi đâu?",
+          "제거한 슬러지는 어디로 이송했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s024",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã vệ sinh cả đáy và thành bồn chưa?",
+          "탱크 바닥과 벽면을 모두 청소했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s025",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Bên trong có vị trí ăn mòn không?",
+          "탱크 내부에 부식된 부분은 없었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s026",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Có khả năng rò rỉ dầu không?",
+          "누유가 발생할 가능성은 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s027",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Sau vệ sinh có thể dùng ngay không?",
+          "청소 후 바로 사용할 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s028",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã vệ sinh xong bên trong T-100B.",
+          "T-100B 내부 청소는 완료했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s029",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Đã loại bỏ bùn và dầu tồn dư tích tụ ở đáy.",
+          "바닥에 쌓여 있던 슬러지와 잔류 오일을 제거하는 작업을 진행했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s030",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Chưa thống kê chính xác lượng bùn đã loại bỏ.",
+          "제거한 슬러지의 정확한 양은 아직 집계하지 못했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s031",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Cần xác nhận riêng tình trạng ăn mòn bên trong bồn.",
+          "탱크 내부의 부식 여부는 별도로 확인할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_report_s032",
+          "s",
+          "Mở đầu báo cáo và vệ sinh EV-200, T-100B",
+          "Để tránh nhiễm bẩn sản phẩm, sẽ kiểm tra lại bên trong trước khi sử dụng.",
+          "제품 오염을 방지하기 위해 사용 전에 내부 상태를 다시 확인하겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-boiler-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Vệ sinh lò hơi, nhà xưởng và bồn nước",
+      "items": [
+        [
+          "nhi_practice_07_boiler_s001",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã loại bỏ cáu cặn bên trong lò hơi xong chưa?",
+          "보일러 내부의 스케일 제거 작업은 끝났나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s002",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Cáu cặn tích tụ nhiều đến mức nào?",
+          "스케일이 얼마나 많이 쌓여 있었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s003",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Nguyên nhân hình thành cáu cặn là gì?",
+          "스케일이 발생한 원인은 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s004",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã dùng phương pháp nào loại bỏ cáu cặn?",
+          "어떤 방법으로 스케일을 제거했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s005",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Có ảnh hưởng đến hiệu suất truyền nhiệt không?",
+          "열전달 효율에 영향을 주고 있었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s006",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã vận hành thử sau vệ sinh chưa?",
+          "청소 후 시험 가동을 해 봤나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s007",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Hiện sản xuất hơi nước có vấn đề gì không?",
+          "현재 스팀 생산에는 문제가 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s008",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Dự kiến giảm phát sinh cáu cặn như thế nào?",
+          "앞으로 스케일 발생을 어떻게 줄일 계획인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s009",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Quản lý chất lượng nước cấp lò hơi như thế nào?",
+          "보일러 급수의 수질 관리는 어떻게 하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s010",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Chu kỳ vệ sinh định kỳ là bao lâu?",
+          "정기적인 청소 주기는 어떻게 되나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s011",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã loại bỏ cáu cặn và chất lắng đọng bên trong lò hơi.",
+          "보일러 내부에 쌓여 있던 스케일과 침전물 제거 작업을 완료했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s012",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Cần kiểm tra tổng hợp chất lượng nước cấp và điều kiện vận hành để xác định nguyên nhân cáu cặn.",
+          "스케일 발생 원인은 급수 수질과 운전 조건 등을 종합적으로 확인해야 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s013",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Cáu cặn tích tụ nhiều có thể làm giảm hiệu suất truyền nhiệt và tăng tiêu thụ nhiên liệu.",
+          "스케일이 많이 쌓이면 열전달 효율이 떨어지고 연료 소비량이 증가할 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s014",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Dự kiến kiểm tra sản lượng hơi và tình trạng lò hơi sau vệ sinh.",
+          "청소 후 스팀 생산량과 보일러 운전 상태를 확인할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s015",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Cần kiểm tra định kỳ tránh cáu cặn tích tụ quá mức.",
+          "앞으로 스케일이 과도하게 쌓이지 않도록 정기적으로 점검할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s016",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Vệ sinh nhà xưởng đến phạm vi nào?",
+          "공장 내부 청소는 어느 범위까지 진행했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s017",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã loại bỏ toàn bộ vết dầu mỡ tại nơi làm việc chưa?",
+          "작업장에 남아 있는 기름때는 모두 제거했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s018",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã vệ sinh hết bồn chứa nước chưa?",
+          "용수 저장탱크는 모두 청소했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s019",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Có nhiều chất lắng đọng dưới đáy bồn không?",
+          "탱크 바닥에 침전물이 많이 있었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s020",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã xả hết nước trong bồn chưa?",
+          "탱크 내부의 물을 전부 배출했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s021",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã cấp nước lại sau vệ sinh chưa?",
+          "청소 후에 다시 물을 채웠나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s022",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Nước thải vệ sinh được xử lý thế nào?",
+          "청소 과정에서 발생한 폐수는 어떻게 처리했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s023",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã đảm bảo đủ nước cho sản xuất chưa?",
+          "생산에 필요한 용수는 충분히 확보되어 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s024",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Đã tiến hành vệ sinh nhà xưởng và bồn chứa nước.",
+          "공장 내부와 용수 저장탱크의 청소 작업을 진행했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s025",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Sẽ kiểm tra nguồn nước để không ảnh hưởng sản xuất.",
+          "생산에 지장이 없도록 용수 확보 상태를 확인하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s026",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Tôi sẽ kiểm tra thông tin xử lý nước thải vệ sinh.",
+          "청소 과정에서 발생한 폐수의 처리 내역을 확인해 보겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_boiler_s027",
+          "s",
+          "Vệ sinh lò hơi, nhà xưởng và bồn nước",
+          "Sẽ dọn khu vực nhiễm bẩn và quản lý duy trì vệ sinh.",
+          "작업장 내 오염된 부분을 정리하고 청결한 상태를 유지하도록 관리하겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-intake-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+      "items": [
+        [
+          "nhi_practice_07_intake_s001",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Bắt đầu nhập nguyên liệu SH19 từ khi nào?",
+          "SH19 생산용 원료 입고는 언제부터 시작했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s002",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Đến hiện tại nhập bao nhiêu nguyên liệu?",
+          "현재까지 원료가 얼마나 입고되었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s003",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Lượng nhập trung bình mỗi ngày bao nhiêu?",
+          "하루 평균 입고량은 어느 정도인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s004",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Tuần này dự kiến nhập bao nhiêu tấn?",
+          "이번 주에는 몇 톤 정도 입고될 예정인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s005",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Lượng nguyên liệu đã đảm bảo bao nhiêu?",
+          "현재 확보된 원료량은 얼마나 되나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s006",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Tổng nguyên liệu cần sản xuất SH19 bao nhiêu?",
+          "SH19 생산에 필요한 총 원료량은 얼마인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s007",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Cần nhập thêm bao nhiêu?",
+          "추가로 얼마나 더 입고해야 하나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s008",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Cung ứng nguyên liệu có trở ngại không?",
+          "원료 공급에 차질은 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s009",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Đã xác nhận lịch nhập chưa?",
+          "입고 일정이 확정되었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s010",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Đã điều phối lịch nhập với nhà cung cấp chưa?",
+          "원료 공급업체와 입고 일정을 조율했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s011",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Tồn kho nguyên liệu có thiếu không?",
+          "원료 재고가 부족하지는 않나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s012",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Nguyên liệu đang lưu ở bồn nào?",
+          "현재 원료는 어느 탱크에 보관하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s013",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Đến hiện tại đã nhập tổng ___ tấn CNSL.",
+          "현재까지 총 ___톤의 CNSL 원료가 입고되었습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s014",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Hôm nay dự kiến nhập thêm ___ tấn.",
+          "오늘 추가로 ___톤이 입고될 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s015",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Tồn kho nguyên liệu hiện khoảng ___ tấn.",
+          "현재 원료 재고량은 약 ___톤입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s016",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Đã đảm bảo khoảng ___% nguyên liệu cần sản xuất.",
+          "생산에 필요한 원료량 중 약 ___%를 확보했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s017",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Phần nguyên liệu còn lại dự kiến nhập trong tuần.",
+          "나머지 원료는 이번 주 중에 입고될 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s018",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Lịch nhập chính xác chưa được xác nhận.",
+          "아직 정확한 입고 일정이 확정되지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s019",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Đang xác nhận lượng nhập dự kiến và lịch giao với nhà cung cấp.",
+          "공급업체에 예상 입고량과 납품 일정을 확인하고 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s020",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Dự kiến điều chỉnh lịch sản xuất theo lượng nhập thực tế.",
+          "실제 입고량에 따라 생산 일정을 조정할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s021",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Có kiểm tra mẫu trước khi nhập nguyên liệu không?",
+          "원료 입고 전에 샘플 검사를 실시하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s022",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Có xả nguyên liệu trước khi có kết quả không?",
+          "검사 결과가 나오기 전에 원료를 하역하지는 않나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s023",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Hạng mục kiểm tra đầu vào là gì?",
+          "입고 검사 항목은 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s024",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Hàm lượng nước nguyên liệu ở mức nào?",
+          "원료의 수분 함량은 어느 정도인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s025",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Hàm lượng bùn có vượt tiêu chuẩn không?",
+          "슬러지 함량이 기준치를 초과하지는 않나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s026",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Nguyên liệu không đạt tiêu chuẩn xử lý thế nào?",
+          "검사 기준에 미달하는 원료는 어떻게 처리하나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s027",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Chất lượng khác nhau theo nhà cung cấp không?",
+          "공급업체별로 원료 품질에 차이가 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s028",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Có ghi riêng kết quả kiểm tra không?",
+          "검사 결과는 별도로 기록하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s029",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Từ lấy mẫu đến có kết quả mất bao lâu?",
+          "샘플 채취부터 검사 결과가 나올 때까지 얼마나 걸리나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s030",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Ai có quyền phê duyệt nhập cuối cùng?",
+          "최종 입고 승인 권한은 누구에게 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s031",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Ngăn nhập nguyên liệu không đạt thế nào?",
+          "부적합 원료가 입고되는 것을 어떻게 방지하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s032",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Từ nay bắt buộc lấy mẫu kiểm tra trước khi nhập và chỉ nhập khi đạt yêu cầu.",
+          "앞으로는 원료 입고 전에 반드시 샘플을 채취하여 검사를 실시하고, 검사 결과가 적합한 경우에만 입고하도록 하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s033",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Không xả nguyên liệu trước khi có kết quả kiểm tra.",
+          "검사 결과가 나오기 전까지는 원료 하역을 진행하지 않도록 하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s034",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Nếu không đạt chuẩn kiểm tra sẽ tạm hoãn nhập.",
+          "검사 기준을 충족하지 못할 경우 입고를 보류하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s035",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Nguyên liệu không đạt sẽ xử lý sau khi trao đổi với nhà cung cấp.",
+          "부적합 판정을 받은 원료는 공급업체와 협의한 후 처리하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s036",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Cần tăng cường kiểm tra đầu vào để giảm chênh lệch chất lượng.",
+          "원료의 품질 편차를 줄이기 위해 입고 검사를 강화할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_intake_s037",
+          "s",
+          "Nhập nguyên liệu CNSL, lấy mẫu và kiểm soát chất lượng",
+          "Xác nhận kết quả rồi xin phê duyệt của người phụ trách trước khi nhập.",
+          "검사 결과를 확인한 후 담당자의 승인을 받아 입고를 진행하겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-production-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Kế hoạch SH19 và tình trạng thiết bị",
+      "items": [
+        [
+          "nhi_practice_07_production_s001",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Khi nào dự kiến bắt đầu sản xuất SH19?",
+          "SH19 생산은 언제 시작할 예정인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s002",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Mục tiêu sản lượng tuần này bao nhiêu tấn?",
+          "이번 주 생산 목표량은 몇 톤인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s003",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Sản lượng tối đa mỗi ngày bao nhiêu?",
+          "하루 최대 생산 가능량은 얼마나 되나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s004",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Khối lượng xử lý mỗi mẻ bao nhiêu?",
+          "한 배치당 처리량은 얼마나 되나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s005",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Sản xuất một mẻ mất bao lâu?",
+          "한 배치를 생산하는 데 얼마나 걸리나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s006",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Tuần này dự kiến sản xuất mấy mẻ?",
+          "이번 주에 몇 배치를 생산할 예정인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s007",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Ngày dự kiến hoàn thành sản xuất là khi nào?",
+          "생산 완료 예정일은 언제인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s008",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Có thể hoàn thành đúng lịch xuất hàng không?",
+          "출고 일정에 맞춰 생산을 완료할 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s009",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Có khả năng chậm tiến độ không?",
+          "생산 일정이 지연될 가능성은 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s010",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Đã đảm bảo đủ nhân lực sản xuất chưa?",
+          "생산에 필요한 인력은 충분히 확보되어 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s011",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Chuẩn bị thiết bị và nguyên liệu xong hết chưa?",
+          "설비와 원료 준비는 모두 끝났나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s012",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Kế hoạch sản xuất có thay đổi không?",
+          "생산 계획에 변동 사항이 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s013",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Tuần này dự kiến tiếp tục nhập CNSL và sản xuất SH19.",
+          "이번 주에는 CNSL 원료를 계속 입고하면서 SH19 생산을 진행할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s014",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Dự kiến bắt đầu sản xuất ngay khi đủ nguyên liệu.",
+          "필요한 원료량이 확보되는 대로 생산을 시작할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s015",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Mục tiêu tuần này là ___ tấn.",
+          "이번 주 생산 목표량은 총 ___톤입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s016",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Nếu theo kế hoạch hiện tại, dự kiến hoàn thành trước hoặc vào ngày ___.",
+          "현재 계획대로 진행된다면 ___일까지 생산을 완료할 수 있을 것으로 예상됩니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s017",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Nếu nhập nguyên liệu chậm, lịch sản xuất cũng có thể bị ảnh hưởng.",
+          "원료 입고가 지연될 경우 생산 일정에도 영향을 미칠 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s018",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Sẽ điều chỉnh lịch chi tiết theo tiến độ sản xuất.",
+          "생산 진행 상황에 따라 세부 일정을 조정하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s019",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Tất cả thiết bị đã có thể vận hành bình thường chưa?",
+          "모든 생산 설비가 정상적으로 가동 가능한 상태인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s020",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Còn thiết bị cần kiểm tra trước sản xuất không?",
+          "생산을 시작하기 전에 점검해야 할 설비가 남아 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s021",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Đã kiểm tra bơm và đường ống chưa?",
+          "펌프와 배관 상태는 확인했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s022",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Tình trạng đóng mở van bình thường không?",
+          "밸브의 개폐 상태는 정상인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s023",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Hệ thống chân không có bất thường không?",
+          "진공 시스템에는 이상이 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s024",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Tuần hoàn nước làm mát có vấn đề không?",
+          "냉각수 순환에는 문제가 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s025",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Có khả năng hỏng khi vận hành không?",
+          "가동 중에 고장이 발생할 가능성은 없나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s026",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Dự kiến kiểm tra thiết bị chính trước sản xuất.",
+          "생산을 시작하기 전에 주요 설비의 상태를 점검할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s027",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Đã vệ sinh xong nhưng cần kiểm tra thêm khả năng vận hành.",
+          "청소 작업은 완료했지만 정상 가동 여부는 추가 점검이 필요합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s028",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Nếu phát hiện bất thường sẽ báo ngay người phụ trách và xử lý.",
+          "이상이 발견될 경우 즉시 담당자에게 전달하고 조치하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_production_s029",
+          "s",
+          "Kế hoạch SH19 và tình trạng thiết bị",
+          "Sẽ sản xuất sau khi xác nhận thiết bị không có vấn đề.",
+          "설비에 문제가 없는지 확인한 후 생산을 시작하겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-loss-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Bùn cặn, hao hụt và chất lượng thành phẩm",
+      "items": [
+        [
+          "nhi_practice_07_loss_s001",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Dự kiến đợt này phát sinh bao nhiêu bùn?",
+          "이번 생산에서는 슬러지가 얼마나 발생할 것으로 예상되나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s002",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có đủ chỗ chứa bùn không?",
+          "슬러지를 보관할 수 있는 공간은 충분한가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s003",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Dung tích còn lại của bồn bùn bao nhiêu?",
+          "슬러지 저장탱크의 잔여 용량은 얼마나 되나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s004",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Kế hoạch thu hồi dầu tồn dư trong bùn thế nào?",
+          "슬러지에 포함된 잔류 오일은 어떻게 회수할 계획인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s005",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Tỷ lệ hao hụt đợt trước ở mức nào?",
+          "지난번 생산의 손실률은 어느 정도였나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s006",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có biện pháp giảm hao hụt không?",
+          "생산 손실률을 줄이기 위한 대책이 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s007",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có đối chiếu nguyên liệu đầu vào và thành phẩm không?",
+          "원료 투입량과 완제품 생산량을 비교하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s008",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có ghi lượng bùn phát sinh từng mẻ không?",
+          "슬러지 발생량을 배치별로 기록하고 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s009",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Lượng bùn thực tế xác định sau khi sản xuất.",
+          "실제 슬러지 발생량은 생산을 진행한 후에 확인할 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s010",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Cần kiểm tra dung tích còn lại trước sản xuất.",
+          "생산 전에 슬러지 저장탱크의 잔여 용량을 확인할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s011",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Sẽ đối chiếu đầu vào, thành phẩm và lượng bùn để tính hao hụt.",
+          "원료 투입량, 완제품 생산량 및 슬러지 발생량을 비교하여 손실률을 산정하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s012",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Cần xem xét phương án giảm dầu trong bùn.",
+          "슬러지에 포함된 오일의 양을 줄일 수 있는 방안을 검토할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s013",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Tôi sẽ báo số liệu chính xác sau tổng hợp dữ liệu.",
+          "정확한 수치는 생산 데이터를 집계한 후 보고드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s014",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Tiêu chuẩn chất lượng SH19 là gì?",
+          "SH19의 제품 품질 기준은 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s015",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có kiểm tra chất lượng trung gian khi sản xuất không?",
+          "생산 중에 중간 품질 검사를 실시하나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s016",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Dự kiến quản lý hàm lượng nước thành phẩm thế nào?",
+          "완제품의 수분 함량은 어떻게 관리할 예정인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s017",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có dự kiến kiểm tra chỉ số axit và hàm lượng phốt pho không?",
+          "산가와 인 함량도 확인할 예정인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s018",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Nếu vượt giới hạn chất lượng thì xử lý thế nào?",
+          "품질 기준을 초과하는 경우 어떻게 조치하나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s019",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có kiểm tra cuối cùng trước xuất không?",
+          "출고 전에 최종 품질 검사를 실시하나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s020",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Có dự kiến gửi mẫu phân tích bên ngoài không?",
+          "외부 시험기관에 분석을 의뢰할 예정인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s021",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Khi nào xác nhận được kết quả?",
+          "검사 결과는 언제 확인할 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s022",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Cần liên tục kiểm tra chất lượng khi sản xuất.",
+          "생산 과정에서 제품 품질을 지속적으로 확인할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s023",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Dự kiến xuất sau khi xác nhận đạt chuẩn.",
+          "제품이 품질 기준을 충족하는지 확인한 후 출고할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s024",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Nếu có sản phẩm không đạt sẽ tìm nguyên nhân và xem xét biện pháp xử lý.",
+          "기준에 미달하는 제품이 발생할 경우 원인을 파악한 후 필요한 조치를 검토하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_loss_s025",
+          "s",
+          "Bùn cặn, hao hụt và chất lượng thành phẩm",
+          "Nếu cần sẽ gửi phân tích tại đơn vị thử nghiệm ngoài.",
+          "필요한 경우 외부 시험기관에 분석을 의뢰하겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-risk-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+      "items": [
+        [
+          "nhi_practice_07_risk_s001",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Tại sao tuần trước chưa bắt đầu sản xuất?",
+          "지난주에는 왜 생산을 시작하지 않았나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s002",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có phải thiếu nguyên liệu nên không sản xuất được?",
+          "원료가 부족해서 생산하지 못한 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s003",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có phải chậm sản xuất do vệ sinh thiết bị?",
+          "설비 청소 때문에 생산 일정이 지연된 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s004",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Chuẩn bị sản xuất mất nhiều thời gian hơn dự kiến phải không?",
+          "생산 준비에 예상보다 시간이 오래 걸렸나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s005",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Tuần này có thể sản xuất theo kế hoạch không?",
+          "이번 주에는 예정대로 생산할 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s006",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Tuần trước tập trung vệ sinh và chuẩn bị sản xuất.",
+          "지난주에는 설비 청소와 생산 준비 작업을 중점적으로 진행했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s007",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Do chưa đủ nguyên liệu nên chưa thể sản xuất.",
+          "생산에 필요한 원료가 충분히 확보되지 않아 생산을 시작하지 못했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s008",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Đã quyết định ưu tiên vệ sinh thiết bị rồi bắt đầu sản xuất.",
+          "설비 내부 청소를 우선적으로 완료한 후 생산을 시작하기로 했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s009",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Thời điểm bắt đầu phụ thuộc tình hình nhập và kiểm tra thiết bị.",
+          "정확한 생산 개시 시점은 원료 입고 상황과 설비 점검 결과에 따라 결정할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s010",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Hiện bộ phận sản xuất có bao nhiêu người?",
+          "현재 생산팀 인원은 몇 명인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s011",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nhân lực sản xuất có đủ không?",
+          "생산 인력은 충분한가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s012",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Phân công từng công nhân thế nào?",
+          "작업자별 업무 분담은 어떻게 되어 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s013",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Đã bố trí nhân sự ca đêm chưa?",
+          "야간 근무 인원도 배치했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s014",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Đã xác nhận lịch làm ca chưa?",
+          "교대 근무 일정은 확정되었나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s015",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có cần bổ sung nhân lực không?",
+          "추가 인력이 필요한 상황인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s016",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Dự kiến bố trí nhân sự phù hợp lịch sản xuất.",
+          "생산 일정에 맞춰 작업 인원을 배치할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s017",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Cần phân chia rõ nhiệm vụ của từng công nhân.",
+          "작업자별 담당 업무를 명확하게 구분할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s018",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nếu thiếu nhân sự sẽ điều chỉnh lịch hoặc yêu cầu bổ sung.",
+          "인력이 부족할 경우 근무 일정을 조정하거나 추가 인력을 요청하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s019",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Tổng phí vệ sinh lần này bao nhiêu?",
+          "이번 청소 작업에 들어간 총비용은 얼마인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s020",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Dùng nhân sự nội bộ hay thuê ngoài?",
+          "자체 인력으로 진행했나요, 아니면 외주업체에 맡겼나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s021",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có vật tư mua bổ sung không?",
+          "추가로 구매한 자재가 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s022",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Chi phí phát sinh nhiều hơn dự kiến không?",
+          "예상보다 비용이 많이 발생했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s023",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có phát sinh chi phí bảo trì riêng không?",
+          "별도의 유지보수 비용이 발생했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s024",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có thể tổng hợp chi tiết chi phí báo cáo không?",
+          "비용 내역을 정리해서 보고해 줄 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s025",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Hiện đang kiểm tra chi tiết chi phí.",
+          "현재 세부 비용 내역을 확인하고 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s026",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Sẽ tổng hợp riêng vật tư và nhân công.",
+          "자재비와 인건비를 구분해서 정리하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s027",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Sẽ kiểm tra hạng mục phát sinh chi phí.",
+          "추가 비용이 발생한 항목이 있는지 확인하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s028",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Sẽ báo riêng sau tổng hợp chi phí.",
+          "전체 비용을 집계한 후 별도로 보고드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s029",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Rủi ro lớn nhất với sản xuất tuần này là gì?",
+          "이번 주 생산에 가장 큰 리스크는 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s030",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có vấn đề chưa giải quyết không?",
+          "현재 해결되지 않은 문제가 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s031",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có yếu tố gây trở ngại sản xuất không?",
+          "생산에 차질을 줄 만한 요소가 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s032",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nếu nhập nguyên liệu chậm thì làm sao?",
+          "원료 입고가 늦어지면 어떻게 할 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s033",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nếu thiết bị hư có thể ứng phó không?",
+          "설비 고장이 발생하면 대응할 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s034",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Có vấn đề cần lãnh đạo hỗ trợ không?",
+          "경영진의 지원이 필요한 사항이 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s035",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Quan trọng nhất cần xác nhận đủ nguyên liệu và khả năng vận hành bình thường.",
+          "현재 가장 중요하게 확인해야 할 사항은 원료 확보와 설비의 정상 가동 여부입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s036",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nếu nhập chậm hơn kế hoạch thì sản xuất có thể chậm.",
+          "원료 입고가 계획보다 늦어질 경우 생산 일정이 지연될 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s037",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nếu phát sinh vấn đề, sản xuất và các bộ phận liên quan sẽ phối hợp ứng phó.",
+          "문제가 발생할 경우 생산팀과 관련 부서가 협의하여 대응하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_risk_s038",
+          "s",
+          "Tiến độ, nhân lực, chi phí và rủi ro sản xuất",
+          "Nếu có vấn đề ảnh hưởng tiến độ sẽ báo cáo ngay.",
+          "생산 일정에 영향을 미치는 사항이 발생하면 즉시 보고드리겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-meeting-response-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Ứng biến, truyền đạt và xin quyết định trong họp",
+      "items": [
+        [
+          "nhi_practice_07_meeting-response_s001",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Tôi chưa nắm chính xác phần đó.",
+          "해당 부분은 아직 정확히 파악하지 못했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s002",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Chưa nhận được câu trả lời từ người phụ trách.",
+          "아직 담당자로부터 답변을 받지 못했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s003",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Hiện đang xác minh.",
+          "현재 확인 중에 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s004",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Cần kiểm tra lại số liệu chính xác.",
+          "정확한 수치는 다시 확인해 봐야 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s005",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Có vẻ khác một chút với nội dung tôi biết.",
+          "제가 알고 있는 내용과 조금 다른 것 같습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s006",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Phần đó cần xác nhận thêm.",
+          "해당 부분은 추가 확인이 필요합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s007",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Nội dung cụ thể chưa được xác nhận.",
+          "아직 구체적인 내용은 확정되지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s008",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Khó trả lời khi chưa xác nhận chính xác.",
+          "정확한 확인 없이 말씀드리기는 어렵습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s009",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Sẽ xác nhận với người phụ trách rồi báo lại.",
+          "담당자에게 확인한 후 다시 보고드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s010",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Xin lỗi, anh nói lại một lần được không?",
+          "죄송하지만 다시 한번 말씀해 주시겠어요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s011",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Anh nói chậm hơn một chút được không?",
+          "조금만 천천히 말씀해 주시겠어요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s012",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Anh đang nói đến phần nào?",
+          "어떤 부분을 말씀하시는 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s013",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Cụ thể tôi cần xác nhận nội dung nào?",
+          "구체적으로 어떤 내용을 확인하면 될까요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s014",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Tôi muốn xác nhận mình hiểu đúng không.",
+          "제가 이해한 내용이 맞는지 확인하고 싶습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s015",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Anh nói lượng nhập hay sản lượng?",
+          "원료 입고량을 말씀하시는 건가요, 아니면 생산량을 말씀하시는 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s016",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Ý anh nói lịch sản xuất tuần này đúng không?",
+          "이번 주 생산 일정을 말씀하시는 거죠?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s017",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Anh nói tổng số lượng hay theo mẻ?",
+          "전체 수량을 말씀하시는 건가요, 아니면 배치별 수량을 말씀하시는 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s018",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Theo nội dung nhận từ bộ phận sản xuất thì như sau.",
+          "생산팀에서 전달받은 내용에 따르면 다음과 같습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s019",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Theo xác nhận của người phụ trách sản xuất, đã vệ sinh xong.",
+          "생산팀 담당자에게 확인한 결과, 청소 작업은 완료되었다고 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s020",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Bộ phận sản xuất cho biết dự kiến sản xuất từ tuần này.",
+          "생산팀에서는 이번 주부터 생산을 진행할 예정이라고 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s021",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Theo người phụ trách hiện trường, cần kiểm tra thêm.",
+          "현장 담당자의 설명에 따르면 추가 점검이 필요하다고 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s022",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Sẽ trao đổi lại với sản xuất rồi báo cáo.",
+          "생산팀과 다시 협의한 후 말씀드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s023",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Nội dung này chưa được sản xuất xác nhận cuối cùng.",
+          "해당 내용은 아직 생산팀의 최종 확인을 받지 못했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s024",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Sẽ kiểm tra nội dung nhận được có khớp hiện trường không.",
+          "전달받은 내용과 실제 현장 상황이 일치하는지 확인하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s025",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Tôi nghĩ nên ưu tiên việc đó trước.",
+          "우선 해당 작업을 진행하는 것이 좋을 것 같습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s026",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Có lẽ cần điều chỉnh thứ tự ưu tiên theo lịch sản xuất.",
+          "생산 일정에 맞춰 우선순위를 조정해야 할 것 같습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s027",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Có thể phát sinh chi phí nên cần phê duyệt trước.",
+          "추가 비용이 발생할 수 있으므로 사전 승인이 필요합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s028",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Mong anh xem xét và quyết định phần này.",
+          "이 부분에 대해서는 검토 후 결정해 주시면 감사하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s029",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Nên tiến hành theo phương án nào?",
+          "어떤 방안으로 진행하면 될까요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s030",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Có thể tiếp tục theo kế hoạch cũ không?",
+          "기존 계획대로 진행해도 될까요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s031",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Tôi truyền đạt như vậy cho sản xuất được không?",
+          "생산팀에 그렇게 전달하면 될까요?",
+          1
+        ],
+        [
+          "nhi_practice_07_meeting-response_s032",
+          "s",
+          "Ứng biến, truyền đạt và xin quyết định trong họp",
+          "Anh có chỉ đạo thêm gì không?",
+          "추가로 지시하실 사항이 있으신가요?",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-grammar-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Cấu trúc câu và mô phỏng họp thực tế",
+      "items": [
+        [
+          "nhi_practice_07_grammar_s001",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Điều chỉnh lịch sản xuất theo tình hình nhập.",
+          "입고 상황에 따라 생산 일정을 조정합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s002",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Ngay khi đủ nguyên liệu sẽ bắt đầu sản xuất.",
+          "원료가 확보되는 대로 생산을 시작하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s003",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Sẽ nhập sau khi xác nhận kết quả kiểm tra.",
+          "검사 결과를 확인한 후에 입고하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s004",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Sẽ kiểm tra thiết bị trước vận hành.",
+          "가동하기 전에 설비를 점검하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s005",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Sẽ quản lý để không xảy ra trở ngại sản xuất.",
+          "생산에 차질이 발생하지 않도록 관리하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s006",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Nếu phát sinh vấn đề sẽ báo ngay.",
+          "문제가 발생할 경우 즉시 보고하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s007",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Thiếu nguyên liệu có thể ảnh hưởng lịch sản xuất.",
+          "원료 부족이 생산 일정에 영향을 미칠 수 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s008",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Phải đáp ứng tiêu chuẩn chất lượng.",
+          "품질 기준을 충족해야 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s009",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Hàm lượng nước vượt ngưỡng.",
+          "수분 함량이 기준치를 초과했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s010",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Kết quả kiểm tra không đạt chuẩn.",
+          "검사 결과가 기준에 미달했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s011",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Cần kiểm tra bổ sung.",
+          "추가 점검을 실시할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s012",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đang ở trạng thái đã vệ sinh xong.",
+          "청소가 완료된 상태입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s013",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đang điều phối lịch sản xuất.",
+          "생산 일정을 조율하고 있는 중입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s014",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Dự kiến nguyên liệu sẽ nhập trong tuần.",
+          "이번 주 중에 원료가 입고될 것으로 예상됩니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s015",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đã xác nhận việc vệ sinh hoàn thành.",
+          "청소가 완료된 것으로 확인되었습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s016",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Công việc chính sản xuất đã làm tuần trước là gì?",
+          "지난주 생산팀에서 진행한 주요 업무는 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s017",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Tuần trước đã vệ sinh EV-200, T-100B, loại bỏ cáu cặn lò hơi và vệ sinh nhà xưởng, bồn nước.",
+          "지난주에는 EV-200과 T-100B 내부 청소, 보일러 스케일 제거 작업을 완료했으며, 공장 내부와 용수 저장탱크 청소도 진행했습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s018",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Vậy hiện thiết bị có thể vận hành ngay không?",
+          "그럼 현재 설비는 바로 가동할 수 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s019",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đã vệ sinh xong nhưng cần xác nhận thêm với người phụ trách về khả năng vận hành.",
+          "청소 작업은 완료했지만 정상 가동 가능 여부는 담당자에게 추가로 확인해야 합니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s020",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đã đảm bảo bao nhiêu nguyên liệu SH19?",
+          "SH19 생산용 원료는 얼마나 확보했나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s021",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đã bắt đầu nhập; sẽ kiểm tra lại lượng nhập lũy kế và tồn kho.",
+          "원료 입고는 이미 시작했으며, 정확한 누적 입고량과 현재 재고량은 다시 확인하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s022",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Nếu kiểm tra không đạt thì làm thế nào?",
+          "원료 검사에서 부적합 판정이 나오면 어떻게 할 건가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s023",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Sẽ tạm hoãn nhập và xử lý sau trao đổi với nhà cung cấp và người phụ trách.",
+          "입고를 보류하고 공급업체 및 담당자와 협의한 후 처리하겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s024",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Mục tiêu sản lượng tuần này bao nhiêu?",
+          "이번 주 생산 목표량은 얼마인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s025",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Sẽ báo mục tiêu cụ thể sau xác nhận với bộ phận sản xuất.",
+          "구체적인 생산 목표량은 생산팀에 확인한 후 말씀드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s026",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Có đủ chỗ chứa bùn không?",
+          "슬러지 저장 공간은 충분한가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s027",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Cần đối chiếu dung tích còn lại và lượng bùn dự kiến.",
+          "현재 저장탱크의 잔여 용량과 예상 슬러지 발생량을 비교해서 확인할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s028",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Lịch có thể thay đổi tùy nhập nguyên liệu và vận hành thiết bị. Nếu có vấn đề sẽ báo ngay.",
+          "원료 입고 상황과 설비 가동 상태에 따라 일정이 변동될 수 있습니다. 문제가 발생하면 즉시 보고드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s029",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Công việc quan trọng nhất tuần này là gì?",
+          "이번 주 가장 중요한 업무는 무엇인가요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s030",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Đảm bảo nguyên liệu và tiến hành sản xuất SH19.",
+          "SH19 생산에 필요한 원료를 확보하고 생산을 진행하는 것입니다.",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s031",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Có nội dung cần báo cáo thêm không?",
+          "추가로 보고할 사항이 있나요?",
+          1
+        ],
+        [
+          "nhi_practice_07_grammar_s032",
+          "s",
+          "Cấu trúc câu và mô phỏng họp thực tế",
+          "Hiện không có nội dung thêm. Nếu phát sinh bất thường sẽ báo ngay.",
+          "현재 추가로 보고드릴 사항은 없습니다. 특이사항이 발생하면 바로 보고드리겠습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-practice-terms-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Luyện họp ngày 07.12 · Từ vựng chuyên ngành họp sản xuất",
+      "items": [
+        [
+          "nhi_practice_07_terms_w001",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Thời điểm bắt đầu sản xuất",
+          "생산 개시 시점",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w002",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Khả năng vận hành thiết bị",
+          "설비 가동 가능 여부",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w003",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Tỷ lệ vận hành thiết bị",
+          "설비 가동률",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w004",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Kiểm tra trước",
+          "사전 점검",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w005",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Kiểm tra lần cuối",
+          "최종 점검",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w006",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Vận hành thử",
+          "시험 가동",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w007",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Chu kỳ kiểm tra định kỳ",
+          "정기 점검 주기",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w008",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Dấu hiệu bất thường",
+          "이상 징후",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w009",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Ăn mòn bên trong",
+          "내부 부식",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w010",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Loại bỏ cáu cặn",
+          "스케일 제거 작업",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w011",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Loại bỏ chất lắng đọng",
+          "침전물 제거",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w012",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Hiệu suất truyền nhiệt",
+          "열전달 효율",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w013",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Nước cấp lò hơi",
+          "보일러 급수",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w014",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Đảm bảo nguồn nước sử dụng",
+          "용수 확보",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w015",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Chi tiết xử lý nước thải",
+          "폐수 처리 내역",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w016",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Lượng nguyên liệu đã đảm bảo",
+          "원료 확보량",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w017",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Lượng nhập lũy kế",
+          "누적 입고량",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w018",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Lượng nhập dự kiến",
+          "예상 입고량",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w019",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Khối lượng xử lý từng mẻ",
+          "배치별 처리량",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w020",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Điều phối lịch giao hàng",
+          "납품 일정 조율",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w021",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Tình hình cung ứng nguyên liệu",
+          "원료 수급 상황",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w022",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Phê duyệt nhập hàng",
+          "입고 승인",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w023",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Tạm hoãn nhập hàng",
+          "입고 보류",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w024",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Chênh lệch chất lượng",
+          "품질 편차",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w025",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Kết luận không đạt tiêu chuẩn",
+          "부적합 판정",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w026",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Đáp ứng tiêu chuẩn kiểm tra",
+          "검사 기준 충족",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w027",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Vượt ngưỡng tiêu chuẩn",
+          "기준치 초과",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w028",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Không đạt ngưỡng tiêu chuẩn",
+          "기준치 미달",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w029",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Hiệu suất thu hồi thành phẩm",
+          "완제품 수율",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w030",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Chậm tiến độ sản xuất",
+          "생산 일정 지연",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w031",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Đạt sản lượng mục tiêu",
+          "목표 생산량 달성",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w032",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Đảm bảo thời hạn giao hàng",
+          "납기 준수",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w033",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Bố trí nhân lực",
+          "인력 배치",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w034",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Phân chia công việc",
+          "업무 분담",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w035",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Làm việc theo ca",
+          "교대 근무",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w036",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Tổng hợp chi phí",
+          "비용 집계",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w037",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Phát sinh chi phí bổ sung",
+          "추가 비용 발생",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w038",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Xác định nguyên nhân",
+          "원인 파악",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w039",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Biện pháp xử lý tiếp theo",
+          "후속 조치",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w040",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Xây dựng phương án cải thiện",
+          "개선 방안 마련",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w041",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Biện pháp ngăn tái diễn",
+          "재발 방지 대책",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w042",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Vấn đề đáng chú ý",
+          "특이사항",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w043",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Nội dung chưa xác nhận",
+          "미확정 사항",
+          1
+        ],
+        [
+          "nhi_practice_07_terms_w044",
+          "w",
+          "Từ vựng chuyên ngành họp sản xuất",
+          "Nội dung cần trao đổi",
+          "협의 사항",
           1
         ]
       ]

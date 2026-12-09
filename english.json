@@ -12147,6 +12147,226 @@
       "en": "not last long",
       "ipa": "",
       "source": "manual"
+    },
+    "nhi_practice_07_terms_w001": {
+      "en": "production start time",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w002": {
+      "en": "equipment operability",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w003": {
+      "en": "equipment utilization",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w004": {
+      "en": "preliminary inspection",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w005": {
+      "en": "final inspection",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w006": {
+      "en": "test run",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w007": {
+      "en": "periodic inspection interval",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w008": {
+      "en": "sign of abnormality",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w009": {
+      "en": "internal corrosion",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w010": {
+      "en": "descaling work",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w011": {
+      "en": "sediment removal",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w012": {
+      "en": "heat transfer efficiency",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w013": {
+      "en": "boiler feedwater",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w014": {
+      "en": "water supply assurance",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w015": {
+      "en": "wastewater treatment record",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w016": {
+      "en": "secured raw material quantity",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w017": {
+      "en": "cumulative receipts",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w018": {
+      "en": "expected receipts",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w019": {
+      "en": "batch throughput",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w020": {
+      "en": "delivery schedule coordination",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w021": {
+      "en": "raw material supply situation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w022": {
+      "en": "receiving approval",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w023": {
+      "en": "receiving hold",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w024": {
+      "en": "quality variation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w025": {
+      "en": "nonconformity decision",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w026": {
+      "en": "meeting inspection criteria",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w027": {
+      "en": "exceeding limit",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w028": {
+      "en": "below standard",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w029": {
+      "en": "finished product yield",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w030": {
+      "en": "production delay",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w031": {
+      "en": "meeting production target",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w032": {
+      "en": "on-time delivery",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w033": {
+      "en": "staff allocation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w034": {
+      "en": "division of duties",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w035": {
+      "en": "shift work",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w036": {
+      "en": "cost aggregation",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w037": {
+      "en": "additional cost incurred",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w038": {
+      "en": "cause identification",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w039": {
+      "en": "follow-up action",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w040": {
+      "en": "develop improvement measures",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w041": {
+      "en": "recurrence prevention",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w042": {
+      "en": "notable issue",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w043": {
+      "en": "unconfirmed matter",
+      "ipa": "",
+      "source": "manual"
+    },
+    "nhi_practice_07_terms_w044": {
+      "en": "matter for discussion",
+      "ipa": "",
+      "source": "manual"
     }
   }
 }
