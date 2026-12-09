@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-09T14:38:00Z",
+  "generated": "2026-12-09T14:40:00Z",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -54384,6 +54384,1910 @@
           "Từ vựng chuyên ngành họp sản xuất",
           "Nội dung cần trao đổi",
           "협의 사항",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-05-frp-emoi-scope-04",
+      "date": "2026-12-05",
+      "plan": "2026-12-05",
+      "title": "Bài bổ sung ngày 05.12 · FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+      "items": [
+        [
+          "nhi_frp_20261205_emoi-scope_s001",
+          "s",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Không bao gồm vệ sinh lớp bùn dày dưới đáy bồn",
+          "탱크 바닥에 두껍게 쌓인 슬러지 제거 및 청소 작업은 포함되지 않음",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_s002",
+          "s",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Xử lý đánh gỉ bề mặt bồn sắt cũ, lau hóa chất và vệ sinh mặt bằng, không bao gồm công tác vệ sinh và loại bỏ lớp bùn dày tích tụ dưới đáy bồn",
+          "기존 철제 탱크 표면의 녹 제거 처리, 화학약품을 이용한 세정 및 작업 현장 청소를 진행하며, 탱크 바닥에 두껍게 쌓인 슬러지 제거 및 청소 작업은 포함되지 않음",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_s003",
+          "s",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "EMOI TECH áp dụng thuế VAT 8%, tổng trước VAT là 460.800.000 đồng, thuế VAT là 36.864.000 đồng và tổng sau VAT là 497.664.000 đồng",
+          "EMOI TECH는 부가세 8%를 적용하며, 세전 총액은 460,800,000동, 부가세는 36,864,000동, 세후 총액은 497,664,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_s004",
+          "s",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Đơn giá vật tư cho hạng mục vệ sinh là 90.000 đồng/m², đơn giá nhân công là 12.000 đồng/m²",
+          "세정 공종의 자재 단가는 90,000동/m², 인건비 단가는 12,000동/m²입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_s005",
+          "s",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Đơn giá vật tư bọc FRP là 810.000 đồng/m² và nhân công là 240.000 đồng/m²",
+          "FRP 라이닝의 자재 단가는 810,000동/m², 인건비 단가는 240,000동/m²입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_s006",
+          "s",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Diện tích thi công theo báo giá là 400 m²",
+          "견적서상 시공 면적은 400m²입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w001",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Lớp bùn dày tích tụ",
+          "두껍게 쌓인 슬러지",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w002",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Công tác vệ sinh và loại bỏ bùn",
+          "슬러지 제거 및 청소 작업",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w003",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Phạm vi loại trừ",
+          "제외 범위",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w004",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Thuế suất VAT",
+          "부가세율",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w005",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Tổng trước thuế",
+          "세전 총액",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w006",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Tổng sau thuế",
+          "세후 총액",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w007",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Đơn giá vật tư",
+          "자재 단가",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w008",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Đơn giá nhân công",
+          "인건비 단가",
+          1
+        ],
+        [
+          "nhi_frp_20261205_emoi-scope_w009",
+          "w",
+          "FRP EMOI TECH · Phạm vi vệ sinh và báo giá",
+          "Diện tích thi công",
+          "시공 면적",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-04-frp-minhanh-04",
+      "date": "2026-12-04",
+      "plan": "2026-12-04",
+      "title": "Bài bổ sung ngày 04.12 · FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+      "items": [
+        [
+          "nhi_frp_20261204_minhanh_s001",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thi công bọc nhựa FRP (FRP lining) bên trong bồn thép (1 cái)",
+          "철제 탱크 내부 FRP 라이닝 시공 (1기)",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s002",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Hiện trạng: Bồn thép đã sử dụng, được cải tạo sửa chữa lại (ngoài phạm vi chào giá). Kích thước: Ø × L = 9.534 × 8.090 mm",
+          "현황: 기존 사용 철제 탱크로 개보수 예정 (견적 범위 제외). 치수: Ø × L = 9,534 × 8,090 mm",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s003",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Điều kiện làm việc: Chứa bùn và cặn của quá trình tách vỏ hạt điều. Hỗn hợp chất thải có chứa dầu điều và acid H₂SO₄ tồn dư",
+          "사용 조건: 캐슈넛 껍질 분리 공정에서 발생한 슬러지 및 잔류물 저장. 폐기물 혼합물에는 캐슈넛 오일 및 잔류 황산(H₂SO₄)이 포함됨",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s004",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thi công đều 1 lớp nhựa lót primer 984",
+          "프라이머 984 수지 1층을 균일하게 시공",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s005",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thi công các lớp sợi kết cấu nhựa FRP dày ≥ 3,0 mm cho phần mặt nóc; ≥ 5,0 mm cho phần thân trụ và đáy",
+          "지붕부 FRP 구조용 섬유 적층 두께 ≥ 3.0 mm; 원통형 몸체 및 바닥 ≥ 5.0 mm",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s006",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Đóng insert pipe các mặt bích chờ, ép cửa nắp thăm bồn",
+          "연결용 플랜지에 인서트 파이프 삽입, 탱크 점검구 덮개 압착 시공",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s007",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Nhựa thi công: Vinylester resin – kháng dầu điều và acid",
+          "사용 수지: Vinylester resin – 캐슈넛 오일 및 산에 대한 내화학성",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s008",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Kiến nghị: Bề mặt thi công FRP lining được làm sạch bằng phương pháp bắn cát/hạt mài SA2.5 sẽ tăng chất lượng lớp FRP",
+          "권고사항: FRP 라이닝 시공 표면을 SA2.5 기준의 샌드/연마재 블라스팅으로 세정하면 FRP 층의 품질이 향상됩니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s009",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thi công FRP Lining phần mặt nóc dày ≥ 3,0 mm",
+          "탱크 지붕부 FRP 라이닝 시공, 두께 ≥ 3.0 mm",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s010",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thi công FRP Lining phần thân trụ và đáy dày ≥ 5,0 mm",
+          "원통형 탱크 몸체 및 바닥 FRP 라이닝 시공, 두께 ≥ 5.0 mm",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s011",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Mặt nóc 75 m², đơn giá 1.239.000 đồng/m², thành tiền 92.925.000 đồng",
+          "지붕부 면적은 75m², 단가는 1,239,000동/m², 금액은 92,925,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s012",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Phần thân trụ và đáy 311 m², đơn giá 1.862.000 đồng/m², thành tiền 579.082.000 đồng",
+          "원통형 몸체 및 바닥 면적은 311m², 단가는 1,862,000동/m², 금액은 579,082,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s013",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Tổng diện tích 386 m², tổng tiền trước VAT là 672.007.000 đồng",
+          "총면적은 386m²이며, 부가세 별도 총액은 672,007,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s014",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Nhà thầu không nhận phụ trách hạng mục vệ sinh",
+          "시공업체는 청소 작업을 담당하지 않겠다고 합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s015",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thời hạn bảo hành: 12 tháng cho phần thi công",
+          "보증 기간: 시공 부분 12개월",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s016",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Báo giá có thời hạn đến 31/12/2026",
+          "견적 유효기간: 2026년 12월 31일까지",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s017",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thời gian thi công: Khoảng 30 ngày làm việc (ước tính tại thời điểm chào giá)",
+          "시공 기간: 약 30 근무일 (견적 시점의 예상 기간)",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s018",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Hình thức thanh toán: Thương lượng",
+          "지급 조건: 협의",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s019",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Giá trên chưa bao gồm thuế VAT. Báo giá không nêu thuế suất hoặc tổng sau VAT",
+          "부가세: 상기 가격은 부가세 미포함. 세율 및 세후 금액은 원문에 미기재",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s020",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Địa điểm thi công: Nhà máy Bên mua – Trảng Dài, Đồng Nai",
+          "시공 장소: 구매자 공장 – Trảng Dài, Đồng Nai",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s021",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Bản gốc có chữ ký và con dấu",
+          "원본 서명 및 직인 확인",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s022",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Trung thực là văn hóa! Chất lượng là giá trị cốt lõi!",
+          "정직은 우리의 문화이며, 품질은 핵심 가치입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s023",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Công ty TNHH Fiberglass Minh Anh xin cảm ơn Quý khách hàng đã quan tâm đến những sản phẩm và dịch vụ của chúng tôi. Hân hạnh được hợp tác cùng Quý khách",
+          "MINH ANH FIBERGLASS는 당사 제품 및 서비스에 관심을 가져 주신 귀사에 감사드리며, 귀사와 협력하게 되어 기쁩니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s024",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Chúng tôi hy vọng báo giá này đã làm hài lòng Quý khách. Rất mong nhận được sự hợp tác cùng Quý khách. Vui lòng liên hệ nếu cần thêm thông tin. Trân trọng!",
+          "당사의 견적이 귀사를 만족시키기를 바라며, 귀사와의 협력을 기대합니다. 추가 정보가 필요하시면 언제든지 연락해 주십시오. 감사합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s025",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Báo giá gốc không tách vật tư và nhân công, nên để trống các cột này. Đơn giá gộp được ghi trong nội dung từng hạng mục. Không tự tính giá sau VAT",
+          "자재비 및 인건비 구분이 원문에 없어 해당 열을 공란으로 두었습니다. 통합 단가는 각 공종에 기재되어 있습니다. 세후 금액은 임의로 계산하지 않았습니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_s026",
+          "s",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Nếu Minh Anh áp dụng VAT 8% thì tổng dự kiến sau thuế là 725.767.560 đồng, mức thuế này chưa được nhà thầu xác nhận",
+          "MINH ANH가 부가세 8%를 적용할 경우 예상 세후 총액은 725,767,560동이며, 해당 세율은 시공업체에서 아직 확인하지 않았습니다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w001",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Ngoài phạm vi chào giá",
+          "견적 범위 제외",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w002",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Bồn thép đã qua sử dụng",
+          "기존 사용 철제 탱크",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w003",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Điều kiện làm việc",
+          "사용 조건",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w004",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Công đoạn tách vỏ hạt điều",
+          "캐슈넛 껍질 분리 공정",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w005",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Hỗn hợp chất thải",
+          "폐기물 혼합물",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w006",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Axit sulfuric tồn dư",
+          "잔류 황산",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w007",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Phủ đồng đều",
+          "균일하게 시공하다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w008",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Mặt nóc bồn",
+          "탱크 지붕부",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w009",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thân bồn hình trụ",
+          "원통형 몸체",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w010",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Sợi kết cấu",
+          "구조용 섬유",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w011",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Xếp lớp sợi",
+          "섬유 적층",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w012",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Mặt bích chờ",
+          "연결용 플랜지",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w013",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Ống insert",
+          "인서트 파이프",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w014",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Nắp cửa người",
+          "탱크 점검구 덮개",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w015",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thi công ép chặt",
+          "압착 시공",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w016",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Bắn cát/hạt mài",
+          "샌드/연마재 블라스팅",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w017",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Kiến nghị kỹ thuật",
+          "기술 권고사항",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w018",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Chất lượng lớp phủ",
+          "라이닝 층의 품질",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w019",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Ước tính tại thời điểm chào giá",
+          "견적 시점의 예상",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w020",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Đơn giá gộp",
+          "통합 단가",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w021",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Thỏa thuận điều kiện thanh toán",
+          "지급 조건 협의",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w022",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Con dấu công ty",
+          "회사 직인",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w023",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Giá trị cốt lõi",
+          "핵심 가치",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w024",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Phạm vi chào giá",
+          "견적 범위",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w025",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Để trống ô",
+          "공란으로 두다",
+          1
+        ],
+        [
+          "nhi_frp_20261204_minhanh_w026",
+          "w",
+          "FRP Minh Anh · Quy cách, điều kiện làm việc và báo giá",
+          "Tự ý tính toán",
+          "임의로 계산하다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-frp-tet-wall-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Bài bổ sung ngày 07.12 · Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+      "items": [
+        [
+          "nhi_frp_20261207_tet-wall_s001",
+          "s",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Làm được nhưng mà gạch đá, bê tông lúc mình đục vách ở giữa nó chắc chắn sẽ rơi xuống, dù che chắn cỡ nào cũng không được 100%",
+          "공사는 가능하지만, 중간 칸막이 벽을 철거할 때 벽돌이나 돌, 콘크리트 파편이 아래로 떨어질 수밖에 없어요. 아무리 보양 작업을 철저히 해도 100% 막을 수는 없어요",
+          1
+        ],
+        [
+          "nhi_frp_20261207_tet-wall_s002",
+          "s",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Tết đến thường công nhân họ sẽ về quê, nếu trả lương cao chắc họ sẽ ở lại làm, nhưng mà trạm bê tông Tết không làm, không biết lấy ở đâu",
+          "설 연휴가 다가오면 보통 인부들이 고향으로 돌아가요. 인건비를 더 많이 지급하면 남아서 일할 수도 있겠지만, 설 연휴에는 레미콘 공장도 운영하지 않기 때문에 어디서 콘크리트를 공급받을 수 있을지 모르겠어요",
+          1
+        ],
+        [
+          "nhi_frp_20261207_tet-wall_w001",
+          "w",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Vách ngăn",
+          "칸막이 벽",
+          1
+        ],
+        [
+          "nhi_frp_20261207_tet-wall_w002",
+          "w",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Dù che chắn kỹ đến đâu",
+          "아무리 보양 작업을 철저히 해도",
+          1
+        ],
+        [
+          "nhi_frp_20261207_tet-wall_w003",
+          "w",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Không thể tránh khỏi",
+          "-ㄹ 수밖에 없다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_tet-wall_w004",
+          "w",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Nhận nguồn cung bê tông",
+          "콘크리트를 공급받다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_tet-wall_w005",
+          "w",
+          "Thi công vách ngăn · Che chắn và nguồn bê tông dịp Tết",
+          "Tiếp tục ở lại làm việc",
+          "남아서 일하다",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-07-frp-chs-original-04",
+      "date": "2026-12-07",
+      "plan": "2026-12-07",
+      "title": "Bài bổ sung ngày 07.12 · Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+      "items": [
+        [
+          "nhi_frp_20261207_chs-original_s001",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Bọc phủ composite bên trong cho bồn thép",
+          "철제 탱크 내부 복합재 라이닝 시공",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s002",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Lăn lớp nhựa Swancor 901",
+          "Swancor 901 수지 롤러 도포",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s003",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Trải lớp sợi thủy tinh 300",
+          "유리섬유 300 적층",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s004",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Quy trình gồm lăn lớp nhựa Swancor 901, trải sợi thủy tinh 300, lăn nhựa, trải sợi 300, lăn nhựa, trải sợi 300, sau đó lăn lớp nhựa Swancor 901",
+          "시공 순서는 Swancor 901 수지 롤러 도포, 유리섬유 300 적층, 수지 도포, 유리섬유 300 적층, 수지 도포, 유리섬유 300 적층, 마지막으로 Swancor 901 수지 도포입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s005",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Lớp cuối cùng là lớp tissue 30g chống ăn mòn và làm mịn bề mặt, lớp hoàn thiện là nhựa Swancor 901",
+          "최종층: 부식 방지 및 표면 평활화를 위한 티슈 30g, 마감 수지 Swancor 901",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s006",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Kết cấu chịu lực và tải trọng là nhựa Swancor 901-3 và sợi thủy tinh gia cường",
+          "하중 및 외력을 견디는 구조는 Swancor 901-3 수지와 보강 유리섬유로 구성됨",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s007",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Sử dụng chứa hóa chất nhiệt độ tối đa 80°C",
+          "화학물질 저장 시 최대 사용 온도 80°C",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s008",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Chất liệu nhựa tiếp xúc trực tiếp với hóa chất là nhựa vinylester Swancor 901 và sợi thủy tinh gia cường",
+          "화학물질과 직접 접촉하는 재질은 Swancor 901 비닐에스터 수지 및 보강 유리섬유임",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s009",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Vệ sinh bề mặt bên trong bồn thép",
+          "철제 탱크 내부 표면 세정",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s010",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Vệ sinh bề mặt trước khi bọc phủ composite",
+          "복합재 라이닝 시공 전 표면 세정",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s011",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Không bao gồm vệ sinh lớp cặn tồn đọng bên trong bồn",
+          "탱크 내부에 잔류·퇴적된 침전물 제거 및 청소는 포함되지 않음",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s012",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Bản báo giá ban đầu ghi bọc phủ composite 915 m², đơn giá 820.000 đồng/m², thành tiền 750.300.000 đồng",
+          "최초 견적서에는 복합재 라이닝 면적 915m², 단가 820,000동/m², 금액 750,300,000동으로 기재됨",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s013",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Bản báo giá ban đầu ghi vệ sinh bề mặt 1 m², đơn giá 100.000 đồng, thành tiền 100.000 đồng",
+          "최초 견적서에는 표면 세정 수량 1m², 단가 및 금액 100,000동으로 기재됨",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s014",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Tổng trước VAT của bản ban đầu là 750.400.000 đồng, VAT 8% là 60.032.000 đồng, tổng sau VAT là 810.432.000 đồng",
+          "최초 견적서의 세전 총액은 750,400,000동, 부가세 8%는 60,032,000동, 세후 총액은 810,432,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s015",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Thời gian bảo hành: 12 tháng kể từ ngày giao hàng",
+          "보증 기간: 납품일로부터 12개월",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s016",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Báo giá có hiệu lực trong vòng 15 ngày kể từ ngày báo giá",
+          "견적 유효기간: 견적일로부터 15일",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s017",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Thời gian gia công: trong vòng 30 ngày làm việc (không kể Chủ nhật và ngày lễ) kể từ khi nhận được tạm ứng",
+          "가공 기간: 선급금 수령일로부터 30근무일 이내 (일요일 및 공휴일 제외)",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s018",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Thanh toán bằng tiền mặt hoặc chuyển khoản (thanh toán thỏa thuận trong hợp đồng)",
+          "지급 조건: 현금 또는 계좌이체, 계약서에서 지급 조건 협의",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s019",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Báo giá trên đã bao gồm thuế VAT 8%",
+          "부가세: 상기 견적은 부가세 8%를 포함함",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s020",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Đơn giá trên chưa bao gồm chi phí vận chuyển đến công trình",
+          "운송비: 상기 단가는 공사 현장까지의 운송비를 포함하지 않음",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s021",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Trước tiên, thay mặt công ty Châu Hải Sang, chúng tôi chân thành cảm ơn quý khách hàng đã quan tâm và ủng hộ sản phẩm của công ty chúng tôi. Theo yêu cầu của quý khách, công ty chúng tôi xin gửi báo giá bọc phủ composite như sau",
+          "Châu Hải Sang를 대표하여 당사 제품에 관심을 가져 주시고 성원해 주신 귀사에 진심으로 감사드립니다. 귀사의 요청에 따라 복합재 라이닝 견적을 제출합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_s022",
+          "s",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Rất mong nhận được sự hợp tác của quý công ty",
+          "귀사와의 협력을 기대합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w001",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Lăn phủ nhựa bằng con lăn",
+          "수지 롤러 도포",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w002",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Xếp lớp sợi thủy tinh",
+          "유리섬유 적층",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w003",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Lớp tissue",
+          "티슈층",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w004",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Chống ăn mòn",
+          "부식 방지",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w005",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Làm phẳng, mịn bề mặt",
+          "표면 평활화",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w006",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Nhựa hoàn thiện",
+          "마감 수지",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w007",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Kết cấu chịu lực",
+          "하중 지지 구조",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w008",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Chịu tải trọng và ngoại lực",
+          "하중 및 외력을 견디다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w009",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Sợi thủy tinh gia cường",
+          "보강 유리섬유",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w010",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Tiếp xúc trực tiếp với hóa chất",
+          "화학물질과 직접 접촉하다",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w011",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Nhiệt độ sử dụng tối đa",
+          "최대 사용 온도",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w012",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Cặn tồn đọng, lắng đọng",
+          "잔류·퇴적된 침전물",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w013",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Ngày giao hàng",
+          "납품일",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w014",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Kể từ ngày nhận tạm ứng",
+          "선급금 수령일로부터",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w015",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Không kể Chủ nhật và ngày lễ",
+          "일요일 및 공휴일 제외",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w016",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Chi phí vận chuyển đến công trình",
+          "공사 현장까지의 운송비",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w017",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Thỏa thuận trong hợp đồng",
+          "계약서에서 협의",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w018",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Đại diện bên bán",
+          "판매자 대표",
+          1
+        ],
+        [
+          "nhi_frp_20261207_chs-original_w019",
+          "w",
+          "Châu Hải Sang · Báo giá ban đầu và quy trình Swancor 901",
+          "Xác nhận bên mua",
+          "구매자 확인",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-frp-tranlam-04",
+      "date": "2026-12-08",
+      "plan": "2026-12-08",
+      "title": "Bài bổ sung ngày 08.12 · Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+      "items": [
+        [
+          "nhi_frp_20261208_tranlam_s001",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nhựa Polyester 2963 – Bọc phủ composite FRP (3 lớp)",
+          "폴리에스터 2963 수지 — FRP 3겹 라이닝",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s002",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nhựa Vinyl 901 – Bọc phủ composite FRP (3 lớp) (Vinylester 901)",
+          "비닐 901 수지 — FRP 3겹 라이닝 (Vinylester 901)",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s003",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "KT: 570 m³, đường kính 9.534 mm, cao 8.090 mm",
+          "탱크 용량: 570 m³, 직경 9,534 mm, 높이 8,090 mm",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s004",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Diện tích bọc phủ của hai phương án đều là 385 m²",
+          "두 가지 안의 라이닝 면적은 모두 385m²입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s005",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Phương án Polyester 2963 có đơn giá 580.000 đồng/m², giá trước VAT là 223.300.000 đồng, VAT 8% là 17.864.000 đồng và tổng sau VAT là 241.164.000 đồng",
+          "Polyester 2963 안의 단가는 580,000동/m², 세전 금액은 223,300,000동, 부가세 8%는 17,864,000동, 세후 총액은 241,164,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s006",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Phương án Vinyl 901 có đơn giá 760.000 đồng/m², giá trước VAT là 292.600.000 đồng, VAT 8% là 23.408.000 đồng và tổng sau VAT là 316.008.000 đồng",
+          "Vinyl 901 안의 단가는 760,000동/m², 세전 금액은 292,600,000동, 부가세 8%는 23,408,000동, 세후 총액은 316,008,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s007",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Em gửi hình ảnh bùn dính vào đáy bồn bên em ạ",
+          "저희 탱크 바닥에 붙어 있는 슬러지 사진을 보내 드립니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s008",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Phần vệ sinh như hình em gửi, giá 80 triệu bên anh mới làm được nha",
+          "보내 주신 사진과 같은 청소 작업은 8천만 동에 가능해요",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s009",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Anh gửi báo giá hai phương án: Vinylester 901 và Polyester 2963",
+          "Vinylester 901과 Polyester 2963 두 가지 안의 견적서를 보내 드릴게요",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s010",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Vệ sinh bùn bám đáy bồn theo hình đã gửi. Chưa xác nhận đã gồm VAT hay chưa",
+          "탱크 바닥에 붙은 슬러지 청소비 (보내 주신 사진 기준). 부가세 포함 여부 미확인",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s011",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Tổng dự kiến phương án Polyester 2963 cộng tiền vệ sinh bùn là 321.164.000 đồng, phương án Vinyl 901 là 396.008.000 đồng; VAT của tiền vệ sinh chưa xác nhận",
+          "슬러지 청소비를 포함한 예상 총액은 Polyester 2963 안이 321,164,000동, Vinyl 901 안이 396,008,000동이며, 청소비의 부가세 포함 여부는 미확인 상태입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s012",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Hai phương án thay thế nhau, không cộng gộp. Nếu tiền vệ sinh 80 triệu chưa VAT và áp dụng 8%, sẽ phát sinh thêm 6.400.000 VND cho phương án được chọn",
+          "두 안은 대안이며 합산하지 않음. 청소비 8천만 VND에 부가세 8%가 별도 적용될 경우 선택한 안에 640만 VND가 추가됨",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s013",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Thông số thiết kế: Theo thỏa thuận giữa hai bên. PA 1: Nhựa Polyester 2963. PA 2: Nhựa Vinyl 901 (PDF), tin nhắn ghi Vinylester 901",
+          "설계 사양: 양측 합의에 따름. PA 1: Polyester 2963 수지. PA 2: Vinyl 901 수지 (PDF 원문). 메시지에는 Vinylester 901로 표기됨",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s014",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Phương thức thanh toán: Chuyển khoản 3 đợt",
+          "지급 방식: 3회 계좌이체",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s015",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Đợt 1: Tạm ứng 50% sau khi xác nhận đặt hàng",
+          "1차: 주문 확인 후 50% 선급금",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s016",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Đợt 2: Thanh toán 30% khi hoàn thành 70% khối lượng công việc",
+          "2차: 전체 공사량의 70% 완료 시 30% 지급",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s017",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Đợt 3: Thanh toán 20% giá trị đơn hàng còn lại sau khi hoàn thành, nghiệm thu và xuất hóa đơn tài chính",
+          "3차: 완료, 검수 및 세금계산서 발행 후 잔여 20% 지급",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s018",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Thi công trong vòng 3–5 ngày làm việc kể từ ngày đặt hàng",
+          "시공 기간: 주문일로부터 3~5근무일 이내",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s019",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Chưa xác nhận thời gian vệ sinh bổ sung",
+          "별도 청소 소요 기간 미확인",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s020",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Bảo hành: 12 tháng (nếu có lỗi do NSX)",
+          "보증 기간: 제조사 귀책 결함 발생 시 12개월",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s021",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nghiệm thu thiết bị: Việc nghiệm thu được tiến hành tại công ty",
+          "검수: 회사에서 진행",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s022",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Bảng báo giá có hiệu lực trong vòng 10 ngày kể từ ngày báo giá",
+          "견적 유효기간: 견적일로부터 10일",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s023",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Ngoài sản phẩm trên, công ty còn cung cấp nhiều sản phẩm khác theo nhu cầu. Để biết thêm chi tiết, quý công ty vui lòng tham khảo website",
+          "기타: 고객 요청에 따라 다른 제품도 공급 가능. 자세한 내용은 당사 웹사이트를 참고해 주십시오",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s024",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nếu thanh toán bằng chuyển khoản, quý công ty vui lòng chuyển tiền vào tài khoản được ghi trong báo giá",
+          "계좌이체로 결제하실 경우 견적서에 기재된 계좌로 송금해 주시기 바랍니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s025",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Công ty Trần Lâm chân thành cảm ơn sự quan tâm và hợp tác của quý khách hàng. Theo yêu cầu của quý khách, công ty xin gửi bảng báo giá. Công ty rất hân hạnh nhận được sự hợp tác của quý khách hàng. Trân trọng kính chào!",
+          "당사에 관심을 가져 주시고 협력해 주셔서 감사합니다. 귀사의 요청에 따라 제품 견적을 제출합니다. 귀사와의 협력을 기쁘게 생각합니다. 감사합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s026",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Cả hai PDF không tách chi phí vật tư và nhân công, không ghi độ dày FRP hoặc giới hạn nhiệt độ. Cần xác nhận chính xác loại nhựa và VAT của vệ sinh bùn trước khi chốt",
+          "두 PDF에는 자재비와 인건비 구분, FRP 두께 및 온도 한계가 명시되지 않음. 수지의 정확한 종류와 슬러지 청소비 부가세를 계약 전 확인해야 함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s027",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Số 385 m² được lấy trực tiếp từ hai file báo giá của Trần Lâm, không phải do tự tính",
+          "385m²는 Trần Lâm의 두 견적서에 직접 기재된 수치이며 임의로 계산한 값이 아닙니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s028",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Giả sử bồn hình trụ tròn, đáy và nóc phẳng, tổng diện tích hình học lý thuyết khoảng 385 m²",
+          "탱크가 원통형이고 바닥과 지붕이 평평하다고 가정하면 기하학적 이론 면적은 약 385m²입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_s029",
+          "s",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Minh Anh báo 386 m², chênh lệch 1 m². Nguyên nhân chênh lệch chưa được nhà thầu xác nhận",
+          "MINH ANH의 견적 면적은 386m²로 1m² 차이가 나며, 차이의 원인은 시공업체에서 아직 확인하지 않았습니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w001",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nhựa polyester",
+          "폴리에스터 수지",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w002",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nhựa vinylester",
+          "비닐에스터 수지",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w003",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Lớp bọc FRP ba lớp",
+          "FRP 3겹 라이닝",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w004",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Thông số thiết kế",
+          "설계 사양",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w005",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Theo thỏa thuận hai bên",
+          "양측 합의에 따르다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w006",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Dung tích bồn",
+          "탱크 용량",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w007",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Đường kính bồn",
+          "탱크 직경",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w008",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Bùn bám đáy bồn",
+          "탱크 바닥에 붙은 슬러지",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w009",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Chưa xác nhận có bao gồm VAT",
+          "부가세 포함 여부 미확인",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w010",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Hai phương án thay thế",
+          "두 가지 대안",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w011",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Tổng dự kiến",
+          "예상 총액",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w012",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Chênh lệch giá",
+          "가격 차이",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w013",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Xác nhận đặt hàng",
+          "주문 확인",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w014",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Khối lượng công việc",
+          "공사량",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w015",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Xuất hóa đơn thuế",
+          "세금계산서 발행",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w016",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Khoản thanh toán còn lại",
+          "잔여 지급액",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w017",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Lỗi thuộc trách nhiệm nhà sản xuất",
+          "제조사 귀책 결함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w018",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nghiệm thu thiết bị",
+          "설비 검수",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w019",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Tài khoản chuyển tiền",
+          "송금 계좌",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w020",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Diện tích hình học lý thuyết",
+          "기하학적 이론 면적",
+          1
+        ],
+        [
+          "nhi_frp_20261208_tranlam_w021",
+          "w",
+          "Trần Lâm · Hai phương án FRP và vệ sinh bùn",
+          "Nguyên nhân chênh lệch",
+          "차이의 원인",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-08-frp-phucminh-04",
+      "date": "2026-12-08",
+      "plan": "2026-12-08",
+      "title": "Bài bổ sung ngày 08.12 · Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+      "items": [
+        [
+          "nhi_frp_20261208_phucminh_s001",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Công ty TNHH PHÚC MINH BÌNH DƯƠNG xin gửi tới quý công ty bảng báo giá về việc bọc phủ bồn chứa dầu điều bằng vật liệu composite chi tiết như sau",
+          "당사는 귀사에 캐슈넛 오일 저장탱크의 복합재 라이닝에 관한 상세 견적을 제출합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s002",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Bọc phủ bồn chứa dầu điều (D9.345 × H8.090 mm) bằng nhựa composite",
+          "캐슈넛 오일 저장탱크 복합재 라이닝 (D = 9,345 mm × H = 8,090 mm)",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s003",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Vệ sinh thân bồn, đáy bồn. Dùng hóa chất tẩy dầu điều còn bám trên thân, đáy bồn",
+          "탱크 몸체와 바닥을 세정하고, 화학약품을 사용하여 몸체와 바닥에 남아 있는 캐슈넛 오일을 제거함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s004",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Phủ 1 lớp nhựa composite + lớp sợi Max300",
+          "복합재 수지 1층 + Max300 섬유층을 도포·적층함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s005",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Phủ 1 lớp nhựa composite + lớp sợi Roving 800",
+          "복합재 수지 1층 + Roving 800 섬유층을 도포·적층함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s006",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Quy trình gồm lần lượt phủ một lớp nhựa composite và sợi Max300, một lớp nhựa composite và sợi Roving 800, sau đó một lớp nhựa composite và sợi Max300",
+          "시공 절차는 복합재 수지 1층과 Max300 섬유층, 복합재 수지 1층과 Roving 800 섬유층, 이후 복합재 수지 1층과 Max300 섬유층을 순서대로 도포·적층하는 것입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s007",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Quy trình trên được thi công liên tục để đảm bảo tính liên kết hoàn toàn của vật liệu",
+          "위 공정을 연속적으로 시공하여 재료 간 완전한 결합성을 확보함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s008",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Vệ sinh bùn, cáu cặn, dầu thừa trong bồn",
+          "탱크 내부 슬러지, 스케일 및 잔유 제거·청소",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s009",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Nhà máy cung cấp bồn chứa, nơi chứa bùn, cáu cặn, dầu thừa trong quá trình vệ sinh",
+          "공장 측은 청소 과정에서 발생하는 슬러지, 스케일 및 잔유를 보관할 탱크와 장소를 제공함",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s010",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Bọc phủ composite 313,45 m², đơn giá 680.000 đồng/m², thành tiền theo báo giá là 213.209.000 đồng",
+          "복합재 라이닝 면적은 313.45m², 단가는 680,000동/m², 견적서상 금액은 213,209,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s011",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Chi phí vệ sinh bùn, cáu cặn, dầu thừa là 50.000.000 đồng cho một gói",
+          "슬러지, 스케일 및 잔유 제거·청소 비용은 1식에 50,000,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s012",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tổng trước VAT theo báo giá là 263.209.000 đồng, VAT 10% ghi 26.320.000 đồng, tổng sau VAT là 289.529.000 đồng",
+          "견적서상 세전 총액은 263,209,000동, 부가세 10%는 26,320,000동으로 기재되어 있으며 세후 총액은 289,529,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s013",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Thành tiền bọc phủ tính lại là 213.146.000 đồng, lệch 63.000 đồng so với báo giá",
+          "라이닝 금액 재계산 결과는 213,146,000동으로 견적서 금액과 63,000동 차이가 납니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s014",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "VAT 10% tính trên tổng trước thuế gốc là 26.320.900 đồng, lệch 900 đồng so với báo giá",
+          "원문 세전 총액을 기준으로 계산한 부가세 10%는 26,320,900동으로 원문 세액과 900동 차이가 납니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s015",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tổng giá trị nếu tính lại chính xác theo số lượng, đơn giá và VAT 10% là 289.460.600 đồng",
+          "수량, 단가 및 부가세 10%를 기준으로 재계산한 세후 총액은 289,460,600동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s016",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Giữ nguyên số liệu nhà thầu. Cần xác nhận lại khối lượng, đường kính và chênh lệch thành tiền/VAT trước khi chốt",
+          "원문 금액은 수정하지 않음. 수량, 직경, 금액 및 VAT 차이의 원인을 공급업체에 확인할 필요가 있음",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s017",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Báo giá có giá trị trong vòng 7 ngày làm việc tính từ ngày ký. Báo giá ngày 19/11/2026 cần được xác nhận lại hiệu lực",
+          "견적 유효기간: 서명일로부터 7근무일. 2026년 11월 19일자 견적은 현재 재확인 필요",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s018",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Giá trên đã bao gồm vận chuyển (bản Word)",
+          "상기 가격에 운송비 포함 (이전 Word 기준)",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s019",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tạm ứng 30%. Thanh toán 20% khi nhân công và vật tư đến công trình. Thanh toán 50% còn lại sau khi hoàn tất công việc (bản Word)",
+          "선급금 30%, 인력과 자재가 현장에 도착하면 20%, 작업 완료 후 잔금 50% 지급 (이전 Word 기준)",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s020",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Bản PDF có chữ ký, con dấu không nêu chi phí vận chuyển. Bản Word trước ghi giá đã bao gồm vận chuyển; cần xác nhận điều khoản này",
+          "서명·날인된 PDF에는 운송비 포함 여부가 명시되지 않음. 이전 Word에는 운송비 포함으로 기재되어 있어 재확인 필요",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s021",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Điều kiện thanh toán (PDF có chữ ký, con dấu): Tạm ứng 50% khi nhân công và vật tư đến công trình. Thanh toán 50% còn lại khi nghiệm thu bàn giao",
+          "지급 조건 (서명·날인 PDF): 인력과 자재가 공사 현장에 도착하면 50% 선급금 지급, 검수 및 인계 시 잔여 50% 지급",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s022",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Khác điều kiện 30%–20%–50% trong bản Word trước; ưu tiên PDF mới gửi, cần xác nhận nếu ký hợp đồng",
+          "이전 Word의 30%–20%–50% 조건과 다름. 새로 받은 PDF를 우선 반영하며, 계약 체결 시 확인 필요",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s023",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Thời gian thi công, bảo hành, loại nhựa, tổng độ dày FRP và giới hạn nhiệt độ: PDF không ghi. Quy trình nêu 3 lượt phủ nhựa kết hợp sợi Max300 – Roving 800 – Max300",
+          "시공 기간, 보증 기간, 수지 종류, 전체 FRP 두께 및 내열 한계: PDF 미기재. 적층 순서는 Max300 – Roving 800 – Max300 (각 층에 복합재 수지 1층)",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_s024",
+          "s",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Ưu tiên bản PDF 2 trang có chữ ký và con dấu. Giữ nguyên cách ghi Max300 theo bản gốc. Báo giá không tách vật tư/nhân công và không ghi tổng sau VAT từng hạng mục",
+          "서명·날인된 2페이지 PDF를 우선 반영함. 원문의 Max300 표기를 유지함. 자재비·인건비 구분 및 항목별 세후 금액은 미기재",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w001",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Bồn chứa dầu điều",
+          "캐슈넛 오일 저장탱크",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w002",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tẩy dầu bám trên bề mặt",
+          "표면에 남아 있는 오일을 제거하다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w003",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Sợi Max300",
+          "Max300 섬유",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w004",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Sợi Roving 800",
+          "Roving 800 섬유",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w005",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Phủ nhựa và xếp lớp",
+          "수지 도포·적층",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w006",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Thi công liên tục",
+          "연속적으로 시공하다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w007",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tính liên kết hoàn toàn của vật liệu",
+          "재료 간 완전한 결합성",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w008",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Đảm bảo tính liên kết",
+          "결합성을 확보하다",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w009",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Cáu cặn",
+          "스케일",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w010",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Dầu thừa",
+          "잔유",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w011",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Bồn lưu chứa chất thải",
+          "폐기물 보관 탱크",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w012",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Kiểm tra lại phép tính",
+          "금액 검산",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w013",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tính lại thành tiền",
+          "금액 재계산",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w014",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Số tiền theo bản gốc",
+          "원문 금액",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w015",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Chênh lệch tiền thuế",
+          "세액 차이",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w016",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Kể từ ngày ký",
+          "서명일로부터",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w017",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Ký tên và đóng dấu",
+          "서명·날인",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w018",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Nghiệm thu bàn giao",
+          "검수 및 인계",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w019",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Ký kết hợp đồng",
+          "계약 체결",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w020",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Tổng độ dày FRP",
+          "전체 FRP 두께",
+          1
+        ],
+        [
+          "nhi_frp_20261208_phucminh_w021",
+          "w",
+          "Phúc Minh Bình Dương · Max300, Roving 800 và đối chiếu báo giá",
+          "Giới hạn chịu nhiệt",
+          "내열 한계",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-09-frp-chs-revised-04",
+      "date": "2026-12-09",
+      "plan": "2026-12-09",
+      "title": "Bài bổ sung ngày 09.12 · Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+      "items": [
+        [
+          "nhi_frp_20261209_chs-revised_s001",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Bọc phủ composite bên trong cho bồn thép, kích thước D9.530 × H8.000 mm",
+          "철제 탱크 내부 복합재 라이닝 시공, 탱크 치수 D9,530 × H8,000 mm",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s002",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Báo giá mới tính theo trọn bồn, không còn tính theo m²",
+          "신규 견적서는 면적 단가가 아닌 탱크 1기 일괄 금액으로 산정합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s003",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Hạng mục bọc phủ composite bồn thép: một cái, đơn giá và thành tiền 382.000.000 đồng",
+          "철제 탱크 복합재 라이닝 공종: 1기, 단가 및 금액 382,000,000동",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s004",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Hạng mục vệ sinh bề mặt bên trong bồn: một cái, đơn giá và thành tiền 40.000.000 đồng",
+          "탱크 내부 표면 세정 공종: 1기, 단가 및 금액 40,000,000동",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s005",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Vệ sinh bề mặt trước khi bọc phủ composite, không bao gồm vệ sinh lớp cặn tồn đọng bên trong bồn",
+          "복합재 라이닝 시공 전 표면 세정을 진행하며, 탱크 내부에 잔류·퇴적된 침전물 제거 및 청소는 포함되지 않음",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s006",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Hút cáu cặn bên trong bồn thép và di chuyển qua hồ bê tông của nhà máy",
+          "철제 탱크 내부 침전물을 흡입하여 공장 내 콘크리트 저장조로 이송",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s007",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Hạng mục hút cáu cặn và di chuyển qua hồ bê tông của nhà máy: một gói, đơn giá và thành tiền 48.000.000 đồng",
+          "침전물 흡입 및 공장 내 콘크리트 저장조 이송 공종: 1식, 단가 및 금액 48,000,000동",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s008",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Chi phí vệ sinh và hút cáu cặn là 88.000.000 đồng trước VAT",
+          "표면 세정 및 침전물 흡입 비용의 세전 합계는 88,000,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s009",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Tổng trước VAT là 470.000.000 đồng, VAT 8% là 37.600.000 đồng, tổng sau VAT là 507.600.000 đồng",
+          "세전 총액은 470,000,000동, 부가세 8%는 37,600,000동, 세후 총액은 507,600,000동입니다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s010",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Bằng chữ: Năm trăm lẻ bảy triệu sáu trăm nghìn đồng",
+          "금액(문자): 오억 칠백육십만 베트남 동",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s011",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Báo giá mới vẫn giữ quy cách nhựa Vinylester Swancor 901, sợi thủy tinh 300, Tissue 30g, Swancor 901-3 và nhiệt độ sử dụng tối đa 80°C",
+          "신규 견적서에서도 Vinylester Swancor 901 수지, 유리섬유 300, 티슈 30g, Swancor 901-3 및 최대 사용 온도 80°C 사양을 유지합니다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s012",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Chi phí hút cáu cặn đã được tách thành hạng mục riêng",
+          "침전물 흡입 비용은 별도 공종으로 구분되어 있습니다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_s013",
+          "s",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Báo giá mới không nêu diện tích m² nên không tự quy đổi",
+          "신규 견적서에는 면적(m²)이 명시되지 않아 임의로 환산하지 않습니다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w001",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Báo giá trọn bồn",
+          "탱크 1기 일괄 견적",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w002",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Tính theo trọn gói",
+          "일괄 금액으로 산정하다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w003",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Hút cáu cặn",
+          "침전물 흡입",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w004",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Hồ chứa bê tông",
+          "콘크리트 저장조",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w005",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Chuyển cặn sang hồ chứa",
+          "침전물을 저장조로 이송하다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w006",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Tách thành hạng mục riêng",
+          "별도 공종으로 구분하다",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w007",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Quy đổi diện tích",
+          "면적 환산",
+          1
+        ],
+        [
+          "nhi_frp_20261209_chs-revised_w008",
+          "w",
+          "Châu Hải Sang · Báo giá sửa đổi theo trọn bồn",
+          "Giữ nguyên quy cách",
+          "기존 사양을 유지하다",
           1
         ]
       ]
