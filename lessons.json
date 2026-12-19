@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-10",
+  "generated": "2026-12-19",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -60136,6 +60136,134 @@
           "Thiết bị · Bảo trì · Bôi trơn và ma sát",
           "Thiết bị bị hư hỏng do ma sát. Nếu bộ phận bảo trì không đảm bảo công tác bôi trơn đúng cách thì có thể xảy ra hư hỏng như vậy.",
           "마찰로 인해 고장이 발생한 것입니다. 유지보수팀에서 윤활 관리를 제대로 하지 않으면 이런 고장이 발생할 수 있습니다.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-14-chat-weekly-report-01",
+      "date": "2026-12-14",
+      "plan": "2026-12-14",
+      "title": "Bài bổ sung ngày 14.12 · Báo cáo công việc trong tuần",
+      "items": [
+        [
+          "nhi_20261214_vocab_001",
+          "w",
+          "Báo cáo công việc trong tuần",
+          "Công việc đã thực hiện trong tuần",
+          "금주 진행 업무",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-19-chat-piping-mail-01",
+      "date": "2026-12-19",
+      "plan": "2026-12-19",
+      "title": "Bài ngày 19.12 · Đường ống kỹ thuật, đường ống PCCC và thư từ",
+      "items": [
+        [
+          "nhi_20261219_vocab_001",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Đường ống kỹ thuật",
+          "공정용 배관",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_002",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Đường ống PCCC",
+          "소방 배관",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_003",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Thi công đường ống PCCC",
+          "소방 배관 시공",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_004",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Lắp đặt đường ống kỹ thuật",
+          "공정용 배관 설치",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_005",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Thi công trở lại tại công trường",
+          "현장 공사를 재개하다",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_006",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Từng khu vực",
+          "각 구간",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_007",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Lần lượt, theo trình tự",
+          "순차적으로",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_008",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Theo tiến độ thực tế của công trình",
+          "실제 공사 진행 상황에 따라",
+          1
+        ],
+        [
+          "nhi_20261219_vocab_009",
+          "w",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Lắp đặt và đấu nối đường ống",
+          "배관 설치 및 연결 작업",
+          1
+        ],
+        [
+          "nhi_20261219_sentence_001",
+          "s",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Sau thời gian tạm hoãn để đặt vật tư, đội thi công đã trở lại công trường.",
+          "자재 발주로 일시 중단되었던 현장 공사를 재개하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261219_sentence_002",
+          "s",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Đội thi công tiếp tục lắp đặt đường ống kỹ thuật, đồng thời thi công đường ống PCCC theo từng công đoạn.",
+          "공정용 배관 설치를 계속하는 동시에 소방 배관 시공을 병행하여 각 배관 공정을 순차적으로 진행하고 있습니다.",
+          1
+        ],
+        [
+          "nhi_20261219_sentence_003",
+          "s",
+          "Thi công · Đường ống kỹ thuật và đường ống PCCC",
+          "Dự kiến tiếp tục thi công đường ống kỹ thuật và đường ống PCCC theo tiến độ thực tế, lần lượt lắp đặt và đấu nối đường ống tại từng khu vực.",
+          "공정용 배관 및 소방 배관 시공을 실제 공사 진행 상황에 따라 계속 진행하고, 각 구간의 배관 설치 및 연결 작업을 순차적으로 진행할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_20261219_sentence_004",
+          "s",
+          "Giao tiếp · Thư từ",
+          "Bỏ vào phong thư bình thường là được.",
+          "그냥 일반 편지 봉투에 넣으시면 돼요.",
           1
         ]
       ]
