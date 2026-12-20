@@ -125,9 +125,15 @@ async function checkMobileExamples(){
   });
   const hard='#planBox .prate button.hard',nextCard='#planBox .nhi-next-v3';
   const hold=async()=>{
-   const xy=await phone.$eval(hard,b=>{b.scrollIntoView({block:'center'});const r=b.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2];});
+   await phone.$eval(hard,b=>b.scrollIntoView({block:'center',behavior:'instant'}));
+   await phone.waitForFunction(()=>{
+    const b=document.querySelector('#planBox .prate button.hard'),r=b.getBoundingClientRect();
+    return b.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+   },{timeout:4000});
+   const xy=await phone.$eval(hard,b=>{const r=b.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2];});
    await phone.touchscreen.touchStart(...xy);
    await new Promise(resolve=>setTimeout(resolve,720));
+   console.log('HARD_BEFORE_RELEASE',(await session()).queue.length);
    await phone.touchscreen.touchEnd();
   };
   await click(hard);

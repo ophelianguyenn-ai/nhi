@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="165">
+<html lang="vi" data-nhi-build="166">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -6338,11 +6338,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       });
       s.picked=shifted;
     }
+    // Re-rendering on a hold replaces the button before touchend. Ignore its
+    // synthetic click even when the browser retargets it to the new button.
+    var suppressHardClick=false;
     function hardButton(s,id,picked){
       var pos=s.pos,press=null,cancelClick=false;
       var marked=!!val('hard',id),strong=marked&&!!val('hard2',id);
       var b=btn('hard'+(marked||picked==='hard'?' picked':''),'Khó',function(ev){
-        if(cancelClick&&ev.detail!==0){ev.preventDefault();return;}
+        if((cancelClick||suppressHardClick)&&ev.detail!==0){ev.preventDefault();suppressHardClick=false;return;}
         if(current())rate('hard',ev.shiftKey);
       });
       b.title='Chạm để đánh dấu Khó · Giữ để đánh dấu Rất khó và lặp thẻ';
@@ -6353,9 +6356,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       function cancel(){if(press)clearTimeout(press.timer);press=null;}
       b.onpointerdown=function(e){
         if(!e.isPrimary||e.button!==0)return;
-        cancel();cancelClick=false;b.setPointerCapture(e.pointerId);
+        cancel();suppressHardClick=cancelClick=false;b.setPointerCapture(e.pointerId);
         press={id:e.pointerId,x:e.clientX,y:e.clientY,timer:setTimeout(function(){
-          cancel();cancelClick=true;
+          cancel();suppressHardClick=cancelClick=true;
           if(current()&&!document.hidden)rate('hard',true);
         },550)};
       };
