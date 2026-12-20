@@ -137,6 +137,7 @@ async function checkMobileExamples(){
    await phone.touchscreen.touchEnd();
   };
   await click(hard);
+  const singleIcon=await phone.$eval('#planBox .cmeta .nhi-last-hard-icon',img=>[img.offsetWidth,img.offsetHeight]);
   const initial=await session();
   assert(initial.queue.length===5&&initial.queue[0]===initial.queue[4],'Round one repeat');
   for(let i=0;i<5;i++)await click(nextCard);
@@ -149,7 +150,18 @@ async function checkMobileExamples(){
   const strong=await session();
   console.log('HARD_REPLAY_STATE',strong.queue.length,strong.pos);
   assert(strong.queue.length===5&&strong.queue[4]===strong.queue[1],'Hold schedules one repeat');
-  assert(await phone.$$eval('#planBox .nhi-double-hard img',imgs=>imgs.length===2&&imgs.every(img=>img.offsetWidth>0)),'Two hard icons');
+  for(const width of [390,320,430,390]){
+   await phone.setViewport({width,height:844,isMobile:true,hasTouch:true,deviceScaleFactor:1});
+   const icons=await phone.$eval('#planBox .nhi-double-hard',group=>{
+    const images=Array.from(group.querySelectorAll('img'));
+    const tools=group.parentElement.querySelector('.cicons');
+    const rect=group.getBoundingClientRect();
+    return {sizes:images.map(i=>[i.offsetWidth,i.offsetHeight]),
+     clear:rect.left>=0&&rect.right<=tools.getBoundingClientRect().left+1&&rect.right<=innerWidth};
+   });
+   console.log('HARD_ICON_SIZE',width,JSON.stringify([singleIcon,icons]));
+   assert(icons.clear&&icons.sizes.length===2&&icons.sizes.every(([w,h])=>w===singleIcon[0]&&h===singleIcon[1]&&w>0),'Both marks must keep the single icon size and clear the controls');
+  }
   await hold();
   assert((await session()).queue.length===5,'No stacked repeats');
   await click(hard);

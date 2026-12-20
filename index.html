@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="166">
+<html lang="vi" data-nhi-build="167">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -10690,11 +10690,14 @@ body.nhi-ai-study-chrome-hidden-v150 #planBox button.nhi-hard-level-two::after{c
 #hardSoundName{overflow-wrap:anywhere}
 #nhiHardAudio .btnrow{flex-wrap:wrap}
 #planBox button.hard{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+/* Both marks inherit the same dimensions as a single Hard mark. */
 #view-plan #planBox .pcard>.card-top>.cmeta.nhi-double-hard{
- display:flex!important;flex-flow:row nowrap!important;align-items:center!important;justify-content:center!important;gap:0!important
+ display:flex!important;flex-flow:row nowrap!important;align-items:center!important;gap:2px!important;
+ flex:0 0 max-content!important;width:max-content!important;max-width:none!important
 }
-#view-plan #planBox .pcard>.card-top>.cmeta.nhi-double-hard>:is(.nhi-last-hard-icon,.nhi-last-hard-fallback){
- flex:0 0 50%!important;min-width:0!important;width:50%!important;height:auto!important;max-width:50%!important
+#view-plan #planBox .pcard>.card-top:has(>.nhi-double-hard){flex-wrap:nowrap!important}
+#view-plan #planBox .pcard>.card-top>.nhi-double-hard+.cicons{
+ flex:1 1 0!important;min-width:0!important;flex-wrap:wrap!important
 }
 </style>
 </body></html>
