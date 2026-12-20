@@ -1,30 +1,136 @@
-"""Daily automatic coverage for new and legacy Korean/Vietnamese lesson MP3.
-
-Run after lesson changes and each morning. No secrets are published to the site.
-Keep each GitHub Actions job small to avoid FPT charges and stale manifests.
-"""
-import argparse
+"""Fill missing lesson recordings, including the web calendar, without changing progress."""
 import asyncio
+import json
 import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
 
-from generate_selected_voices import run
+import generate_selected_voices as engine
+from daily_sync import gather, key, read_sync, seal, token
+
+ROOT = engine.ROOT
+INDEX = ROOT / 'audio' / 'calendar-v1.json'
+
+
+def read_limit(lang, default):
+    n = int(os.getenv(f'NHI_{lang.upper()}_DAILY_LIMIT', default))
+    if not 1 <= n <= 500:
+        raise ValueError('Batch size must be 1 to 500')
+    return n
+
+
+def valid(row):
+    return (isinstance(row, dict) and isinstance(row.get('src'), str)
+            and row['src'].startswith('audio/') and '..' not in row['src']
+            and (ROOT / row['src']).is_file() and (ROOT / row['src']).stat().st_size > 500
+            and row.get('end', 0) > row.get('start', 0))
+
+
+def write(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf8')
 
 
 async def main():
-    def batch_limit(name, default):
-        value = int(os.environ.get(name, str(default)))
-        if value < 1 or value > 500:
-            raise SystemExit(f'{name} must be from 1 to 500')
-        return value
-
-    args = argparse.Namespace(
-        scope='auto', language='both', offset=0, limit=0,
-        vi_limit=batch_limit('NHI_VI_DAILY_LIMIT', 100),
-        ko_limit=batch_limit('NHI_KO_DAILY_LIMIT', 200),
-        delay=0.35, dry_run=os.environ.get('NHI_AUDIO_DRY_RUN') == 'true',
-        allow_partial=True, max_failures=3,
-    )
-    await run(args)
+    dry = os.getenv('NHI_AUDIO_DRY_RUN') == 'true'
+    limits = {'ko':read_limit('ko',200), 'vi':read_limit('vi',100)}
+    if os.getenv('GITHUB_EVENT_NAME') == 'push':
+        # Catch up on historical InJoon clips without raising the paid FPT cap.
+        limits['ko'] = 500
+    try:
+        sync = read_sync()
+        print('Calendar sync read OK')
+    except Exception as exc:
+        print('::warning::Could not read calendar: '+type(exc).__name__+'; checking built-ins only.')
+        sync = ({},{},{},{})
+    dates, public, order = gather(sync)
+    manifest = json.loads(engine.MANIFEST.read_text(encoding='utf8'))
+    private = json.loads(INDEX.read_text()) if INDEX.exists() else {}
+    have = {}
+    for name, entry in manifest.items():
+        if name.startswith(('vi|','ko|')) and valid(entry):
+            k = key(name[:2],name[3:])
+            if k not in have or engine.current_entry(entry,name[:2]):
+                have[k] = entry
+    for k in order:
+        if k not in have and valid(private.get(token(k))):
+            have[k] = private[token(k)]
+    def report(stage):
+        print(stage, 'dates', len(dates), 'live cards', sum(map(len,dates.values())),flush=True)
+        for d in sorted(dates,reverse=True):
+            pairs = dates[d]
+            counts = [sum(k not in have for k in col) for col in zip(*pairs)]
+            if any(counts) or d >= '2026-12-11':
+                print(f'{d}: cards={len(pairs)} missing vi={counts[0]} ko={counts[1]}',flush=True)
+    report('Before')
+    todo = [k for k in order if k[3:] and k not in have]
+    legacy = [k for k in order if k in have and not engine.current_entry(have[k], k[:2])]
+    print('Unique missing',len(todo),'voice upgrades',len(legacy),flush=True)
+    if dry or not (todo or legacy):
+        return
+    if any(k not in public for k in todo+legacy):
+        try:
+            from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        except ImportError:
+            subprocess.run([sys.executable,'-m','pip','install','cryptography>=44,<51'],check=True)
+    counts = {'vi':0,'ko':0}
+    fpt = os.getenv('FPT_MARKETPLACE_API_KEY','')
+    async def generate(lang):
+        queue = [k for k in todo+legacy if k.startswith(lang+'|')][:limits[lang]]
+        if lang=='vi' and not fpt and queue:
+            print('::warning::Ban Mai key unavailable')
+            return
+        failed = 0
+        async def worker():
+            nonlocal failed
+            while queue and failed<3:
+                k = queue.pop(0)
+                phrase = k[3:]
+                try:
+                    with tempfile.TemporaryDirectory() as tmp:
+                        raw = Path(tmp)/'voice.mp3'
+                        duration = await asyncio.wait_for(engine._generate(lang,phrase,raw,fpt if lang=='vi' else ''),150)
+                        if k in public:
+                            dest = engine.target_path(lang,phrase)
+                            data = raw.read_bytes()
+                        else:
+                            dest = ROOT/'audio'/'calendar'/engine.VOICE_DIR[lang]/(token(k)+'.bin')
+                            data = seal(raw.read_bytes(),k)
+                        dest.parent.mkdir(parents=True,exist_ok=True)
+                        dest.write_bytes(data)
+                    row = dict(src=dest.relative_to(ROOT).as_posix(),start=0,end=duration,
+                               provider=engine.PROVIDER[lang],voice=engine.VOICE[lang])
+                    if k in public:
+                        manifest[public[k]] = row
+                    else:
+                        private[token(k)] = row
+                    have[k] = row
+                    counts[lang] += 1
+                    if counts[lang]%25==0:
+                        print(lang,counts[lang],'verified',flush=True)
+                except Exception as exc:
+                    failed += 1
+                    code = getattr(exc,'code',None) or getattr(exc,'status',None)
+                    print(f'::warning::{lang} {type(exc).__name__} {code or ""}',flush=True)
+                    if lang=='vi' and code in (401,403,429):
+                        print('::warning::Ban Mai paused until next batch. Check FPT permissions and quota.')
+                        return
+                await asyncio.sleep(.35)
+        await asyncio.gather(*(worker() for _ in range(3 if lang=='ko' else 1)))
+    await asyncio.gather(generate('ko'),generate('vi'))
+    if sum(counts.values()):
+        write(engine.MANIFEST,manifest)
+        if private:
+            write(INDEX,private)
+    print('Verified updates',counts,flush=True)
+    report('After')
+    remaining = sum(k not in have for k in todo)
+    if remaining:
+        print('::warning::Still missing '+str(remaining)+' unique clips. Retry on next daily run.')
+        if not sum(counts.values()):
+            raise SystemExit('No progress. Check provider warnings above.')
 
 
 if __name__ == '__main__':
