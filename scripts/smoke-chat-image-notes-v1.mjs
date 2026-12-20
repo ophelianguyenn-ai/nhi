@@ -20,6 +20,22 @@ async function checkMobileExamples(){
   await phone.waitForFunction(()=>window.NHI_PLAN_V2?.snapshot().items.length>5);
   await phone.evaluate(id=>{window.NHI_PLAN_V2.startLessonById(id);window.NHI_COVER?.close();},l.id);
   const click=sel=>phone.$eval(sel,b=>b.click());
+  const scale=async (key,selector,value)=>phone.evaluate(async (key,selector,value)=>{
+   const input=document.getElementById('nhiPercent-'+key);
+   const size=()=>parseFloat(getComputedStyle(document.querySelector('#planBox .pfront '+selector)).fontSize);
+   const frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+   await frame();
+   const before=size();
+   input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));
+   await frame();
+   const after=size();
+   const saved=JSON.parse(localStorage.getItem('nhi-device-typography-v137')).percent[key];
+   return {key,before,after,saved};
+  },key,selector,value);
+  await phone.waitForSelector('#nhiPercent-viFront');
+  const front=await scale('viFront','.prompt',75);
+  console.log('AUTO_FRONT',front);
+  assert(front.after<front.before&&front.saved===75,'Front percentage');
   await click('#planBox .pfront');
   await phone.waitForSelector('.pfront .answer.ko');
   await click('#planBox button[title^="Sửa thẻ"]');
@@ -40,6 +56,11 @@ async function checkMobileExamples(){
   }));
   console.log('CARD_LINES',JSON.stringify(fields));
   assert(fields.every(([,text,space,height])=>text.includes('\n')&&space==='pre-wrap'&&height>0),'Missing line break');
+  for(const [key,selector] of [['en','.nhi-en-translation'],['viBack','.vi-under'],['ko','.answer.ko']]){
+   const scaled=await scale(key,selector,70);
+   console.log('AUTO_BACK',scaled);
+   assert(scaled.saved===70&&scaled.after===Math.max(12,Math.round(scaled.before*.7)),'Percentage mismatch '+key);
+  }
   await click('#planBox [data-dict="ko-vi"]');
   await phone.waitForSelector('#nhiDictionary .nhi-dict-close',{visible:true});
   const clear=await phone.evaluate(()=>{
@@ -53,6 +74,14 @@ async function checkMobileExamples(){
   const setupVisible=()=>phone.$eval('#aiSetup',el=>el.getClientRects().length>0);
   await openAI();
   assert(!await setupVisible(),'Settings opened without a tap');
+  const bar=await phone.evaluate(()=>{
+   const context=document.getElementById('aiCtx');
+   const buttons=['aiCfgBtn','aiClose'].map(id=>context.querySelector('#'+id).getBoundingClientRect());
+   return !document.querySelector('#aiPanel .aihead')&&context.querySelector('.nhi-ai-card-inline').clientWidth>0&&
+    buttons.every(r=>r.width>=30&&r.right<=innerWidth+1)&&buttons[0].right<=buttons[1].left;
+  });
+  assert(bar,'Single mobile AI context bar');
+  console.log('AUTO_AND_CHAT_BAR_PASS');
   await click('#aiCfgBtn');assert(await setupVisible(),'Gear did not open settings');
   await click('#aiClose');await openAI();
   assert(!await setupVisible(),'Settings remained open');

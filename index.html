@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="160">
+<html lang="vi" data-nhi-build="161">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -1951,10 +1951,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <aside class="aipanel" id="aiPanel" aria-label="Hỏi AI" aria-hidden="true">
   <div id="nhiPhoneAIGrip" role="separator" aria-orientation="horizontal" aria-label="Kéo lên xuống để đổi chiều cao chat AI; kéo xuống đáy để đóng" aria-valuemin="8" aria-valuemax="75" aria-valuenow="50" tabindex="0" title="Kéo xuống đáy để đóng Chatbox AI"><span aria-hidden="true"></span></div>
   <div class="ai-resize-handle" id="aiResizeHandle" role="separator" aria-label="Kéo thay đổi độ rộng khung chat; dùng phím trái và phải để điều chỉnh" aria-orientation="vertical" tabindex="0" title="Giữ và kéo sang trái hoặc phải để thay đổi độ rộng"><span aria-hidden="true">⋮⋮</span></div>
-  <div class="aihead">
-    <button type="button" class="iconbtn sm nhi-ai-close-v5" id="aiClose" aria-label="Đóng chat AI" title="Đóng chat AI" data-ic="x"></button>
-    <h2><span class="mi" id="aiFace"></span>Hỏi AI</h2>
+  <div class="aictx" id="aiCtx">
+    <div id="aiCtxContent"></div>
     <button type="button" class="iconbtn sm" id="aiCfgBtn" aria-controls="aiSetup" aria-expanded="false" aria-label="Thiết lập AI" title="Thiết lập AI" data-ic="gear"></button>
+    <button type="button" class="iconbtn sm nhi-ai-close-v5" id="aiClose" aria-label="Đóng chat AI" title="Đóng chat AI" data-ic="x"></button>
   </div>
   <form class="aisetup" id="aiSetup" hidden>
     <p><b>Cài đặt Chatbox AI</b></p>
@@ -1973,7 +1973,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <p class="voice-note" id="aiCheckStatus" role="status" aria-live="polite"></p>
     <div class="btnrow"><button type="submit" class="primary">Lưu</button><button type="button" class="ghost" id="aiCheck">Kiểm tra Gemini và chọn mô hình</button><button type="button" class="ghost" id="aiForget">Xoá mã trên máy này</button></div>
   </form>
-  <div class="aictx" id="aiCtx" hidden></div>
   <div class="ailog" id="aiLog" aria-live="polite"></div>
   <div class="aiquick" id="aiQuick"></div>
   <form class="aiform" id="aiForm">
@@ -7316,7 +7315,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function init() {
       applyTheme(); paintIcons(document);
       // Preserve the single Nhi cover image already declared in the HTML.
-      var face = girl('face').replace('viewBox="0 0 160 160"', 'viewBox="30 30 100 100"'); $('brandFace').innerHTML = '<img src="nhi-mascot.webp" alt="Nhi" width="64" height="64">'; $('aiFace').innerHTML = face;
+      $('brandFace').innerHTML = '<img src="nhi-mascot.webp" alt="Nhi" width="64" height="64">';
       if (!$('cover').hidden) document.body.classList.add('modal-open');
       $('menuBtn').addEventListener('click', function () { menu($('menuList').hidden); });
       $('menuScrim').addEventListener('click', function () { menu(false); });
@@ -7478,14 +7477,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function fmt(s) { return esc(s).replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>').replace(/^#{1,4}\s*(.+)$/gm, '<b>$1</b>').replace(/^\s*[*-]\s+/gm, '• '); }
     function ctxLine() { var c = PLAN.ctx(); if (!c) return ''; return c.ko ? 'Thẻ đang học (' + (c.type === 'w' ? 'từ vựng' : 'câu') + ', chủ đề ' + c.topic + '): ' + c.ko + ' = ' + c.vi : 'Bài đang mở: ' + c.lesson; }
     function paintCtx() {
-      var box = $('aiCtx'), c = PLAN.ctx(); box.textContent = '';
-      box.hidden = !(c && c.ko) && !window.NHI_READER_SPEED;
+      var box = $('aiCtxContent'), c = PLAN.ctx(); box.textContent = '';
       if (c && c.ko) {
         var line = mk('span','nhi-ai-card-inline'),b = mk('b',null,c.ko);
         b.lang='ko';line.appendChild(b);
         line.appendChild(mk('span',null,' ('+c.vi+')'));
         box.appendChild(line);
-      }
+      }else box.appendChild(mk('strong',null,'Hỏi AI'));
       if(window.NHI_READER_SPEED)box.appendChild(window.NHI_READER_SPEED);
     }
     function paintQuick() {
@@ -9941,8 +9939,13 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   gothic:['Nanum Gothic','"Nanum Gothic","Noto Sans KR",sans-serif'],
   myeongjo:['Nanum Myeongjo','"Nanum Myeongjo","Noto Serif KR",serif']
  };
- const pref={front:'original',back:'original',auto:true};
- try{const x=JSON.parse(localStorage.getItem(key)||'{}');for(const k of ['front','back'])if(Object.hasOwn(families,x[k]))pref[k]=x[k];if(typeof x.auto==='boolean')pref.auto=x.auto;}catch(_){}
+ const percent={ko:100,viFront:100,viBack:100,en:100};
+ const pref={front:'original',back:'original',auto:true,desktopAuto:false,percent};
+ try{const x=JSON.parse(localStorage.getItem(key)||'{}');for(const k of ['front','back'])if(Object.hasOwn(families,x[k]))pref[k]=x[k];if(typeof x.auto==='boolean')pref.auto=x.auto;
+  pref.desktopAuto=x.desktopAuto===true;
+  for(const k of Object.keys(percent)){
+   const n=x.percent?.[k];if(Number.isInteger(n)&&n>=50&&n<=200)percent[k]=n;
+  }}catch(_){}
  const root=document.documentElement;
  function apply(){for(const face of ['front','back'])root.style.setProperty('--nhi-ko-'+face+'-v137',families[pref[face]][1]);}
  function save(){try{localStorage.setItem(key,JSON.stringify(pref));}catch(_){}apply();schedule();if(document.fonts)document.fonts.ready.then(schedule);}
@@ -9954,20 +9957,29 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
    if(o.value)el.style.setProperty('font-size',o.value,o.priority);
    else el.style.removeProperty('font-size');
   }
+  if(el.matches('.nhi-en-translation')&&el.isConnected)
+   el.closest('.nhi-english-v5')?.style.setProperty('--nhi-comparison-english-size',getComputedStyle(el).fontSize);
   old.delete(el);active.delete(el);
  }
  function visible(el){return el&&!el.closest('[hidden]')&&el.getClientRects().length&&el.clientWidth>0;}
- const selector='#planBox .pcard .prompt:not(.small),#planBox .pcard .answer.ko,#cPrompt:not(.small),#cAnswer.ko';
+ const selector='#planBox .pcard .pfront :is(.prompt:not(.small),.answer.ko,.vi-under,.nhi-en-translation),#cPrompt:not(.small),#cAnswer';
+ function sizeKey(el){
+  if(el.matches('.ko'))return 'ko';
+  if(el.matches('.nhi-en-translation'))return 'en';
+  return el.matches('.prompt')?'viFront':'viBack';
+ }
  function fit(el){
   restore(el);
   if(!visible(el)||!el.textContent.trim())return;
-  if(el.matches('#planBox .pcard :is(.prompt,.answer.ko)')&&document.body.classList.contains('ai-open')&&document.body.classList.contains('nhi-ai-study-compact-v150')&&!document.body.classList.contains('dictionary-open'))return;
+  const lang=sizeKey(el);
+  const compact=document.body.classList.contains('ai-open')&&document.body.classList.contains('nhi-ai-study-compact-v150')&&!document.body.classList.contains('dictionary-open');
   const card=el.closest('.pcard,#cardWrap,.fcard,.card');if(!card)return;
   const stage=el.closest('.pfront,.stage')||el.parentElement;
   const cs=getComputedStyle(el),cardStyle=getComputedStyle(card);
   const base=parseFloat(cs.fontSize)||26;
   const min=Math.max(12,Math.min(base,Math.round(base*.55)));
-  const max=Math.min(72,Math.max(min,Math.round(base*1.65)));
+  const secondary=lang==='viBack'||lang==='en';
+  const max=Math.min(72,Math.max(min,Math.round(base*(secondary||compact?1:1.65))));
   const pad=(parseFloat(cardStyle.paddingTop)||0)+(parseFloat(cardStyle.paddingBottom)||0);
   const stableHeight=parseFloat(cardStyle.minHeight)||Math.min(card.clientHeight,Math.max(220,innerHeight*.65));
   // Use the requested card height, not a previous auto-enlarged card, to avoid runaway sizing.
@@ -9992,7 +10004,7 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   for(const b of bands){const last=merged[merged.length-1];if(last&&b[0]<=last[1])last[1]=Math.max(last[1],b[1]);else merged.push(b);}
   const occupied=merged.reduce((n,b)=>n+b[1]-b[0],0)+merged.length*gap;
   const other=occupied+Math.max(0,branch.offsetHeight-el.offsetHeight)+(parseFloat(stageStyle.paddingTop)||0)+(parseFloat(stageStyle.paddingBottom)||0);
-  const budget=Math.max(48,stableHeight-pad-outside-other-12);
+  const budget=Math.max(36,stableHeight-pad-outside-other-12);
   const original={value:el.style.getPropertyValue('font-size'),priority:el.style.getPropertyPriority('font-size'),applied:''};
   function test(n){
    el.style.setProperty('font-size',n+'px','important');
@@ -10000,16 +10012,28 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   }
   let lo=min,hi=max,best=min;
   while(lo<=hi){const mid=Math.floor((lo+hi)/2);if(test(mid)){best=mid;lo=mid+1;}else hi=mid-1;}
-  // Even when the minimum will not fit, the existing natural growth/scrolling keeps the full text accessible.
-  // Preserve the existing responsive fit, then reduce its result by 8px.
-  original.applied=Math.max(12,best-8)+'px';el.style.setProperty('font-size',original.applied,'important');
+  // 100% keeps the original breathing room on the two primary lines.
+  const automatic=Math.max(12,best-(secondary||compact?0:8));
+  let target=Math.min(72,Math.max(12,Math.round(automatic*percent[lang]/100)));
+  // The split view reserves space for chat. Keep the text within that pane.
+  if(compact&&lang!=='en'){
+   const cap=parseFloat(cs.getPropertyValue(lang==='ko'?'--nhi-phone-ko-limit':'--nhi-phone-vi-limit'));
+   if(cap)target=Math.min(target,cap);
+  }
+  while(target>12&&!test(target))target--;
+  original.applied=target+'px';el.style.setProperty('font-size',original.applied,'important');
+  if(lang==='en')el.closest('.nhi-english-v5').style.setProperty('--nhi-comparison-english-size',original.applied);
   old.set(el,original);active.add(el);
  }
  let frame=0;
  function refresh(){
   frame=0;
-  const targets=pref.auto&&mobile.matches?Array.from(document.querySelectorAll(selector)).filter(visible):[];
-  for(const el of Array.from(active))if(!targets.includes(el))restore(el);
+  // Always measure against the unscaled card so repeated refreshes never compound.
+  for(const el of Array.from(active))restore(el);
+  if(!(mobile.matches?pref.auto:pref.desktopAuto))return;
+  const targets=Array.from(document.querySelectorAll(selector)).filter(visible);
+  // Reserve the supporting lines first, then fit Korean into the remaining space.
+  targets.sort((a,b)=>Number(sizeKey(a)==='ko')-Number(sizeKey(b)==='ko'));
   for(const el of targets)fit(el);
  }
  function schedule(){if(!frame)frame=requestAnimationFrame(refresh);}
@@ -10028,6 +10052,37 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   const label=document.createElement('label');label.htmlFor='nhiAutoFontV137';label.textContent='Tự co giãn cỡ chữ trên điện thoại';
   const check=document.createElement('input');check.type='checkbox';check.id=label.htmlFor;check.checked=pref.auto;check.addEventListener('change',()=>{pref.auto=check.checked;save();});
   row.append(label,check);font.append(row);
+  const desktop=check.cloneNode(false);desktop.id='nhiDesktopAutoFont';desktop.checked=pref.desktopAuto;
+  const desktopLabel=document.createElement('label');desktopLabel.htmlFor=desktop.id;desktopLabel.textContent='Tự co giãn cỡ chữ trên máy tính';
+  const desktopRow=document.createElement('div');desktopRow.className='setrow';desktopRow.append(desktopLabel,desktop);font.append(desktopRow);
+  desktop.addEventListener('change',()=>{pref.desktopAuto=desktop.checked;save();});
+  function mountPercent(){
+   const group=document.querySelector('#nhiCardFontSettings .nhi-global-language-sizes');
+   if(!group||group.querySelector('.nhi-percent'))return;
+   const hint=document.createElement('p');hint.className='voice-note';
+   hint.textContent='100% là cỡ chữ tự vừa thẻ. Nhập 50–200% để thu nhỏ hoặc phóng to trong giới hạn thẻ. Chỉnh % sẽ bật tự co giãn trên thiết bị này.';
+   group.querySelector('h4').after(hint);
+   for(const k of Object.keys(percent)){
+    const px=document.getElementById('nhiAllFont-'+k);
+    const wrap=document.createElement('span');wrap.className='nhi-percent';
+    const input=document.createElement('input');
+    input.type='number';input.inputMode='numeric';input.min='50';input.max='200';input.step='1';
+    input.className='field';input.id='nhiPercent-'+k;input.value=percent[k];
+    input.setAttribute('aria-label',px.labels[0].textContent+' – phần trăm cỡ chữ tự động');
+    wrap.append(input,'%');px.parentElement.classList.add('nhi-size-row');px.after(wrap);
+    function update(){
+     if(!input.value||!input.validity.valid)return;
+     percent[k]=input.valueAsNumber;
+     if(mobile.matches)pref.auto=check.checked=true;
+     else pref.desktopAuto=desktop.checked=true;
+     save();
+    }
+    input.addEventListener('input',update);
+    input.addEventListener('change',()=>{update();input.value=percent[k];});
+    input.addEventListener('blur',()=>{input.value=percent[k];});
+   }
+  }
+  mountPercent();
   const size=document.getElementById('nhiCardFontSettings');if(size)size.before(font);else sheet.append(font);
   const categories={
    nhiActionSettingsV122:['🎛','Nút điều hướng thẻ'],
@@ -10086,6 +10141,7 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
    for(const n of [plan,classic])if(n)ro.observe(n);
   }
   sheet.addEventListener('change',schedule);sheet.addEventListener('input',schedule);
+  document.addEventListener('nhi-card-layout-changed',schedule);
   for(const ev of ['nhi:card-font-selected','nhi:global-ko-font-change','nhi-study-ready'])document.addEventListener(ev,schedule);
   window.addEventListener('resize',schedule,{passive:true});window.addEventListener('orientationchange',schedule);window.addEventListener('hashchange',schedule);
   if(document.fonts){document.fonts.ready.then(schedule);document.fonts.addEventListener?.('loadingdone',schedule);}
@@ -10507,5 +10563,25 @@ html body.ai-open.nhi-in-study.nhi-ai-study-chrome-hidden-v150:not(.dictionary-o
 }
 #nhiDictionary>.nhi-dictionary-external{right:6px;top:2px;width:28px;height:28px}
 #nhiDictionary>.nhi-dictionary-external svg{width:26px;height:26px}
+</style>
+<style id="nhi-type-and-chat-v161">
+#aiPanel #aiCtx{flex:0 0 auto;margin:5px 8px 0;padding:5px 7px!important;gap:5px!important}
+#aiCtxContent{display:flex;align-items:center;flex:1 1 auto;min-width:0;gap:5px}
+#aiPanel #aiCtx>.iconbtn{
+ display:inline-grid!important;place-items:center;position:static!important;flex:0 0 38px;
+ width:38px;height:38px;min-width:38px;min-height:38px;padding:0;margin:0;
+ border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink)
+}
+#aiPanel #aiCtx>.iconbtn svg{width:18px;height:18px}
+#aiPanel #aiCtx>#aiCfgBtn[aria-expanded="true"]{background:var(--accent-soft);color:var(--accent-t)}
+#nhiCardFontSettings .nhi-size-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;margin-block:8px}
+#nhiCardFontSettings .nhi-size-row select.field{width:110px;min-width:0}
+#nhiCardFontSettings .nhi-percent{display:flex;align-items:center;gap:4px;font-weight:700}
+#nhiCardFontSettings .nhi-percent input.field{width:70px;min-width:0;font-size:16px;padding:7px;text-align:center;min-height:44px}
+@media(max-width:600px){
+ #nhiCardFontSettings .nhi-size-row{grid-template-columns:minmax(110px,1fr) auto}
+ #nhiCardFontSettings .nhi-size-row>label{grid-column:1/-1}
+ #nhiCardFontSettings .nhi-size-row select.field{width:100%}
+}
 </style>
 </body></html>
