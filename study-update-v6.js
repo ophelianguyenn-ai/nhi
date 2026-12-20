@@ -229,13 +229,90 @@ function editor(form,fields,saved,options={}){
  document.addEventListener('selectionchange',remember); // Detached forms are ignored by containment checks.
  return ()=>draft;
 }
-let audioContext;
+let audioContext,hardVolume=1,hardClip=null,playingClip=null;
+function soundContext(){
+ return audioContext||(audioContext=new(window.AudioContext||window.webkitAudioContext)());
+}
+function stopClip(){
+ if(playingClip){
+  try{playingClip.stop();}catch(_){}
+  playingClip=null;document.getElementById('hardPreview').textContent='Nghe thử';
+ }
+}
+function hardAudioSettings(){
+ const $=id=>document.getElementById(id);
+ const volume=$('hardVolume'),file=$('hardFile'),status=$('hardSoundName'),preview=$('hardPreview');
+ if(!volume)return;
+ const key='nhi-hard-volume-v1';
+ try{
+  const v=localStorage.getItem(key);
+  if(v!==null&&Number.isFinite(Number(v)))volume.value=v;
+ }catch(_){}
+ function setVolume(){
+  hardVolume=volume.valueAsNumber/100;
+  $('hardVolumeText').textContent=volume.value+'%';
+  if(playingClip)playingClip.outputGain.gain.value=hardVolume;
+ }
+ setVolume();
+ volume.oninput=()=>{setVolume();try{localStorage.setItem(key,volume.value);}catch(_){}};
+ preview.onclick=()=>{if(playingClip)stopClip();else if(hardVolume)feedback('hard');};
+ $('hardImport').onclick=()=>file.click();
+ // Keep the local sound out of lesson sync, backups and the small localStorage quota.
+ function storage(action,value){
+  return new Promise((resolve,reject)=>{
+   const req=indexedDB.open('nhi-hard-audio-v1',1);
+   req.onupgradeneeded=()=>req.result.createObjectStore('sounds');
+   req.onerror=()=>reject(req.error);
+   req.onsuccess=()=>{
+    const db=req.result,tx=db.transaction('sounds',action==='get'?'readonly':'readwrite');
+    const store=tx.objectStore('sounds');
+    const op=action==='put'?store.put(value,'hard'):store[action]('hard');
+    tx.oncomplete=()=>{db.close();resolve(op.result);};
+    tx.onabort=()=>{db.close();reject(tx.error);};
+   };
+  });
+ }
+ async function selectSound(action,chosen){
+  const controls=[$('hardImport'),$('hardReset'),preview];
+  controls.forEach(b=>b.disabled=true);
+  try{
+   if(action==='get')chosen=await storage('get');
+   let decoded=null;
+   if(chosen){
+    decoded=await soundContext().decodeAudioData(await chosen.arrayBuffer());
+    if(!decoded.duration)throw Error('empty');
+   }
+   if(action!=='get')await storage(action,chosen);
+   stopClip();hardClip=decoded;
+   status.textContent=chosen?'Đang dùng: '+chosen.name:'Âm mặc định';
+  }catch(_){
+   status.textContent=action==='get'?'Đang dùng âm mặc định.':'Không thể đọc hoặc lưu tệp. Âm hiện tại vẫn được giữ.';
+  }finally{controls.forEach(b=>b.disabled=false);}
+ }
+ file.onchange=()=>{
+  const chosen=file.files[0];file.value='';
+  if(!chosen)return;
+  if(chosen.size>10*1024*1024){status.textContent='Chọn tệp âm thanh nhỏ hơn hoặc bằng 10 MB.';return;}
+  selectSound('put',chosen);
+ };
+ $('hardReset').onclick=()=>selectSound('delete');
+ selectSound('get');
+}
 function feedback(kind){
  try{
-  audioContext=audioContext||new(window.AudioContext||window.webkitAudioContext)();
+  if(kind==='hard'&&!hardVolume)return;
+  soundContext();
   audioContext.resume().catch(()=>{});
   const now=audioContext.currentTime,hard=kind==='hard';
-  const peak=hard ? 0.105 : 0.07,decay=hard ? 0.26 : 0.20,spacing=hard ? 0.15 : 0.13;
+  if(hard&&hardClip){
+   stopClip();
+   const source=audioContext.createBufferSource(),gain=audioContext.createGain();
+   source.buffer=hardClip;source.outputGain=gain;gain.gain.value=hardVolume;
+   source.connect(gain);gain.connect(audioContext.destination);
+   source.onended=()=>{source.disconnect();gain.disconnect();if(playingClip===source){playingClip=null;document.getElementById('hardPreview').textContent='Nghe thử';}};
+   source.start();playingClip=source;document.getElementById('hardPreview').textContent='Dừng';return;
+  }
+  const peak=hard ? 0.105*hardVolume : 0.07,decay=hard ? 0.26 : 0.20,spacing=hard ? 0.15 : 0.13;
   (hard?[330,261,196]:[392,440]).forEach((f,i)=>{
    const o=audioContext.createOscillator(),g=audioContext.createGain(),t=now+i*spacing;
    o.type='sine';o.frequency.setValueAtTime(f,t);
@@ -273,6 +350,7 @@ function initReader(){
  mount();
 }
 function init(){
+ hardAudioSettings();
  initReader();
  const settings=document.getElementById('nhiCardFontSettings');
  const defaults={ko:36,vi:26,en:22};

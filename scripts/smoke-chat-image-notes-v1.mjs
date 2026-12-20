@@ -117,6 +117,58 @@ async function checkMobileExamples(){
   await click('#planBox .nhi-next-v3');
   await phone.waitForFunction(()=>window.NHI_PLAN_V2.ctx()?.ko==='저는 집에서 책을 읽어요.');
   console.log('MOBILE_CARD_EXAMPLES_PASS',next);
+  // Use an isolated short practice run. No changes to lesson content or live accounts.
+  await phone.evaluate(()=>{
+   const plan=window.NHI_PLAN_V2;
+   plan.setView('home');
+   plan.startPractice(plan.snapshot().items.slice(0,4).map(it=>it.id),'Hard replay');
+  });
+  const hard='#planBox .prate button.hard',nextCard='#planBox .nhi-next-v3';
+  const hold=async()=>{
+   const xy=await phone.$eval(hard,b=>{b.scrollIntoView({block:'center'});const r=b.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2];});
+   await phone.touchscreen.touchStart(...xy);
+   await new Promise(resolve=>setTimeout(resolve,720));
+   await phone.touchscreen.touchEnd();
+  };
+  await click(hard);
+  const initial=await session();
+  assert(initial.queue.length===5&&initial.queue[0]===initial.queue[4],'Round one repeat');
+  for(let i=0;i<5;i++)await click(nextCard);
+  await click('#planBox .nhi-replay-button');
+  const replay=await session();
+  assert(replay.replayAll&&replay.queue.length===4&&new Set(replay.queue).size===4,'Replay deduplication');
+  await click(nextCard);await click(hard);
+  assert((await session()).queue.length===4,'Tap in replay should not repeat');
+  await hold();
+  const strong=await session();
+  console.log('HARD_REPLAY_STATE',strong.queue.length,strong.pos);
+  assert(strong.queue.length===5&&strong.queue[4]===strong.queue[1],'Hold schedules one repeat');
+  assert(await phone.$$eval('#planBox .nhi-double-hard img',imgs=>imgs.length===2&&imgs.every(img=>img.offsetWidth>0)),'Two hard icons');
+  await hold();
+  assert((await session()).queue.length===5,'No stacked repeats');
+  await click(hard);
+  assert((await session()).queue.length===4,'Downgrade cancels pending repeat');
+  console.log('HARD_REPLAY_PASS');
+  await phone.waitForFunction(()=>!document.getElementById('hardImport').disabled);
+  await phone.$eval('#hardVolume',el=>{el.value=45;el.dispatchEvent(new Event('input'));});
+  assert(await phone.evaluate(()=>localStorage.getItem('nhi-hard-volume-v1')==='45'),'Volume stored');
+  await phone.evaluate(()=>{
+   // Short silent PCM fixture for testing local file import.
+   const bytes=new Uint8Array(1644),view=new DataView(bytes.buffer);
+   for(const [at,tag] of [[0,'RIFF'],[8,'WAVEfmt '],[36,'data']])bytes.set(new TextEncoder().encode(tag),at);
+   for(const [at,n] of [[4,1636],[16,16],[24,8000],[28,16000],[40,1600]])view.setUint32(at,n,true);
+   for(const [at,n] of [[20,1],[22,1],[32,2],[34,16]])view.setUint16(at,n,true);
+   const dt=new DataTransfer();dt.items.add(new File([bytes],'silent.wav',{type:'audio/wav'}));
+   const input=document.getElementById('hardFile');input.files=dt.files;input.dispatchEvent(new Event('change'));
+  });
+  await phone.waitForFunction(()=>document.getElementById('hardSoundName').textContent.includes('silent.wav'),{timeout:6000});
+  await click('#hardPreview');
+  await phone.reload({waitUntil:'domcontentloaded'});
+  await phone.waitForFunction(()=>document.getElementById('hardSoundName')?.textContent.includes('silent.wav'),{timeout:6000});
+  assert(await phone.$eval('#hardVolume',e=>e.value==='45'),'Volume restored');
+  await click('#hardReset');
+  await phone.waitForFunction(()=>document.getElementById('hardSoundName').textContent==='Âm mặc định');
+  console.log('HARD_SOUND_PASS');
  }finally{await ctx.close();}
 }
 try{

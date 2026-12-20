@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="164">
+<html lang="vi" data-nhi-build="165">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -1883,6 +1883,20 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <div class="setrow"><label for="hapticChk">Rung nhẹ khi bấm (điện thoại Android)</label><span class="check"><input type="checkbox" id="hapticChk" checked></span></div>
     </div>
 
+    <div class="setgroup" id="nhiHardAudio">
+      <h3>Âm thanh nút Khó</h3>
+      <div class="setrow"><label for="hardVolume">Âm lượng</label><output id="hardVolumeText" for="hardVolume">100%</output></div>
+      <input id="hardVolume" type="range" min="0" max="150" step="1" value="100">
+      <div class="btnrow">
+        <button type="button" class="ghost" id="hardPreview">Nghe thử</button>
+        <button type="button" class="ghost" id="hardImport">＋ Thêm âm thanh</button>
+        <input id="hardFile" hidden type="file" accept="audio/*">
+        <button type="button" class="ghost" id="hardReset">Dùng âm mặc định</button>
+      </div>
+      <p class="voice-note" role="status" id="hardSoundName">Âm mặc định</p>
+      <p class="voice-note">Chọn hiệu ứng âm thanh ngắn từ máy (tối đa 10 MB). Tệp chỉ lưu trên thiết bị này. Kéo về 0% để tắt âm.</p>
+      <p class="voice-note">Khi học lại tất cả, chạm Khó để đánh dấu. Giữ 0,55 giây để hiện hai biểu tượng và lặp thẻ một lần.</p>
+    </div>
     <div class="setgroup" id="nhiCardFontSettings"><h3>Cỡ chữ trên thẻ</h3></div>
     <div class="setgroup" id="nhiReviewMilestoneSettings">
       <h3>Chỉnh sửa 5 mốc học và ôn bài</h3>
@@ -2942,7 +2956,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function publishPlan(s) {
       if (!s || !s.L || state.mode !== 'plan') return;
       publish({
-        mode: 'plan', lesson: s.L.id, kind: s.kind,
+        mode: 'plan', lesson: s.L.id, kind: s.kind, replayAll:!!s.replayAll, recordOnDone:!!s.recordOnDone,
         queue: s.queue.slice(0, 1200), pos: s.pos,
         card: s.queue[s.pos] || ''
       });
@@ -3866,7 +3880,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var previousOffsets=normalizedOffsets(JSON.parse(lsGet(REVIEW_OFFSET_KEY)||'null'));
       if(previousOffsets)OFFSETS=previousOffsets;
     }catch(_e){}
-    var SECS = ['done', 'known', 'hard', 'del', 'rate', 'hl', 'hl2', 'hlc', 'ed', 'hj', 'img', 'note', 'fmt', 'enHard', 'merged', 'reviewOffsets', 'added'];
+    var SECS = ['done', 'known', 'hard', 'hard2', 'del', 'rate', 'hl', 'hl2', 'hlc', 'ed', 'hj', 'img', 'note', 'fmt', 'enHard', 'merged', 'reviewOffsets', 'added'];
     var RATE_NAME = { known: 'Biết rồi', hard: 'Khó', mid: 'Bình thường' };
     var ST_ICON = { done: '✓', today: '●', late: '!', next: '○', future: '○' };
     // every colour here is dark enough for white text; no reds or oranges, so a day never looks "overdue"
@@ -4831,7 +4845,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           nav.appendChild(btn('ghost','Tiếp →',function(){go(1);}));
           backup.appendChild(nav);
           var rates = el('div','btnrow');rates.style.justifyContent='center';
-          rates.appendChild(btn('ghost','Khó',function(){rate('hard');}));
+          rates.appendChild(hardButton(sess,sess.queue[sess.pos],sess.picked[sess.pos]));
           backup.appendChild(rates);
           v.appendChild(backup);
         } else if(!page&&!sess&&view!=='home'){
@@ -5397,7 +5411,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     /* ---- study session (kept across reloads) ---- */
     function saveSess() {
       if (!sess) { lsSet(SKEY, ''); return; }
-      lsSet(SKEY, JSON.stringify({ kind: sess.kind, title: sess.title, lesson: sess.L ? sess.L.id : null, queue: sess.queue, pos: sess.pos, picked: sess.picked, again: sess.again, stats: sess.stats, recorded: !!sess.recorded, celebrated: !!sess.celebrated,
+      lsSet(SKEY, JSON.stringify({ kind: sess.kind, replayAll:!!sess.replayAll, title: sess.title, lesson: sess.L ? sess.L.id : null, queue: sess.queue, pos: sess.pos, picked: sess.picked, again: sess.again, stats: sess.stats, recorded: !!sess.recorded, celebrated: !!sess.celebrated,
         recordOnDone: !!sess.recordOnDone }));
       ACTIVE_CARD.plan(sess);
     }
@@ -5429,7 +5443,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       }
       pendingCursor = null;
       if (state.mode === 'plan' && sess && sess.L && sess.L.id === L.id &&
-          sess.pos === pos && sess.queue.length === ids.length && sess.queue[pos] === ids[pos]) return;
+          sess.pos === pos && !!sess.replayAll===!!nav.replayAll && sess.queue.length === ids.length && sess.queue[pos] === ids[pos]) return;
       ACTIVE_CARD.silence(function () {
         if (sess) leave();
         page = L.id;
@@ -5439,7 +5453,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         saveUi();
         renderMode();
         var kind = ['lesson', 'free', 'hard', 'english'].indexOf(nav.kind) >= 0 ? nav.kind : 'lesson';
-        start(kind, ids, titleMain(L), L, { pos: pos, recorded: false, recordOnDone: kind === 'lesson' });
+        start(kind, ids, titleMain(L), L, { pos: pos, replayAll:!!nav.replayAll, recorded: false, recordOnDone: kind === 'lesson'||(nav.replayAll&&nav.recordOnDone) });
         SHELL.cover(false);
       });
     }
@@ -5449,7 +5463,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         var o = JSON.parse(lsGet(SKEY) || 'null'); if (!o || !Array.isArray(o.queue)) return;
         // a session on one of the daily lessons can only come back once those lessons have arrived
         if (!extrasTried && ((o.lesson && !BY_LESSON[o.lesson]) || o.queue.some(function (id) { return !ITEMS[id]; }))) return;
-        sess = { kind: o.kind, title: o.title, L: o.lesson ? BY_LESSON[o.lesson] || null : null, queue: o.queue.filter(function (id) { return ITEMS[id]; }), pos: o.pos || 0, flipped: false, again: o.again || {}, picked: o.picked || {}, spoken: -1, stats: o.stats || { known: 0, hard: 0, mid: 0 }, recorded: !!o.recorded, celebrated: !!o.celebrated,
+        sess = { kind: o.kind, replayAll:!!o.replayAll, title: o.title, L: o.lesson ? BY_LESSON[o.lesson] || null : null, queue: o.queue.filter(function (id) { return ITEMS[id]; }), pos: o.pos || 0, flipped: false, again: o.again || {}, picked: o.picked || {}, spoken: -1, stats: o.stats || { known: 0, hard: 0, mid: 0 }, recorded: !!o.recorded, celebrated: !!o.celebrated,
           recordOnDone: !!o.recordOnDone || (o.kind === 'lesson' && !o.recorded) };
         // Restore an active session only on its own lesson URL. On every other
         // page preserve the unfinished lesson as a paused session, never redirect.
@@ -5472,7 +5486,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         var previous = Math.max(0, Math.min(beforeFilter.length, Math.floor(+restored.pos)));
         pos = Math.min(ids.length, beforeFilter.slice(0, previous).filter(alive).length);
       }
-      sess = { kind: kind, title: title, L: L || null, queue: ids.slice(), pos: pos,
+      sess = { kind: kind, replayAll:!!restored?.replayAll, title: title, L: L || null, queue: ids.slice(), pos: pos,
         flipped: false, again: restored && restored.again || {}, picked: restored && restored.picked || {},
         spoken: -1, stats: restored && restored.stats || { known: 0, hard: 0, mid: 0 },
         recorded: !!(restored && restored.recorded),
@@ -5494,7 +5508,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if (sess.L && !sess.recorded && (sess.recordOnDone || (sess.pos < sess.queue.length && sess.kind !== 'free'))) {
         resume[sess.L.id] = sess.queue.slice(sess.pos);
         resumeFull[sess.L.id] = {
-          kind: sess.kind, queue: sess.queue.slice(), pos: sess.pos, title: sess.title,
+          kind: sess.kind, replayAll:!!sess.replayAll, queue: sess.queue.slice(), pos: sess.pos, title: sess.title,
           picked: Object.assign({}, sess.picked), again: Object.assign({}, sess.again),
           stats: Object.assign({}, sess.stats), recorded: !!sess.recorded,
           celebrated: !!sess.celebrated, recordOnDone: !!sess.recordOnDone
@@ -5987,9 +6001,16 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
              '<path d="M42 23c0-12 9-19 21-19s17 10 13 21c-2 7-11 13-19 13H50l-9 7 3-12z" fill="#32b8f2" stroke="#6a4a40" stroke-width="3"/>'+
              '<text x="60" y="31" font-family="Arial,sans-serif" text-anchor="middle" font-size="29" font-weight="900" fill="#ffa52b" stroke="#6a4a40" stroke-width=".8">?</text>'+
              '</svg>';
-           if(lastHardIcon.isConnected)lastHardIcon.replaceWith(fallback);
+           if(this.isConnected)this.replaceWith(fallback);
          };
          cm.appendChild(lastHardIcon);
+         if(val('hard2',it.id)&&val('hard',it.id)){
+           cm.classList.add('nhi-double-hard');
+           lastHardIcon.alt=lastHardIcon.title='Rất khó';
+           var second=lastHardIcon.cloneNode();
+           second.alt='';second.onerror=lastHardIcon.onerror;
+           cm.appendChild(second);
+         }
        } else if(last && RATE_NAME[last]) cm.appendChild(el('span','ptag r-'+last,'Lần trước: '+RATE_NAME[last]));
       var ci = el('div', 'cicons');
       ci.appendChild(ibtn('iconbtn sm ai', 'spark', function () { askAi(); }, 'Hỏi AI về thẻ này (A)'));
@@ -6119,7 +6140,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var r = el('div', 'prate nhi-rating-v3 nhi-classic-v127'), picked = s.picked[s.pos];
       var pv = ibtn('parrow nhi-prev-v3', 'left', function () { go(-1); }, 'Thẻ trước (←)');
       pv.disabled = s.pos === 0;pv.setAttribute('aria-label','Thẻ trước');r.appendChild(pv);
-      var hard = btn('hard' + (picked === 'hard' ? ' picked' : ''), 'Khó', function () { rate('hard'); });
+      var hard=hardButton(s,it.id,picked);
       r.appendChild(hard);
       var nx = ibtn('parrow nhi-next-v3', 'right', function () { go(1); }, 'Thẻ sau (→)');
       nx.setAttribute('aria-label','Thẻ sau');r.appendChild(nx);
@@ -6317,19 +6338,58 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       });
       s.picked=shifted;
     }
-    function rate(k) {
+    function hardButton(s,id,picked){
+      var pos=s.pos,press=null,cancelClick=false;
+      var marked=!!val('hard',id),strong=marked&&!!val('hard2',id);
+      var b=btn('hard'+(marked||picked==='hard'?' picked':''),'Khó',function(ev){
+        if(cancelClick&&ev.detail!==0){ev.preventDefault();return;}
+        if(current())rate('hard',ev.shiftKey);
+      });
+      b.title='Chạm để đánh dấu Khó · Giữ để đánh dấu Rất khó và lặp thẻ';
+      b.setAttribute('aria-pressed',String(marked));
+      if(strong)b.classList.add('nhi-hard-level-two');
+      b.setAttribute('aria-label',strong?'Khó mức 2':marked?'Khó mức 1':'Khó');
+      function current(){return b.isConnected&&sess===s&&s.pos===pos&&s.queue[pos]===id;}
+      function cancel(){if(press)clearTimeout(press.timer);press=null;}
+      b.onpointerdown=function(e){
+        if(!e.isPrimary||e.button!==0)return;
+        cancel();cancelClick=false;b.setPointerCapture(e.pointerId);
+        press={id:e.pointerId,x:e.clientX,y:e.clientY,timer:setTimeout(function(){
+          cancel();cancelClick=true;
+          if(current()&&!document.hidden)rate('hard',true);
+        },550)};
+      };
+      b.onpointermove=function(e){
+        if(press&&press.id===e.pointerId&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>12){
+          cancelClick=true;cancel();
+        }
+      };
+      b.onpointercancel=b.onlostpointercapture=b.onpointerup=function(e){
+        if(press&&press.id===e.pointerId)cancel();
+      };
+      b.oncontextmenu=function(e){e.preventDefault();};
+      return b;
+    }
+    function rate(k,strong) {
       if(!sess||ratingPending||sess.pos>=sess.queue.length)return;
       var s=sess,pos=s.pos,id=s.queue[pos],card=document.querySelector('#planBox .pcard');
       if(!id)return;
       stopSpeech();if(window.NHI_STUDY)window.NHI_STUDY.feedback(k);
-      // Khó is a toggle, including cards previously marked difficult.
-      // A second tap unmarks the card without moving to the next one.
       if(k==='hard'){
-        if(s.picked[pos]==='hard'||val('hard',id)){
+        var marked=!!val('hard',id),wasStrong=marked&&!!val('hard2',id);
+        // A tap on level 2 downgrades it. A second tap clears level 1.
+        var downgrade=wasStrong&&!strong;
+        if(!strong&&(marked||s.picked[pos]==='hard')){
+          if(downgrade&&!s.replayAll){
+            put('hard2',id,null);saveSess();render();toast('Đã chuyển về Khó mức 1.');return;
+          }
           ++ratingToken;ratingPending=false;pendingRatingFinish=null;
-          if(s.picked[pos]==='hard')s.stats.hard=Math.max(0,(s.stats.hard||0)-1);
-          delete s.picked[pos];
-          if(s.again[id]){
+          s.queue.forEach(function(cardId,i){
+            if(!downgrade&&cardId===id&&s.picked[i]==='hard'){
+              s.stats.hard=Math.max(0,(s.stats.hard||0)-1);delete s.picked[i];
+            }
+          });
+          if(s.again[id]||s.replayAll){
             var repeatIndex=s.queue.indexOf(id,pos+1);
             if(repeatIndex!==-1){
               s.queue.splice(repeatIndex,1);
@@ -6340,6 +6400,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
             }
             delete s.again[id];
           }
+          if(wasStrong)put('hard2',id,null);
+          if(downgrade){saveSess();render();toast('Đã chuyển về Khó mức 1.');return;}
           put('hard',id,null);
           if(val('rate',id)==='hard')put('rate',id,null);
           if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear();
@@ -6347,10 +6409,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           return;
         }
         ++ratingToken;ratingPending=false;pendingRatingFinish=null;
-        s.stats.hard=(s.stats.hard||0)+1;s.picked[pos]='hard';
-        // One short revisit per difficult card, spaced after three other cards.
-        // Persist the inserted queue and marker so a resumed lesson keeps its order.
-        if((s.kind==='lesson'||s.kind==='free') && !s.again[id]){
+        if(s.picked[pos]!=='hard')s.stats.hard=(s.stats.hard||0)+1;
+        s.picked[pos]='hard';
+        if(strong||val('hard2',id))put('hard2',id,strong?1:null);
+        // Replay starts with unique cards. Only an explicit hold in this round adds a revisit.
+        var repeat=s.replayAll?strong:(s.kind==='lesson'||s.kind==='free');
+        if(repeat&&!s.again[id]&&s.queue.indexOf(id,pos+1)===-1){
           s.again[id]=1;
           var insertionIndex=Math.min(s.queue.length,pos+4);
           insertSessionCard(s,insertionIndex,id);
@@ -6358,6 +6422,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         put('rate',id,'hard');put('hard',id,addDays(today(),1));window.dispatchEvent(new CustomEvent('nhi:review',{detail:{id:id,grade:'hard',lesson:s.L&&s.L.id,practice:s.kind!=='lesson'}}));
         haptic([14,40,14]);saveSess();render();
         react('hard',document.querySelector('#planBox .pcard'));
+        if(strong)toast('Rất khó · Đã đánh dấu mức 2.');
         return;
       }
       // Start the reward track inside the final rating's trusted tap/key press,
@@ -6596,9 +6661,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       }
       var row = el('div', 'prow nhi-victory-actions');
       var replayButton=btn('primary nhi-replay-button','↻ Học lại tất cả',function(){
-        var again=s.queue.filter(alive);
+        var again=Array.from(new Set(s.queue.filter(alive)));
         if(!again.length){toast('Học phần không còn thẻ để học lại.');return;}
-        start('free',again,s.title,s.L,{recordOnDone:!!s.recordOnDone});
+        start('free',again,s.title,s.L,{replayAll:true,recordOnDone:!!s.recordOnDone});
       });
       row.appendChild(replayButton);
       var hardReview=btn('primary nhi-review-hard-button','↻ Ôn lại thẻ khó ('+difficult.length+')',function(){
@@ -6811,7 +6876,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       else if (key === 'arrowleft') { consume(); go(-1); }
       else if (key === 'enter' || key === ' ') { consume(); flip(); }
       else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(sess.flipped?it.ko:it.vi,sess.flipped?'ko-KR':'vi-VN'); }
-      else if (key === 's') { consume(); rate('hard'); }
+      else if (key === 's') { consume(); rate('hard',e.shiftKey); }
       else if (key === '2') { consume(); rate('mid'); }
       else if (key === 'f') { consume(); setFocus(!document.body.classList.contains('focus')); render(); }
       else if (key === 'a') { consume(); if(window.NLC_AI) window.NLC_AI.toggle('hotkey'); }
@@ -8003,7 +8068,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="backup-portable-v1.js"></script>
 <script src="nhi-ai-resize-v2.js?v=20261114-study-v7"></script>
 <script src="nhi-fireworks-v3.js?v=3"></script>
-<script src="study-update-v6.js?v=163"></script>
+<script src="study-update-v6.js?v=165"></script>
 <script src="nhi-longpress-dictionary-v1.js?v=20261117"></script>
 <script src="nhi-interface-v5.js?v=20261114"></script>
 <script src="nhi-november-v15.js?v=20261126-v151"></script>
@@ -10100,6 +10165,7 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
    nhiActionSettingsV122:['🎛','Nút điều hướng thẻ'],
    nhiShortcutSettingsV149:['⌨️','Phím tắt'],
    nhiKoreanFontSettingsV137:['🔤','Font chữ & tự động co giãn'],
+   nhiHardAudio:['🔊','Âm thanh nút Khó'],
    nhiCardFontSettings:['📏','Cỡ chữ trên thẻ'],
    nhiTransitionSettings:['✨','Hiệu ứng chuyển cảnh'],
    nhiReviewMilestoneSettings:['📅','Lịch học và ôn bài'],
@@ -10613,6 +10679,19 @@ html body.ai-open.nhi-in-study.nhi-ai-study-chrome-hidden-v150:not(.dictionary-o
 #view-plan #planBox .pcard form.editbox.nhi-editor-window-v5>*{flex-shrink:0}
 @container card-editor (max-width:440px){
  #view-plan #planBox form.editbox :is(.nhi-editor-main-grid,.nhi-editor-notes-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+</style>
+<style id="nhi-hard-v165">
+body.nhi-ai-study-chrome-hidden-v150 #planBox button.nhi-hard-level-two::after{content:' ×2'}
+#hardVolume{width:100%;min-height:36px;accent-color:var(--accent)}
+#hardSoundName{overflow-wrap:anywhere}
+#nhiHardAudio .btnrow{flex-wrap:wrap}
+#planBox button.hard{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#view-plan #planBox .pcard>.card-top>.cmeta.nhi-double-hard{
+ display:flex!important;flex-flow:row nowrap!important;align-items:center!important;justify-content:center!important;gap:0!important
+}
+#view-plan #planBox .pcard>.card-top>.cmeta.nhi-double-hard>:is(.nhi-last-hard-icon,.nhi-last-hard-fallback){
+ flex:0 0 50%!important;min-width:0!important;width:50%!important;height:auto!important;max-width:50%!important
 }
 </style>
 </body></html>
