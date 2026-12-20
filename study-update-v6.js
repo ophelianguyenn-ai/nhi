@@ -230,7 +230,21 @@ function editor(form,fields,saved,options={}){
  return ()=>draft;
 }
 let audioContext;
-function feedback(kind){try{audioContext=audioContext||new(window.AudioContext||window.webkitAudioContext)();audioContext.resume().catch(()=>{});const now=audioContext.currentTime;(kind==='hard'?[330,261,196]:[392,440]).forEach((f,i)=>{const o=audioContext.createOscillator(),g=audioContext.createGain(),t=now+i*.13;o.type='sine';o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.connect(g);g.connect(audioContext.destination);o.start(t);o.stop(t+.22);});}catch(e){}}
+function feedback(kind){
+ try{
+  audioContext=audioContext||new(window.AudioContext||window.webkitAudioContext)();
+  audioContext.resume().catch(()=>{});
+  const now=audioContext.currentTime,hard=kind==='hard';
+  const peak=hard ? 0.105 : 0.07,decay=hard ? 0.26 : 0.20,spacing=hard ? 0.15 : 0.13;
+  (hard?[330,261,196]:[392,440]).forEach((f,i)=>{
+   const o=audioContext.createOscillator(),g=audioContext.createGain(),t=now+i*spacing;
+   o.type='sine';o.frequency.setValueAtTime(f,t);
+   g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(peak,t+.015);
+   g.gain.exponentialRampToValueAtTime(.001,t+decay);
+   o.connect(g);g.connect(audioContext.destination);o.start(t);o.stop(t+decay+.02);
+  });
+ }catch(e){}
+}
 function initReader(){
  // Keep readable, selectable AI paragraphs and their optional note shortcut.
  // No voice activation on a double click, double tap, or keyboard press.

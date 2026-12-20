@@ -1,10 +1,10 @@
 // Offline support: network-first for GitHub Pages and static assets.
 // Fall back to cache only when offline. Different cache key forces eviction of earlier stale CSS/JS.
-const CACHE = 'nhi-corner-v162-auto-size-chat';
+const CACHE = 'nhi-corner-v163-editor-dictionary-feedback';
 const CORE = [
   'nhi-cover-icon-32.png','nhi-cover-icon-180.png','nhi-cover-icon-192.png','nhi-cover-icon-512.png',
   'nhi-flower-v135-32.png','nhi-flower-v135-180.png','nhi-flower-v135-192.png','nhi-flower-v135-512.png','manifest.webmanifest?v=135',
-  'nhi-action-layout-v122.js','nhi-corner-v2.js?v=160','study-update-v6.js?v=160','nhi-english-v5.js?v=162',
+  'nhi-action-layout-v122.js','nhi-corner-v2.js?v=160','study-update-v6.js?v=163','nhi-english-v5.js?v=162',
   'nhi-fixes-20261123.css','study-update-v6.js','study-update-v6.css','nhi-november-v15.js','nhi-november-v15.css',
   'nhi-late-2026.js','nhi-late-2026.css','nhi-romance-v1.js','nhi-romance-v1.css','nhi-luong-v1.svg','nhi-couple-gif-v1.js','nhi-couple-gif-v1.css',
   'nhi-romance-v2.js','nhi-romance-v2.css','nhi-controls-v3.css','nhi-bubble-effects-v3.css','nhi-luong-reference-v2.svg','nhi-luong-kiss-v2.svg','nhi-luong-demo-approved-v3.svg',
@@ -12,7 +12,7 @@ const CORE = [
   'nhi-cover-gif-player-v4.js','nhi-cover-gif-player-v4.css','luong-nhi-goc.gif',
   'nhi-romantic-cover-v5-1.js','nhi-romantic-cover-v5-1.css','nhi-luong-hands-at-sides-v5.svg',
   'nhi-demo-pixel-cover-v5-2.js','nhi-demo-pixel-cover-v5-2.css',
-  'nhi-solo-cover-v7.css','nhi-card-polish-v8.css','nhi-card-polish-v9.css','nhi-card-polish-v10.css','nhi-cover-palette-v12.css','nhi-card-controls-v8.js',
+  'nhi-solo-cover-v7.css','nhi-card-polish-v8.css','nhi-card-polish-v9.css','nhi-card-polish-v10.css','nhi-cover-palette-v12.css','nhi-card-controls-v8.js','nhi-card-controls-v8.js?v=163',
   'assets/romantic-demo/nhi-demo-original-pixels.png',
   'assets/romantic-demo/luong-demo-original-pixels.png',
   'assets/romantic-demo/luong-demo-head-v52.png',

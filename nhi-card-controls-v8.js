@@ -52,6 +52,38 @@
    const tip=document.createElement('p');tip.className='voice-note nhi-v8-setting-tip';tip.textContent=help;parent.append(tip);
   }
  }
+ function editorSettings(box){
+  const title=document.createElement('h4');
+  title.className='nhi-v8-heading';title.textContent='Cửa sổ chỉnh sửa thẻ';box.append(title);
+  const settingsKey='nhi-editor-size-v1',values={};
+  try{Object.assign(values,JSON.parse(localStorage.getItem(settingsKey)||'{}'));}catch(_){}
+  const style=document.documentElement.style;
+  for(const [axis,label,min,unit] of [['width','Chiều rộng',60,'vw'],['height','Chiều cao',40,'dvh']]){
+   const row=document.createElement('div');row.className='setrow nhi-v8-setting-row';
+   const caption=document.createElement('label'),select=document.createElement('select');
+   select.id='nhi-editor-'+axis;select.className='field small';
+   caption.htmlFor=select.id;caption.textContent=label+' cửa sổ';
+   select.add(new Option('Tự động',''));
+   for(let n=min;n<=95;n+=5)select.add(new Option(n+'%',String(n)));
+   select.add(new Option('98%','98'));
+   select.value=String(values[axis]||'');
+   if(select.selectedIndex<0)select.value='';
+   function applySize(){
+    const n=Number(select.value);
+    values[axis]=n;
+    style.setProperty('--nhi-editor-'+axis,n?n+unit:'');
+    if(axis==='height')style.setProperty('--nhi-editor-top',n?((100-n)/2)+'dvh':'');
+   }
+   select.addEventListener('change',()=>{
+    applySize();
+    try{localStorage.setItem(settingsKey,JSON.stringify(values));}catch(_){}
+   });
+   row.append(caption,select);box.append(row);applySize();
+  }
+  const tip=document.createElement('p');tip.className='voice-note nhi-v8-setting-tip';
+  tip.textContent='Tính theo màn hình và lưu riêng trên thiết bị này. Chọn Tự động để về kích thước ban đầu.';
+  box.append(tip);
+ }
  function init(){
   const size=document.getElementById('nhiCardFontSettings');
   if(size&&!size.querySelector('#nhiV8-front')){
@@ -65,6 +97,7 @@
    const h=document.createElement('h3');h.textContent='Kích thước thẻ';box.append(h);
    selectRow(box,'height','Chiều cao thẻ — cả hai mặt',
     'Áp dụng ngay cho cả mặt trước và mặt sau, kể cả thẻ có ảnh. Lưu riêng trên mỗi thiết bị. Nội dung dài tự giãn hoặc cuộn trong thẻ; chế độ tập trung vẫn lấp đầy màn hình.');
+   editorSettings(box);
    size.after(box);
   }
  }

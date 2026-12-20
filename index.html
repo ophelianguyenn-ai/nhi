@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="162">
+<html lang="vi" data-nhi-build="163">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -8003,7 +8003,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="backup-portable-v1.js"></script>
 <script src="nhi-ai-resize-v2.js?v=20261114-study-v7"></script>
 <script src="nhi-fireworks-v3.js?v=3"></script>
-<script src="study-update-v6.js?v=160"></script>
+<script src="study-update-v6.js?v=163"></script>
 <script src="nhi-longpress-dictionary-v1.js?v=20261117"></script>
 <script src="nhi-interface-v5.js?v=20261114"></script>
 <script src="nhi-november-v15.js?v=20261126-v151"></script>
@@ -8011,7 +8011,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="nhi-living-garden-v1.js?v=20261113-cartoon-butterflies-v1"></script>
 <script src="nhi-late-2026.js?v=20261115-v9-compact-pairs"></script>
 <script src="nhi-stage-move-v1.js?v=20261122-vertical-drag-v2"></script>
-<script src="nhi-card-controls-v8.js?v=20261124-v136-shared-height"></script>
+<script src="nhi-card-controls-v8.js?v=163"></script>
 <script src="nhi-kitten-meow-v1.js?v=20261120-user-meow"></script>
 <script src="nhi-card-no-overlap-v1.js?v=20261115-safe-v1"></script>
 <script src="nhi-corner-v2.js?v=160"></script>
@@ -10594,6 +10594,25 @@ html body.ai-open.nhi-in-study.nhi-ai-study-chrome-hidden-v150:not(.dictionary-o
  #nhiCardFontSettings .nhi-size-row{grid-template-columns:minmax(110px,1fr) auto}
  #nhiCardFontSettings .nhi-size-row>label{grid-column:1/-1}
  #nhiCardFontSettings .nhi-size-row select.field{width:100%}
+}
+</style>
+<style id="nhi-editor-dictionary-v163">
+/* Match the top edge of the embedded Naver Hàn–Việt header. */
+#nhiDictionary[data-kind="ko-vi"]{background:#032164}
+#nhiDictionary[data-kind="ko-vi"]>.nhi-dialog-head .nhi-dict-close{
+ color:#fff;background:transparent;border:1px solid #ffffff5c
+}
+#nhiDictionary[data-kind="ko-vi"] .nhi-dict-close:is(:hover,:focus-visible){background:#ffffff26}
+#view-plan #planBox .pcard form.editbox.nhi-editor-window-v5{
+ box-sizing:border-box!important;min-width:0!important;min-height:0!important;
+ width:var(--nhi-editor-width,min(740px,94vw))!important;max-width:98vw!important;
+ height:var(--nhi-editor-height,auto)!important;max-height:var(--nhi-editor-height,90dvh)!important;
+ top:var(--nhi-editor-top,4dvh)!important;overflow:auto!important;overscroll-behavior:contain;
+ container-type:inline-size;container-name:card-editor;
+}
+#view-plan #planBox .pcard form.editbox.nhi-editor-window-v5>*{flex-shrink:0}
+@container card-editor (max-width:440px){
+ #view-plan #planBox form.editbox :is(.nhi-editor-main-grid,.nhi-editor-notes-grid){grid-template-columns:minmax(0,1fr)!important}
 }
 </style>
 </body></html>

@@ -38,8 +38,16 @@ async function checkMobileExamples(){
   assert(front.after<front.before&&front.saved===75,'Front percentage');
   await click('#planBox .pfront');
   await phone.waitForSelector('.pfront .answer.ko');
+  await phone.select('#nhi-editor-width','85');
+  await phone.select('#nhi-editor-height','65');
   await click('#planBox button[title^="Sửa thẻ"]');
   await phone.waitForSelector('form.editbox textarea[name="ipa"]');
+  const editor=await phone.$eval('form.editbox',f=>[f.offsetWidth,f.offsetHeight,getComputedStyle(f).overflowY]);
+  console.log('EDITOR_SIZE',editor);
+  assert(Math.abs(editor[0]-390*.85)<=1&&Math.abs(editor[1]-844*.65)<=1&&editor[2]==='auto','Editor dimensions');
+  await phone.select('#nhi-editor-width','');
+  await phone.select('#nhi-editor-height','');
+  assert(await phone.$eval('form.editbox',f=>f.offsetWidth>340),'Reset editor width');
   await phone.evaluate(()=>{
    const form=document.querySelector('form.editbox');
    for(const [lang,value] of Object.entries({ko:'학교에\n가요',vi:'Đi\nhọc',en:'Go to\nschool'})){
@@ -69,6 +77,8 @@ async function checkMobileExamples(){
    return b.left-dock.getBoundingClientRect().left<12&&b.bottom<=dock.querySelector('iframe').getBoundingClientRect().top;
   });
   assert(clear,'Close button overlaps dictionary');
+  assert(await phone.$eval('#nhiDictionary',d=>getComputedStyle(d).backgroundColor==='rgb(3, 33, 100)'),'Dictionary header color');
+  console.log('EDITOR_AND_DICTIONARY_PASS');
   await phone.tap('.nhi-dict-close');
   await phone.waitForSelector('#nhiDictionary',{hidden:true});
   const openAI=()=>click('#planBox button[aria-label^="Hỏi AI về thẻ"]');
