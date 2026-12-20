@@ -4,7 +4,80 @@ const assert=(v,m)=>{if(!v)throw Error(m);};
 const l=JSON.parse(fs.readFileSync('lessons.json','utf8')).lessons.find(x=>x.items.length>5),ids=l.items.map(x=>x[0]);
 const img='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=';
 const browser=await puppeteer.launch({headless:true,executablePath:process.env.CHROME_BIN||'/usr/bin/google-chrome',args:['--no-sandbox','--disable-setuid-sandbox','--disable-dev-shm-usage','--disable-gpu','--no-zygote']});
+async function checkMobileExamples(){
+ const ctx=await browser.createBrowserContext();
+ try{
+  const phone=await ctx.newPage();
+  await phone.setViewport({width:390,height:844,isMobile:true,hasTouch:true,deviceScaleFactor:1});
+  await phone.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);
+  await phone.setRequestInterception(true);
+  phone.on('request',r=>r.url().startsWith('http://127.0.0.1:8765/')?r.continue():r.abort());
+  await phone.evaluateOnNewDocument(()=>{
+   sessionStorage.setItem('nlc-cover-seen','1');
+   sessionStorage.setItem('nlc-ai-log',JSON.stringify([{r:'ai',t:'Tôi đọc sách ở nhà: 저는 집에서 책을 읽어요.'}]));
+  });
+  await phone.goto('http://127.0.0.1:8765/#/lich-hoc',{waitUntil:'domcontentloaded'});
+  await phone.waitForFunction(()=>window.NHI_PLAN_V2?.snapshot().items.length>5);
+  await phone.evaluate(id=>{window.NHI_PLAN_V2.startLessonById(id);window.NHI_COVER?.close();},l.id);
+  const click=sel=>phone.$eval(sel,b=>b.click());
+  await click('#planBox .pfront');
+  await phone.waitForSelector('.pfront .answer.ko');
+  await click('#planBox button[title^="Sửa thẻ"]');
+  await phone.waitForSelector('form.editbox textarea[name="ipa"]');
+  await phone.evaluate(()=>{
+   const form=document.querySelector('form.editbox');
+   for(const [lang,value] of Object.entries({ko:'학교에\n가요',vi:'Đi\nhọc',en:'Go to\nschool'})){
+    const view=form.querySelector('[data-language="'+lang+'"]');
+    view.textContent=value;view.dispatchEvent(new Event('input',{bubbles:true}));
+   }
+   const ipa=form.elements.ipa;ipa.value='ɡəʊ tə\nskuːl';ipa.dispatchEvent(new Event('input',{bubbles:true}));
+   form.querySelector('.nhi-editor-close-v5').click();
+  });
+  await phone.waitForSelector('form.editbox',{hidden:true});
+  const fields=await phone.evaluate(()=>['.answer.ko','.vi-under','.nhi-en-translation','.nhi-en-ipa'].map(sel=>{
+   const el=document.querySelector('#planBox .pfront '+sel);
+   return [sel,el?.innerText,getComputedStyle(el).whiteSpace,el?.offsetHeight];
+  }));
+  console.log('CARD_LINES',JSON.stringify(fields));
+  assert(fields.every(([,text,space,height])=>text.includes('\n')&&space==='pre-wrap'&&height>0),'Missing line break');
+  await click('#planBox [data-dict="ko-vi"]');
+  await phone.waitForSelector('#nhiDictionary .nhi-dict-close',{visible:true});
+  const clear=await phone.evaluate(()=>{
+   const dock=document.querySelector('#nhiDictionary'),b=dock.querySelector('button').getBoundingClientRect();
+   return b.left-dock.getBoundingClientRect().left<12&&b.bottom<=dock.querySelector('iframe').getBoundingClientRect().top;
+  });
+  assert(clear,'Close button overlaps dictionary');
+  await phone.tap('.nhi-dict-close');
+  await phone.waitForSelector('#nhiDictionary',{hidden:true});
+  const openAI=()=>click('#planBox button[aria-label^="Hỏi AI về thẻ"]');
+  const setupVisible=()=>phone.$eval('#aiSetup',el=>el.getClientRects().length>0);
+  await openAI();
+  assert(!await setupVisible(),'Settings opened without a tap');
+  await click('#aiCfgBtn');assert(await setupVisible(),'Gear did not open settings');
+  await click('#aiClose');await openAI();
+  assert(!await setupVisible(),'Settings remained open');
+  const plus='#aiLog .nhi-add-to-note';
+  await phone.waitForSelector(plus,{visible:true});
+  const session=()=>phone.evaluate(()=>JSON.parse(localStorage.getItem('viko-plan-sess-v1')));
+  const before=await session(),id=before.queue[before.pos];
+  const readNote=()=>phone.evaluate(id=>JSON.parse(localStorage.getItem('viko-plan-v1')).note?.[id]?.v?.text,id);
+  await phone.tap(plus);
+  const note=await readNote();
+  assert(note?.includes('저는 집에서 책을 읽어요.')&&(await session()).queue.length===before.queue.length,'Tap should add only a note');
+  const center=await phone.$eval(plus,b=>{const r=b.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2];});
+  await phone.touchscreen.touchStart(...center);
+  await new Promise(resolve=>setTimeout(resolve,750));
+  await phone.touchscreen.touchEnd();
+  const after=await session(),next=after.queue[after.pos+1];
+  assert(after.pos===before.pos&&after.queue.length===before.queue.length+1&&next.startsWith('uv')&&(await readNote())===note,'Hold should insert only one card');
+  await click('#aiClose');
+  await click('#planBox .nhi-next-v3');
+  await phone.waitForFunction(()=>window.NHI_PLAN_V2.ctx()?.ko==='저는 집에서 책을 읽어요.');
+  console.log('MOBILE_CARD_EXAMPLES_PASS',next);
+ }finally{await ctx.close();}
+}
 try{
+ await checkMobileExamples();
  const page=await browser.newPage(),errors=[];browser.on('disconnected',()=>console.error('BROWSER DISCONNECTED'));page.on('error',e=>console.error('PAGE CRASH',String(e)));page.on('pageerror',e=>errors.push(String(e)));
  await page.setViewport({width:1240,height:820});
  console.log('SMOKE_STEP 1 line10');

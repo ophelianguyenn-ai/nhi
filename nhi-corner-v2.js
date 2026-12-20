@@ -377,6 +377,42 @@ function isExampleLine(text,paragraph){
 }
 window.NHI_EXAMPLE_PAIR=exampleFrom;
 window.NHI_EXAMPLE_STRIP=stripExampleLabel;
+// A quick tap keeps the note action. A hold consumes the follow-up click,
+// including the synthetic click a phone may send after touch release.
+function bindExampleButton(add,save){
+ let press=null,suppressClick=false;
+ function cancel(){
+  if(press)clearTimeout(press.timer);
+  press=null;
+ }
+ add.onpointerdown=ev=>{
+  if(!ev.isPrimary||ev.button!==0||add.disabled)return;
+  cancel();suppressClick=false;
+  const {pointerId:id,clientX:x,clientY:y}=ev;
+  add.setPointerCapture(id);
+  press={id,x,y,timer:setTimeout(()=>{
+   cancel();suppressClick=true;
+   if(add.isConnected&&document.body.classList.contains('ai-open')&&!document.hidden)save(true);
+  },550)};
+ };
+ add.onpointermove=ev=>{
+  if(press?.id===ev.pointerId&&Math.hypot(ev.clientX-press.x,ev.clientY-press.y)>12){
+   cancel();suppressClick=true;
+  }
+ };
+ add.onpointerup=add.onpointercancel=add.onlostpointercapture=ev=>{
+  if(press?.id===ev.pointerId)cancel();
+ };
+ add.onkeydown=ev=>{
+  if(ev.key==='Enter'||ev.key===' ')suppressClick=false;
+ };
+ add.oncontextmenu=ev=>ev.preventDefault();
+ add.onclick=ev=>{
+  ev.preventDefault();ev.stopImmediatePropagation();
+  if(!suppressClick)save(false);
+  suppressClick=false;
+ };
+}
 function attachExamples(){
  const log=$('#aiLog');if(!log)return;
  log.querySelectorAll('.nhi-ai-paragraph').forEach(p=>{
@@ -404,17 +440,17 @@ function attachExamples(){
   else{delete p.dataset.v2Vi;delete p.dataset.v2Ko;}
   let add=existing;
   if(!add){add=document.createElement('button');add.type='button';add.className='nhi-add-to-note';add.textContent='＋';p.appendChild(add);}
-  add.title=pair?'Thêm câu Việt–Hàn vào ghi chú':'Dịch câu ví dụ sang cặp Việt–Hàn rồi thêm ghi chú';
+  add.title='Chạm để thêm vào ghi chú · Giữ để tạo thẻ ngay sau thẻ đang học';
   add.setAttribute('aria-label',add.title);
-  add.onclick=function(ev){
-   ev.preventDefault();ev.stopPropagation();ev.stopImmediatePropagation();
+  bindExampleButton(add,async function(asCard){
    if(add.disabled)return;
    const selected=pair?pair.vi+': '+pair.ko:stripExampleLabel(text);
    const translate=window.NHI_CHAT_ADD_SELECTED;
    if(!translate){status('Chức năng ghi chú chưa sẵn sàng.');return;}
    add.disabled=true;add.textContent='…';
-   Promise.resolve(translate(selected)).then(function(saved){
-    if(saved && pair){
+   try{
+    const saved=await translate(selected,asCard);
+    if(saved && pair && !asCard){
      const arr=read(EXAMPLE,[]);
      if(!arr.some(x=>x.ko===pair.ko&&x.vi===pair.vi)){
       arr.push({id:'ex-'+Date.now()+'-'+Math.random().toString(36).slice(2,5),ko:pair.ko,vi:pair.vi,at:Date.now()});
@@ -422,10 +458,14 @@ function attachExamples(){
      }
     }
     add.textContent=saved?'✓':'＋';
-    status(saved?'Đã thêm cặp Việt–Hàn vào ghi chú':'Chưa thêm được ví dụ');
-   }).catch(function(err){add.textContent='＋';status(String(err?.message||err));})
-    .finally(function(){add.disabled=false;if(add.isConnected)setTimeout(()=>{if(add.textContent==='✓')add.textContent='＋';},1500);});
-  };
+    if(saved)status(asCard?'Đã tạo thẻ ngay sau thẻ đang học':'Đã thêm cặp Việt–Hàn vào ghi chú');
+    else status('Chưa thêm được ví dụ');
+   }catch(err){add.textContent='＋';status(String(err?.message||err));}
+   finally{
+    add.disabled=false;
+    if(add.isConnected)setTimeout(()=>{if(add.textContent==='✓')add.textContent='＋';},1500);
+   }
+  });
  });
 }
 function recordLearning(){

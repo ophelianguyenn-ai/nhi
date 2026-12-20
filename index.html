@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="159">
+<html lang="vi" data-nhi-build="160">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -646,7 +646,7 @@ section:not([hidden]) > .quiz, section:not([hidden]) > #cardWrap, .list > .row:n
 }
 </style>
 
-<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=20261124-pale-border-v119"></script><script src="recorded-voices-v11.js?v=159"></script>
+<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=160"></script><script src="recorded-voices-v11.js?v=159"></script>
 <script src="qrcode.js" defer></script>
 <link rel="stylesheet" href="nhi-seven-fixes-20261117.css?v=1"><link rel="stylesheet" href="refresh-v9.css?v=13"><link rel="stylesheet" href="study-enhancements-v13.css?v=14"><link rel="stylesheet" href="nhi-updates-v1.css?v=1"><link rel="stylesheet" href="nhi-ai-resize-v2.css?v=1"><link rel="stylesheet" href="nhi-study-motion-v3.css?v=3"><link rel="stylesheet" href="nhi-interface-v4.css?v=4"><link rel="stylesheet" href="nhi-interface-v5.css?v=20261113-rollback-stable-v1"><link rel="stylesheet" href="nhi-seasons-v1.css?v=20261113-cartoon-soft-1">
 <link rel="stylesheet" href="nhi-living-garden-v1.css?v=20261113-cartoon-butterflies-v1">
@@ -1954,7 +1954,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <div class="aihead">
     <button type="button" class="iconbtn sm nhi-ai-close-v5" id="aiClose" aria-label="Đóng chat AI" title="Đóng chat AI" data-ic="x"></button>
     <h2><span class="mi" id="aiFace"></span>Hỏi AI</h2>
-    <button type="button" class="iconbtn sm" id="aiCfgBtn" aria-label="Thiết lập AI" title="Thiết lập AI" data-ic="gear"></button>
+    <button type="button" class="iconbtn sm" id="aiCfgBtn" aria-controls="aiSetup" aria-expanded="false" aria-label="Thiết lập AI" title="Thiết lập AI" data-ic="gear"></button>
   </div>
   <form class="aisetup" id="aiSetup" hidden>
     <p><b>Cài đặt Chatbox AI</b></p>
@@ -4172,23 +4172,27 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         var r=val('added',id), L=r&&BY_LESSON[r.lesson];
         if(!L||!r.vi||!r.ko||!/^uv[a-z0-9]+$/.test(id))return;
         if(ITEMS[id]&&L.ownIds.indexOf(id)<0)return;
-        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,note:String(r.note||'')};
+        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:r.after?'s':'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,note:String(r.note||'')};
         applyEd(id);
-        if(L.ownIds.indexOf(id)<0)L.ownIds.push(id);
-        if(L.ids.indexOf(id)<0)L.ids.push(id);
+        [L.ownIds,L.ids].forEach(function(ids){
+          if(ids.indexOf(id)>=0)return;
+          var at=r.after?ids.indexOf(r.after):-1;
+          ids.splice(at<0?ids.length:at+1,0,id);
+        });
       });
     }
-    function addVocabulary(L,vi,ko,topic,note){
+    function addVocabulary(L,vi,ko,topic,note,after){
       L=BY_LESSON[L.id];
       vi=String(vi||'').trim();ko=String(ko||'').trim();
       if(!L||!loaded)throw Error('Không tìm thấy học phần.');
       if(!vi||!ko)throw Error('Nhập đầy đủ tiếng Việt và tiếng Hàn.');
       if(L.ids.some(function(id){var it=ITEMS[id];return alive(id)&&it.vi.trim().normalize('NFC').toLowerCase()===vi.normalize('NFC').toLowerCase()&&it.ko.trim().normalize('NFC')===ko.normalize('NFC');}))throw Error('Từ vựng này đã có trong học phần.');
       var id;do{id=uid('uv');}while(ITEMS[id]||ps.added[id]);
-      put('added',id,{lesson:L.id,vi:vi,ko:ko,topic:String(topic||'Từ thông dụng'),note:String(note||'').trim()});
+      var record={lesson:L.id,vi:vi,ko:ko,topic:String(topic||'Từ thông dụng'),note:String(note||'').trim()};
+      if(after)record.after=after;
+      put('added',id,record);
       applyMergedLessons();
-      // Preserve completed reviews and the existing queue/order. New words are
-      // appended to a paused scheduled session when it is resumed.
+      // The caller updates an active queue. Paused lessons pick up missing words on resume.
       onData();SYNC.flush();return id;
     }
     function appendNewWords(L,q){
@@ -4514,6 +4518,16 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     function ordered(ids) {
       var g = grouped(ids), out = [];
       ['w', 's'].forEach(function (t) { Object.keys(g[t]).sort(function (a, b) { return a.localeCompare(b, 'vi'); }).forEach(function (tp) { g[t][tp].forEach(function (it) { if (!val('known', it.id)) out.push(it.id); }); }); });
+      // Grouping by topic and type can separate a sentence from its source.
+      // Replay insertions oldest first, so the latest example is the next card.
+      var examples=out.filter(function(id){return val('added',id)?.after;});
+      examples.sort(function(a,b){return ps.added[a].t-ps.added[b].t||a.localeCompare(b);});
+      examples.forEach(function(id){
+        var after=val('added',id).after;
+        if(out.indexOf(after)<0)return;
+        out.splice(out.indexOf(id),1);
+        out.splice(out.indexOf(after)+1,0,id);
+      });
       return out;
     }
     function hardIds(ids) { return (ids || Object.keys(ps.hard)).filter(function (id) { return val('hard', id) && !val('known', id) && alive(id); }); }
@@ -5716,7 +5730,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           l.style.setProperty('width','100%','important');
           l.style.setProperty('min-width','0','important');
           l.appendChild(el('span',null,label));
-          var i=el('input','field');i.type='text';i.name=name;i.value=value||'';
+          var i=el('textarea','field');i.rows=1;i.name=name;i.value=value||'';
           i.maxLength=200;i.autocomplete='off';l.appendChild(i);
           hanjaInputGrid.appendChild(l);return i;
         }
@@ -5778,7 +5792,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var l1 = el('label', 'flabel'); l1.appendChild(el('span', null, 'Tiếng Hàn')); var ko = el('textarea', 'field'); ko.rows = 2; ko.lang = 'ko'; ko.value = it.ko; ko.name = 'ko'; l1.appendChild(ko); f.appendChild(l1);
       var l2 = el('label', 'flabel'); l2.appendChild(el('span', null, 'Nghĩa tiếng Việt')); var vi = el('textarea', 'field'); vi.rows = 2; vi.value = it.vi; vi.name = 'vi'; l2.appendChild(vi); f.appendChild(l2);
       var enLabel=el('label','flabel nhi-english-edit-field');enLabel.appendChild(el('span',null,'Tiếng Anh'));var en=el('textarea','field');en.name='en';en.lang='en';en.rows=1;var enEntry=window.NHI_ENGLISH?window.NHI_ENGLISH.entry(it.id,it.vi,it.ko):{};en.value=enEntry.en||'';enLabel.appendChild(en);f.appendChild(enLabel);
-       var ipaLabel=el('label','flabel nhi-ipa-edit-field');ipaLabel.appendChild(el('span',null,'Phiên âm IPA'));var ipaInput=el('input','field');ipaInput.name='ipa';ipaInput.type='text';ipaInput.lang='en';ipaInput.autocomplete='off';ipaInput.value=String(enEntry.ipa||'').replace(/^\//,'').replace(/\/$/,'');ipaLabel.appendChild(ipaInput);f.appendChild(ipaLabel);
+       var ipaLabel=el('label','flabel nhi-ipa-edit-field');ipaLabel.appendChild(el('span',null,'Phiên âm IPA'));var ipaInput=el('textarea','field');ipaInput.name='ipa';ipaInput.rows=1;ipaInput.lang='en';ipaInput.autocomplete='off';ipaInput.value=String(enEntry.ipa||'').replace(/^\//,'').replace(/\/$/,'');ipaLabel.appendChild(ipaInput);f.appendChild(ipaLabel);
       var nl=el('label','flabel nhi-editor-note');nl.appendChild(el('span',null,'Ghi chú tiếng Hàn'));var notes=el('textarea','field');notes.name='note';notes.rows=3;notes.value=(val('note',it.id)||{}).text||it.note||'';nl.appendChild(notes);f.appendChild(nl);
       var nc=el('input');nc.type='hidden';nc.name='noteColor';nc.value=(val('note',it.id)||{}).color||'#dbeefe';f.appendChild(nc);
       vi.parentElement.after(nl);
@@ -5806,12 +5820,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var editorMain=el('div','nhi-editor-main-grid');
       [l1,l2,enLabel,ipaLabel].forEach(function(field){editorMain.appendChild(field);});
       f.insertBefore(editorMain,pl);
-      // Match the exact visible height of the IPA field on any screen.
-      // Long translations scroll horizontally instead of expanding the editor.
-      for(var prop of ['height','min-height','max-height']){
-        en.style.setProperty(prop,'44px','important');
-        ipaInput.style.setProperty(prop,'44px','important');
+      // Keep the IPA field compact until the user enters multiple lines.
+      function resizeIPA(){
+        ipaInput.style.setProperty('height','auto','important');
+        ipaInput.style.setProperty('height',Math.min(160,Math.max(44,ipaInput.scrollHeight+4))+'px','important');
       }
+      ipaInput.addEventListener('input',resizeIPA);
+      requestAnimationFrame(resizeIPA);
       en.style.setProperty('resize','none','important');
       en.style.setProperty('white-space','pre','important');
       en.style.setProperty('overflow-x','auto','important');
@@ -6046,7 +6061,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           hx.href='https://hvdic.thivien.net/whv/'+hanSearch.map(encodeURIComponent).join('%20');
           hx.target='_blank';hx.rel='noopener noreferrer';hx.lang='zh-Hant';
           hx.title='Bấm để tra trực tiếp '+hanTerm+' tại Từ điển Hán Nôm Thi Viện';
-          var spacedHanja=el('span','nhi-hanja-characters',hanTerm.replace(/\s+/g,''));
+          var spacedHanja=el('span','nhi-hanja-characters',hanTerm.replace(/[^\S\n]+/g,''));
           // Never insert separators between characters in the flashcard itself.
           hx.appendChild(spacedHanja);
           hx.appendChild(el('span','nhi-hanja-dash',' – '));
@@ -6295,6 +6310,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       legendOpen = false; flipping = false; anim = d > 0 ? 'next' : 'prev';
       readPlanFace(sess);haptic(6); saveSess(); render();
     }
+    function insertSessionCard(s,index,id){
+      s.queue.splice(index,0,id);
+      var shifted={};
+      Object.keys(s.picked).forEach(function(key){
+        var n=Number(key);shifted[n>=index?n+1:n]=s.picked[key];
+      });
+      s.picked=shifted;
+    }
     function rate(k) {
       if(!sess||ratingPending||sess.pos>=sess.queue.length)return;
       var s=sess,pos=s.pos,id=s.queue[pos],card=document.querySelector('#planBox .pcard');
@@ -6331,10 +6354,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         if((s.kind==='lesson'||s.kind==='free') && !s.again[id]){
           s.again[id]=1;
           var insertionIndex=Math.min(s.queue.length,pos+4);
-          s.queue.splice(insertionIndex,0,id);
-          var shifted={};Object.keys(s.picked).forEach(function(key){
-            var n=Number(key);shifted[n>=insertionIndex?n+1:n]=s.picked[key];
-          });s.picked=shifted;
+          insertSessionCard(s,insertionIndex,id);
         }
         put('rate',id,'hard');put('hard',id,addDays(today(),1));window.dispatchEvent(new CustomEvent('nhi:review',{detail:{id:id,grade:'hard',lesson:s.L&&s.L.id,practice:s.kind!=='lesson'}}));
         haptic([14,40,14]);saveSess();render();
@@ -6652,6 +6672,22 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       });
       return found?found[0]+': '+found[1]:'';
     }
+    function exampleCardTarget(){
+      var it=curItem(),session=sess,pos=sess&&sess.pos;
+      if(!it||!alive(it.id))throw Error('Hãy mở thẻ đang học trước khi nhấn giữ dấu +.');
+      return function(pair){
+        // A missing translation may have taken time. Never attach it to a different card.
+        if(sess!==session||sess.pos!==pos||curItem()?.id!==it.id||!alive(it.id)||ratingPending)
+          throw Error('Thẻ đang học đã thay đổi. Hãy nhấn giữ dấu + lần nữa.');
+        var lesson=LESSONS.find(function(L){return L.ownIds.includes(it.id);});
+        if(!lesson)throw Error('Không tìm thấy học phần của thẻ.');
+        var id=addVocabulary(lesson,pair.vi,pair.ko,it.topic,'',it.id);
+        insertSessionCard(sess,pos+1,id);
+        saveSess();
+        if(!sess.editing)render();
+        return true;
+      };
+    }
     function appendChatExample(raw) {
       var it=curItem();if(!it || !alive(it.id))return false;
       var rawText=String(raw||'').replace(/\r/g,'').trim();
@@ -6834,7 +6870,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     return {
       render: render, merge: merge, extras: applyExtras, follow: follow, active: function () { return !!sess; }, load: load, leave: function () { if (!page) leave(); }, route: route,
       home: home,setView:setViewV2,snapshot:snapshotV2,startLessonById:function(id){var L=BY_LESSON[id];if(L)startLesson(L);},startPractice:function(ids,title){start('free',ids,title||'Luyện tập');},openDailyCreator: openDailyCreator, summary: summary, onData: function (fn) { dataCb = fn; },
-      appendChatExample:appendChatExample,knownSelectionPair:knownSelectionPair,
+      exampleCardTarget:exampleCardTarget,appendChatExample:appendChatExample,knownSelectionPair:knownSelectionPair,
       ctx: function () { var it = curItem(); if (it) return { ko: it.ko, vi: it.vi, topic: it.topic, type: it.type }; return page && BY_LESSON[page] ? { lesson: BY_LESSON[page].title } : null; }
     };
   })();
@@ -7488,6 +7524,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     }
     function paintSetup(force) {
       var f = $('aiSetup'); if (force !== undefined) f.hidden = !force;
+      $('aiCfgBtn').setAttribute('aria-expanded',String(!f.hidden));
       var sel = $('aiProv');
       if (!sel.options.length) Object.keys(PROV).forEach(function (p) { var o = document.createElement('option'); o.value = p; o.textContent = PROV[p].name; sel.appendChild(o); });
       sel.value = cfg.p; $('aiKey').value = key(); $('aiModel').value = model();
@@ -7644,7 +7681,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       var generation=++aiOpenGeneration;
       if(aiPhone.matches){resetPhoneAI();phoneAIRatio=.5;fitPhoneAI();window.scrollTo(0,0);}
       document.body.classList.add('ai-open'); $('aiPanel').setAttribute('aria-hidden', 'false'); $('aiBtn').setAttribute('aria-pressed', 'true');
-      paintCtx(); paintQuick(); paintLog(); paintSetup(!key());
+      paintCtx(); paintQuick(); paintLog(); paintSetup(!aiPhone.matches && !key());
       if(aiPhone.matches){var app=document.querySelector('.app');if(app)app.scrollTop=0;schedulePhoneStudy();}
       if(!aiPhone.matches&&window.NHI_WINDOW_FX)window.NHI_WINDOW_FX.open($('aiPanel'),'ai');
       if(focusCard==='hotkey'){
@@ -7724,7 +7761,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       log.push({ r: 'me', t: text, c: ctx }); $('aiInput').value = ''; grow();
       if (!key()) {
         log.push({ r: 'ai', e: 1, n: 1, t: 'Chưa có mã API cho '+PROV[cfg.p].name+'. Mở Cài đặt AI và nhập mã của nhà cung cấp đang chọn. '+PROV[cfg.p].note, link: PROV[cfg.p].link });
-        saveLog(); paintLog('sent'); paintSetup(true); return;
+        saveLog(); paintLog('sent'); if(!aiPhone.matches)paintSetup(true); return;
       }
       busy = true; paintLog('sent');
       var msgs = log.filter(function (m) { return !m.e; }).slice(-12).map(function (m, i, arr) { return { r: m.r, t: (m.r === 'me' && m.c && i === arr.length - 1 ? '[' + m.c + ']\n\n' : '') + m.t }; });
@@ -7743,7 +7780,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       clearTimeout(note._noticeTimer);
       note._noticeTimer=setTimeout(function(){note.remove();},4600);
     }
-    function saveSelectedExample(raw){
+    function saveSelectedExample(raw,asCard){
+      var insert=asCard?PLAN.exampleCardTarget():null;
       var original=String(raw||'').replace(/\r/g,'').trim();
       if(!original)return Promise.resolve(false);
       var pair=window.NHI_EXAMPLE_PAIR&&window.NHI_EXAMPLE_PAIR(original);
@@ -7753,6 +7791,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       }
       function savePair(p){
         if(!p||!p.vi||!p.ko)return false;
+        if(insert)return insert(p);
         return PLAN.appendChatExample(String(p.vi).replace(/[.．。]+\s*$/,'')+': '+p.ko);
       }
       if(pair)return Promise.resolve(savePair(pair));
@@ -7778,6 +7817,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         if(!translated)throw new Error('AI chưa trả về đủ cặp Việt–Hàn. Hãy thử bấm + lại.');
         return savePair(translated);
       }).catch(function(err){
+        if(insert)throw err;
         showSelectedNoteMessage('Chưa thêm được ghi chú: '+String(err&&err.message||err).slice(0,150));
         return false;
       });
@@ -7887,7 +7927,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           return {value:parsed?parsed.vi+': '+parsed.ko:selected,paragraph:paragraph};
         }
         log.addEventListener('pointerdown',function(ev){
-          if(ev.pointerType==='mouse'&&ev.button!==0)return;
+          if(ev.target.closest('.nhi-add-to-note')||(ev.pointerType==='mouse'&&ev.button!==0))return;
           var selected=pairForSelection();
           if(!selected)return;
           state={id:ev.pointerId,x:ev.clientX,y:ev.clientY,ready:false, value:selected.value};
@@ -7965,7 +8005,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="backup-portable-v1.js"></script>
 <script src="nhi-ai-resize-v2.js?v=20261114-study-v7"></script>
 <script src="nhi-fireworks-v3.js?v=3"></script>
-<script src="study-update-v6.js?v=20261126-v146-1"></script>
+<script src="study-update-v6.js?v=160"></script>
 <script src="nhi-longpress-dictionary-v1.js?v=20261117"></script>
 <script src="nhi-interface-v5.js?v=20261114"></script>
 <script src="nhi-november-v15.js?v=20261126-v151"></script>
@@ -7976,7 +8016,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="nhi-card-controls-v8.js?v=20261124-v136-shared-height"></script>
 <script src="nhi-kitten-meow-v1.js?v=20261120-user-meow"></script>
 <script src="nhi-card-no-overlap-v1.js?v=20261115-safe-v1"></script>
-<script src="nhi-corner-v2.js?v=20261126-v152"></script>
+<script src="nhi-corner-v2.js?v=160"></script>
 <!-- NHI PATCH 22-11: dán nguyên khối này NGAY TRƯỚC </body> trong index.html -->
 <style id="nhi-patch-compact-v2">
 /* 1. Ảnh gần nội dung hơn, không phá layout một cột ở màn hình hẹp */
@@ -8859,7 +8899,7 @@ html body #planBox form.nhi-editor-window-v5 .nhi-hanja-input-grid>.nhi-hanja-fi
 html body #planBox form.nhi-editor-window-v5 .nhi-hanja-input-grid>.nhi-hanja-field>span {
   font-size:13px!important;font-weight:700!important;line-height:1.35!important;
 }
-html body #planBox form.nhi-editor-window-v5 .nhi-hanja-input-grid>.nhi-hanja-field>input {
+html body #planBox form.nhi-editor-window-v5 .nhi-hanja-input-grid>.nhi-hanja-field>textarea {
   display:block!important;min-width:0!important;width:100%!important;max-width:none!important;
   min-height:42px!important;padding:8px 10px!important;box-sizing:border-box!important;
   font-size:16px!important;line-height:1.25!important;
@@ -10446,5 +10486,26 @@ html body.ai-open.nhi-in-study.nhi-ai-study-compact-v150:not(.dictionary-open) #
 }
 html body.ai-open.nhi-in-study.nhi-ai-study-english-hidden-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.pfront .nhi-english-v5{display:none!important}
 html body.ai-open.nhi-in-study.nhi-ai-study-chrome-hidden-v150:not(.dictionary-open) #planBox .pcard.nhi-photo-centered-v157[data-nhi-shared-height="v136"]>.card-top{display:none!important}
+</style>
+<style id="nhi-card-lines-v160">
+/* Honor explicit breaks even inside highlighted phrases and in compact study mode. */
+#view-plan #planBox .pcard[data-nhi-card-id] .pfront :is(.answer.ko,.prompt,.vi-under,.nhi-hanja-characters,.nhi-hanja-reading,.nhi-en-translation,.nhi-en-ipa,.nhi-card-note),
+#view-plan #planBox .pcard[data-nhi-card-id] .pfront :is(.answer.ko,.prompt,.vi-under,.nhi-card-note,.nhi-en-translation) span {
+ white-space:pre-wrap!important;
+}
+#planBox form.nhi-editor-window-v5 :is(.nhi-ipa-edit-field,.nhi-hanja-field)>textarea.field{
+ display:block!important;width:100%!important;min-width:0!important;min-height:44px!important;max-height:160px!important;
+ padding:8px 10px!important;line-height:24px!important;box-sizing:border-box!important;white-space:pre-wrap!important;overflow:auto!important;
+}
+#aiPanel #aiSetup[hidden]{display:none!important}
+#aiPanel .nhi-add-to-note{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#nhiDictionary.nhi-dictionary-dock{padding-top:32px;box-sizing:border-box}
+#nhiDictionary>.nhi-dialog-head{left:6px;top:2px;width:28px}
+#nhiDictionary>.nhi-dialog-head button.nhi-dict-close{
+ display:grid!important;place-items:center;width:28px;height:28px;min-width:28px;min-height:28px;
+ padding:0;font:18px/1 var(--ui);box-shadow:none;
+}
+#nhiDictionary>.nhi-dictionary-external{right:6px;top:2px;width:28px;height:28px}
+#nhiDictionary>.nhi-dictionary-external svg{width:26px;height:26px}
 </style>
 </body></html>

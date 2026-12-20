@@ -334,12 +334,12 @@ function display(box,entry,id,vi,ko){
  },'en');}
  applyEnglishFont(box);
  const englishWordCount=englishTokens(en).length;
- box.classList.toggle('nhi-ipa-below',englishWordCount>=3);
+ box.classList.toggle('nhi-ipa-below',englishWordCount>=3||en.includes('\n')||ipa.includes('\n'));
  // Preserve an unbroken line for English meanings of exactly three words.
- box.classList.toggle('nhi-en-three-words',englishWordCount===3);
+ box.classList.toggle('nhi-en-three-words',englishWordCount===3&&!en.includes('\n'));
   // IPA eligibility is checked from word count every time a card rerenders.
   const span=box.querySelector('.nhi-en-ipa');
-  const eligible=eligibleForIPA(en);
+  const eligible=eligibleForIPA(en)||(entry?.source==='manual'&&!!ipa);
   box._englishText=en;
   box._ipaRevision=(box._ipaRevision||0)+1;
   span.dataset.manual=ipa?'true':'false';
@@ -380,7 +380,7 @@ function editEnglish(box,id,vi,ko) {
   var field=document.createElement('textarea');field.className='field';field.rows=2;field.value=clean(current.en);
   label.appendChild(field);form.appendChild(label);
   var labelIPA=document.createElement('label');labelIPA.textContent='Phiên âm IPA';
-  var ipa=document.createElement('input');ipa.className='field';ipa.type='text';ipa.value=clean(current.ipa);
+  var ipa=document.createElement('textarea');ipa.className='field';ipa.rows=2;ipa.value=clean(current.ipa);
   labelIPA.appendChild(ipa);form.appendChild(labelIPA);
   var formatting=window.NHI_STUDY?window.NHI_STUDY.editor(form,{en:field},current.format||{}):null;
   var actions=document.createElement('div');actions.className='nhi-en-edit-actions';
@@ -414,7 +414,7 @@ function fitEnglishWidth(box){
   const style=getComputedStyle(node);
   ctx.font=style.font||'16px sans-serif';
   const content=String(node.textContent||'').trim();
-  return content?ctx.measureText(content).width:0;
+  return content.split('\n').reduce((width,line)=>Math.max(width,ctx.measureText(line).width),0);
  }
  const t=box.querySelector('.nhi-en-translation'),ipa=box.querySelector('.nhi-en-ipa');
  // The two compared English sentences use exactly the main English font
