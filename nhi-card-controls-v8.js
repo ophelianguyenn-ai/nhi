@@ -63,15 +63,16 @@
    const caption=document.createElement('label'),select=document.createElement('select');
    select.id='nhi-editor-'+axis;select.className='field small';
    caption.htmlFor=select.id;caption.textContent=label+' cửa sổ';
-   select.add(new Option('Tự động',''));
+   select.add(new Option('Tự động','auto'));
    for(let n=min;n<=95;n+=5)select.add(new Option(n+'%',String(n)));
    select.add(new Option('98%','98'));
-   select.value=String(values[axis]||'');
-   if(select.selectedIndex<0)select.value='';
+   select.value=String(values[axis]||'auto');
+   if(select.selectedIndex<0)select.value='auto';
    function applySize(){
-    const n=Number(select.value);
+    const n=Number(select.value)||0;
     values[axis]=n;
-    style.setProperty('--nhi-editor-'+axis,n?n+unit:'');
+    if(n)style.setProperty('--nhi-editor-'+axis,n+unit);
+    else style.removeProperty('--nhi-editor-'+axis);
     if(axis==='height')style.setProperty('--nhi-editor-top',n?((100-n)/2)+'dvh':'');
    }
    select.addEventListener('change',()=>{

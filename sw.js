@@ -1,6 +1,6 @@
 // Offline support: network-first for GitHub Pages and static assets.
 // Fall back to cache only when offline. Different cache key forces eviction of earlier stale CSS/JS.
-const CACHE = 'nhi-corner-v163-editor-dictionary-feedback';
+const CACHE = 'nhi-corner-v164-editor-dictionary-feedback';
 const CORE = [
   'nhi-cover-icon-32.png','nhi-cover-icon-180.png','nhi-cover-icon-192.png','nhi-cover-icon-512.png',
   'nhi-flower-v135-32.png','nhi-flower-v135-180.png','nhi-flower-v135-192.png','nhi-flower-v135-512.png','manifest.webmanifest?v=135',
@@ -12,7 +12,7 @@ const CORE = [
   'nhi-cover-gif-player-v4.js','nhi-cover-gif-player-v4.css','luong-nhi-goc.gif',
   'nhi-romantic-cover-v5-1.js','nhi-romantic-cover-v5-1.css','nhi-luong-hands-at-sides-v5.svg',
   'nhi-demo-pixel-cover-v5-2.js','nhi-demo-pixel-cover-v5-2.css',
-  'nhi-solo-cover-v7.css','nhi-card-polish-v8.css','nhi-card-polish-v9.css','nhi-card-polish-v10.css','nhi-cover-palette-v12.css','nhi-card-controls-v8.js','nhi-card-controls-v8.js?v=163',
+  'nhi-solo-cover-v7.css','nhi-card-polish-v8.css','nhi-card-polish-v9.css','nhi-card-polish-v10.css','nhi-cover-palette-v12.css','nhi-card-controls-v8.js','nhi-card-controls-v8.js?v=164',
   'assets/romantic-demo/nhi-demo-original-pixels.png',
   'assets/romantic-demo/luong-demo-original-pixels.png',
   'assets/romantic-demo/luong-demo-head-v52.png',

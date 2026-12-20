@@ -45,9 +45,11 @@ async function checkMobileExamples(){
   const editor=await phone.$eval('form.editbox',f=>[f.offsetWidth,f.offsetHeight,getComputedStyle(f).overflowY]);
   console.log('EDITOR_SIZE',editor);
   assert(Math.abs(editor[0]-390*.85)<=1&&Math.abs(editor[1]-844*.65)<=1&&editor[2]==='auto','Editor dimensions');
-  await phone.select('#nhi-editor-width','');
-  await phone.select('#nhi-editor-height','');
-  assert(await phone.$eval('form.editbox',f=>f.offsetWidth>340),'Reset editor width');
+  await phone.select('#nhi-editor-width','auto');
+  await phone.select('#nhi-editor-height','auto');
+  await phone.waitForFunction(()=>document.querySelector('form.editbox').offsetWidth>340,{timeout:3000}).catch(async()=>{
+   throw Error('Reset editor width '+await phone.$eval('form.editbox',f=>JSON.stringify([f.offsetWidth,getComputedStyle(f).width,getComputedStyle(f).getPropertyValue('--nhi-editor-width'),document.querySelector('#nhi-editor-width').value,innerWidth])));
+  });
   await phone.evaluate(()=>{
    const form=document.querySelector('form.editbox');
    for(const [lang,value] of Object.entries({ko:'학교에\n가요',vi:'Đi\nhọc',en:'Go to\nschool'})){
