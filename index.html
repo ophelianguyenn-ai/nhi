@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi" data-nhi-build="161">
+<html lang="vi" data-nhi-build="162">
 <head>
 <script id="nhi-explicit-calendar-route-v143">
 (function(){
@@ -646,7 +646,7 @@ section:not([hidden]) > .quiz, section:not([hidden]) > #cardWrap, .list > .row:n
 }
 </style>
 
-<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=160"></script><script src="recorded-voices-v11.js?v=159"></script>
+<script src="nhi-chat-voice-v1.js?v=20261117"></script><script src="hanja-v9.js?v=12"></script><script src="hanja-extra-v12.js"></script><script src="card-images-v11.js?v=20261202-v157"></script><script src="nhi-google-images-v1.js?v=20261114-study-v7"></script><script src="nhi-hard-minimal-v1.js?v=20261120-in-card-v2"></script><script src="nhi-verified-pairs-20261117.js?v=1"></script><script src="nhi-daily-pairs.js?v=20261119-micro-v1"></script><script src="nhi-all-lesson-pairs-v6.js?v=20261121-refined-51"></script><script src="nhi-lesson-20261121-segments-v1.js?v=20261122-reviewed-24"></script><script src="nhi-phrases-v5.js?v=20261121-refined"></script><script src="nhi-english-data-v6.js?v=20261113-reviewed-173"></script><script src="nhi-english-v5.js?v=162"></script><script src="recorded-voices-v11.js?v=159"></script>
 <script src="qrcode.js" defer></script>
 <link rel="stylesheet" href="nhi-seven-fixes-20261117.css?v=1"><link rel="stylesheet" href="refresh-v9.css?v=13"><link rel="stylesheet" href="study-enhancements-v13.css?v=14"><link rel="stylesheet" href="nhi-updates-v1.css?v=1"><link rel="stylesheet" href="nhi-ai-resize-v2.css?v=1"><link rel="stylesheet" href="nhi-study-motion-v3.css?v=3"><link rel="stylesheet" href="nhi-interface-v4.css?v=4"><link rel="stylesheet" href="nhi-interface-v5.css?v=20261113-rollback-stable-v1"><link rel="stylesheet" href="nhi-seasons-v1.css?v=20261113-cartoon-soft-1">
 <link rel="stylesheet" href="nhi-living-garden-v1.css?v=20261113-cartoon-butterflies-v1">
@@ -9951,21 +9951,31 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
  function save(){try{localStorage.setItem(key,JSON.stringify(pref));}catch(_){}apply();schedule();if(document.fonts)document.fonts.ready.then(schedule);}
  const mobile=matchMedia('(max-width:700px)');
  const old=new WeakMap();const active=new Set();
+ function autoEnabled(){return mobile.matches?pref.auto:pref.desktopAuto;}
+ // English has its own width fitter. Apply the preference before it measures
+ // word widths so delayed translations and comparison text use the same size.
+ window.nhiAutoEnglishSize=(box,base)=>{
+  if(!autoEnabled())return base;
+  const card=box.closest('.pcard');
+  const width=card?.clientWidth||innerWidth;
+  const height=card?parseFloat(getComputedStyle(card).minHeight):0;
+  const available=Math.min(width/340,(height||430)/320);
+  const automatic=Math.round(base*Math.max(.75,Math.min(1,available)));
+  return Math.max(12,Math.min(72,Math.round(automatic*percent.en/100)));
+ };
+ let lastEnglish='';
  function restore(el){
   const o=old.get(el);if(!o)return;
   if(el.style.getPropertyValue('font-size')===o.applied){
    if(o.value)el.style.setProperty('font-size',o.value,o.priority);
    else el.style.removeProperty('font-size');
   }
-  if(el.matches('.nhi-en-translation')&&el.isConnected)
-   el.closest('.nhi-english-v5')?.style.setProperty('--nhi-comparison-english-size',getComputedStyle(el).fontSize);
   old.delete(el);active.delete(el);
  }
- function visible(el){return el&&!el.closest('[hidden]')&&el.getClientRects().length&&el.clientWidth>0;}
- const selector='#planBox .pcard .pfront :is(.prompt:not(.small),.answer.ko,.vi-under,.nhi-en-translation),#cPrompt:not(.small),#cAnswer';
+ function visible(el){return el&&el.getClientRects().length&&el.offsetWidth>0;}
+ const selector='#planBox .pcard .pfront :is(.prompt:not(.small),.answer.ko,.vi-under),#cPrompt:not(.small),#cAnswer';
  function sizeKey(el){
   if(el.matches('.ko'))return 'ko';
-  if(el.matches('.nhi-en-translation'))return 'en';
   return el.matches('.prompt')?'viFront':'viBack';
  }
  function fit(el){
@@ -9978,7 +9988,7 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   const cs=getComputedStyle(el),cardStyle=getComputedStyle(card);
   const base=parseFloat(cs.fontSize)||26;
   const min=Math.max(12,Math.min(base,Math.round(base*.55)));
-  const secondary=lang==='viBack'||lang==='en';
+  const secondary=lang==='viBack';
   const max=Math.min(72,Math.max(min,Math.round(base*(secondary||compact?1:1.65))));
   const pad=(parseFloat(cardStyle.paddingTop)||0)+(parseFloat(cardStyle.paddingBottom)||0);
   const stableHeight=parseFloat(cardStyle.minHeight)||Math.min(card.clientHeight,Math.max(220,innerHeight*.65));
@@ -10016,13 +10026,12 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   const automatic=Math.max(12,best-(secondary||compact?0:8));
   let target=Math.min(72,Math.max(12,Math.round(automatic*percent[lang]/100)));
   // The split view reserves space for chat. Keep the text within that pane.
-  if(compact&&lang!=='en'){
+  if(compact){
    const cap=parseFloat(cs.getPropertyValue(lang==='ko'?'--nhi-phone-ko-limit':'--nhi-phone-vi-limit'));
    if(cap)target=Math.min(target,cap);
   }
   while(target>12&&!test(target))target--;
   original.applied=target+'px';el.style.setProperty('font-size',original.applied,'important');
-  if(lang==='en')el.closest('.nhi-english-v5').style.setProperty('--nhi-comparison-english-size',original.applied);
   old.set(el,original);active.add(el);
  }
  let frame=0;
@@ -10030,7 +10039,10 @@ html body #planBox .pcard .answer.ko,html body #cAnswer.ko{
   frame=0;
   // Always measure against the unscaled card so repeated refreshes never compound.
   for(const el of Array.from(active))restore(el);
-  if(!(mobile.matches?pref.auto:pref.desktopAuto))return;
+  const card=document.querySelector('#planBox .pcard');
+  const signature=[autoEnabled(),percent.en,card?.dataset.nhiCardId,card?.clientWidth,card&&getComputedStyle(card).minHeight,card?.dataset.nhiCardFace].join('/');
+  if(signature!==lastEnglish){lastEnglish=signature;window.NHI_ENGLISH?.refit();}
+  if(!autoEnabled())return;
   const targets=Array.from(document.querySelectorAll(selector)).filter(visible);
   // Reserve the supporting lines first, then fit Korean into the remaining space.
   targets.sort((a,b)=>Number(sizeKey(a)==='ko')-Number(sizeKey(b)==='ko'));

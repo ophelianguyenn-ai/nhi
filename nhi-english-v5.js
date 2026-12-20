@@ -304,7 +304,8 @@ function applyEnglishFont(box){
  try{globalUpdated=Number(localStorage.getItem('nhi-card-global-en-revision-v1')||0);}catch(e){}
  const rootSize=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nhi-effective-en'));
  const globalSize=Number.isFinite(rootSize)&&rootSize>=12?rootSize:22;
- const chosen=local>=12&&local<=72&&(!globalUpdated||localUpdated>globalUpdated)?local:globalSize;
+ const base=local>=12&&local<=72&&(!globalUpdated||localUpdated>globalUpdated)?local:globalSize;
+ const chosen=window.nhiAutoEnglishSize?.(box,base)??base;
  // Explicit inline important size wins over old CSS and nested note styles.
  translation.style.setProperty('font-size',chosen+'px','important');
  // Global English bold must be reversible, including selectable word spans.

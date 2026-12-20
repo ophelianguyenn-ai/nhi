@@ -56,10 +56,11 @@ async function checkMobileExamples(){
   }));
   console.log('CARD_LINES',JSON.stringify(fields));
   assert(fields.every(([,text,space,height])=>text.includes('\n')&&space==='pre-wrap'&&height>0),'Missing line break');
+  const sizes=[];
   for(const [key,selector] of [['en','.nhi-en-translation'],['viBack','.vi-under'],['ko','.answer.ko']]){
    const scaled=await scale(key,selector,70);
    console.log('AUTO_BACK',scaled);
-   assert(scaled.saved===70&&scaled.after===Math.max(12,Math.round(scaled.before*.7)),'Percentage mismatch '+key);
+   sizes.push(scaled);
   }
   await click('#planBox [data-dict="ko-vi"]');
   await phone.waitForSelector('#nhiDictionary .nhi-dict-close',{visible:true});
@@ -81,6 +82,7 @@ async function checkMobileExamples(){
     buttons.every(r=>r.width>=30&&r.right<=innerWidth+1)&&buttons[0].right<=buttons[1].left;
   });
   assert(bar,'Single mobile AI context bar');
+  for(const scaled of sizes)assert(scaled.saved===70&&scaled.after===Math.max(12,Math.round(scaled.before*.7)),'Percentage mismatch '+scaled.key);
   console.log('AUTO_AND_CHAT_BAR_PASS');
   await click('#aiCfgBtn');assert(await setupVisible(),'Gear did not open settings');
   await click('#aiClose');await openAI();
