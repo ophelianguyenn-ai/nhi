@@ -1,4 +1,4 @@
-name: Check Ban Mai for 17 December only
+name: Retry Ban Mai for 17 December only
 on:
   push:
     branches: [audio/banmai-20261217-retry-1222]
@@ -26,7 +26,9 @@ jobs:
           FPT_MARKETPLACE_API_KEY: ${{ secrets.FPT_MARKETPLACE_API_KEY }}
         run: |
           PYTHONPATH=scripts python - <<'PY'
-          import asyncio, os
+          import asyncio, os, io, json, hashlib
+          from mutagen.mp3 import MP3
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
           import generate_daily_audio as app
           import daily_sync as sync
           if not os.getenv('FPT_MARKETPLACE_API_KEY', '').strip():
@@ -36,19 +38,51 @@ jobs:
           cards = dates[date]
           if not 1 <= len(cards) <= 119:
               raise SystemExit('Check lesson size')
-          queue = list(dict.fromkeys(vi for vi, ko in cards))
+          def read_entries():
+              entries = {}
+              for name, row in json.loads(app.engine.MANIFEST.read_text()).items():
+                  if name[:3] in ('vi|', 'ko|') and app.valid(row):
+                      k = sync.key(name[:2],name[3:])
+                      if k not in entries or app.engine.current_entry(row, name[:2]):
+                          entries[k] = row
+              private = json.loads(app.INDEX.read_text())
+              for pair in cards:
+                  for k in pair:
+                      row = private.get(sync.token(k))
+                      if k not in entries and app.valid(row):
+                          entries[k] = row
+              return entries
+          before = read_entries()
+          queue = list(dict.fromkeys(vi for vi, ko in cards if vi not in before))
+          print('Missing Vietnamese cards:',sum(vi not in before for vi,ko in cards),'unique:',len(queue),flush=True)
+          print('Korean cards present:',sum(ko in before for vi,ko in cards),flush=True)
           app.read_sync = lambda: None
-          app.gather = lambda _: ({date: cards}, public, queue)
-          os.environ['NHI_VI_DAILY_LIMIT'] = str(len(queue))
+          app.gather = lambda _: ({},public,queue)
+          os.environ['NHI_VI_DAILY_LIMIT'] = str(max(1,len(queue)))
           generate = app.engine._generate
           async def strict(lang, phrase, path, key):
               assert lang == 'vi' and app.engine.VOICE[lang] == 'std_banmai'
               try:
-                  return await generate(lang, phrase, path, key)
+                  duration = await generate(lang, phrase, path, key)
+                  if not getattr(strict, 'verified', False):
+                      print('First Ban Mai MP3 verified', flush=True)
+                      strict.verified = True
+                  return duration
               except Exception as exc:
                   raise SystemExit('Ban Mai stopped: %s %s' % (type(exc).__name__, getattr(exc,'code',''))) from None
           app.engine._generate = strict
           asyncio.run(app.main())
+          entries = read_entries()
+          for k in queue:
+              row = entries[k]
+              assert app.engine.current_entry(row, 'vi')
+              raw = (app.ROOT / row['src']).read_bytes()
+              if row['src'].endswith('.bin'):
+                  aes = AESGCM(hashlib.sha256(('nhi-clip-v1|'+k).encode()).digest())
+                  raw = aes.decrypt(raw[:12],raw[12:],None)
+              assert abs(MP3(io.BytesIO(raw)).info.length - row['end']) < .05
+          print('Verified Ban Mai cards:',sum(app.engine.current_entry(entries.get(vi),'vi') for vi,ko in cards),'of',len(cards))
+          print('Missing Vietnamese after:',sum(vi not in entries for vi,ko in cards))
           PY
       - name: Keep verified clips on this branch only
         run: |
