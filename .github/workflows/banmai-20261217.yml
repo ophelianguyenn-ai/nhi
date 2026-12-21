@@ -1,0 +1,61 @@
+name: Check Ban Mai for 17 December only
+on:
+  push:
+    branches: [audio/banmai-20261217-retry-1222]
+    paths: [.github/workflows/banmai-20261217.yml]
+permissions:
+  contents: write
+concurrency:
+  group: nhi-voice-audio-generation
+  cancel-in-progress: false
+jobs:
+  lesson:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Run Ban Mai for 17 December only'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install 'mutagen>=1.47,<2' 'cryptography>=44,<51'
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - name: Fill only missing Ban Mai recordings and stop at first error
+        env:
+          FPT_MARKETPLACE_API_KEY: ${{ secrets.FPT_MARKETPLACE_API_KEY }}
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import asyncio, os
+          import generate_daily_audio as app
+          import daily_sync as sync
+          if not os.getenv('FPT_MARKETPLACE_API_KEY', '').strip():
+              raise SystemExit('Missing FPT credential')
+          date = '2026-12-17'
+          dates, public, _ = sync.gather(sync.read_sync())
+          cards = dates[date]
+          if not 1 <= len(cards) <= 119:
+              raise SystemExit('Check lesson size')
+          queue = list(dict.fromkeys(vi for vi, ko in cards))
+          app.read_sync = lambda: None
+          app.gather = lambda _: ({date: cards}, public, queue)
+          os.environ['NHI_VI_DAILY_LIMIT'] = str(len(queue))
+          generate = app.engine._generate
+          async def strict(lang, phrase, path, key):
+              assert lang == 'vi' and app.engine.VOICE[lang] == 'std_banmai'
+              try:
+                  return await generate(lang, phrase, path, key)
+              except Exception as exc:
+                  raise SystemExit('Ban Mai stopped: %s %s' % (type(exc).__name__, getattr(exc,'code',''))) from None
+          app.engine._generate = strict
+          asyncio.run(app.main())
+          PY
+      - name: Keep verified clips on this branch only
+        run: |
+          git add -- audio/ audio-manifest.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Ban Mai recordings for 17 December'
+            git push origin HEAD:"$GITHUB_REF"
+          fi
