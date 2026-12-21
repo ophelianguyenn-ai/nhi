@@ -1,4 +1,4 @@
-name: Complete missing Ban Mai and InJoon recordings
+name: Finish calendar recordings with browser matching
 on:
   push:
     branches: [audio/complete-vi-ko-20261222]
@@ -27,6 +27,8 @@ jobs:
         env:
           FPT_MARKETPLACE_API_KEY: ${{ secrets.FPT_MARKETPLACE_API_KEY }}
         run: |
+          git fetch --no-tags --depth=1 origin e0368926689090c09247ee47df36c7960602bc0f
+          git restore --source=FETCH_HEAD -- audio/calendar/edge-injoon-v1/672e333602b0214af701acf44d9446a7e15d2e1044788ca7a370e727c4fa2ceb.bin
           PYTHONPATH=scripts python - <<'PY'
           import ast, asyncio, hashlib, io, json, os, re, subprocess, tempfile, time
           from pathlib import Path
@@ -68,7 +70,10 @@ jobs:
           manifest=json.loads(engine.MANIFEST.read_text())
           calendar=json.loads(app.INDEX.read_text())
           def norm(k):
-              return sync.key(k[:2],k[3:]).rstrip('.!?。？！').strip()
+              import unicodedata
+              value=unicodedata.normalize('NFC',k[3:]).strip()
+              value=re.sub(r'\([^()]*\)|（[^（）]*）|\[[^\[\]]*\]|【[^【】]*】|\{[^{}]*\}', ' ', value)
+              return k[:3]+re.sub(r'\s+', ' ',value).rstrip('.!?。？！').strip()
           def index():
               lookup={}
               for name,row in manifest.items():
@@ -109,6 +114,7 @@ jobs:
               last=0
               for k in queue:
                   if good(k):continue
+                  assert not any(engine.current_entry(r,k[:2]) and app.valid(r) for r in (manifest.get(k),calendar.get(sync.token(k))))
                   lang,phrase=k[:2],k[3:]
                   if not 1<=len(phrase)<=5000:continue
                   if lang=='vi':
