@@ -1,0 +1,157 @@
+name: Complete missing Ban Mai and InJoon recordings
+on:
+  push:
+    branches: [audio/complete-vi-ko-20261222]
+    paths: [.github/workflows/complete-voices-20261222.yml]
+permissions:
+  contents: write
+concurrency:
+  group: nhi-voice-audio-generation
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Fill missing Vietnamese and Korean lesson audio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install 'mutagen>=1.47,<2' 'cryptography>=44,<51' 'edge-tts>=7,<8'
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Verify active cards and fill missing recordings
+        env:
+          FPT_MARKETPLACE_API_KEY: ${{ secrets.FPT_MARKETPLACE_API_KEY }}
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import ast, asyncio, hashlib, io, json, os, re, subprocess, tempfile, time
+          from pathlib import Path
+          from collections import defaultdict
+          from urllib.request import urlopen
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          from mutagen.mp3 import MP3
+          import generate_daily_audio as app
+          import generate_selected_voices as engine
+          import daily_sync as sync
+          
+          key = os.environ.pop('FPT_MARKETPLACE_API_KEY','')
+          assert key.strip() and engine.VOICE == {'vi':'std_banmai','ko':'ko-KR-InJoonNeural'}
+          dates, public, _ = sync.gather(sync.read_sync())
+          html = Path('index.html').read_text()
+          url, code = re.search(r"var SYNC_PRESET = \{ url: '(https://[a-z0-9.-]+\.firebasedatabase\.app)', code: '([a-zA-Z0-9_-]+)'",html).groups()
+          def read(section):
+              with urlopen(f'{url}/sync/{code}/{section}.json', timeout=35) as r:
+                  return json.load(r) or {}
+          custom, decks = read('c'), read('d')
+          raw = ast.literal_eval(re.sub(r'(?m)^    (\w+):',r"    '\1':",html.split('var RAW = ',1)[1].split('\n  };')[0]+'\n}'))
+          cards = {f'{deck}-{i}':(deck,r[1],r[2]) for deck,rows in raw.items() for i,r in enumerate(rows)}
+          for cid,r in custom.items():
+              if not isinstance(r,dict): continue
+              if r.get('del'):
+                  cards.pop(cid,None)
+                  continue
+              deck,vi,ko=cards.get(cid,('',None,None))
+              d=r.get('deck')
+              if d in raw or (d in decks and decks[d].get('name') and not decks[d].get('del')): deck=d
+              if deck and (r.get('vi') or vi) and (r.get('ko') or ko):
+                  cards[cid]=(deck,r.get('vi') or vi,r.get('ko') or ko)
+          topics=defaultdict(list)
+          for deck,vi,ko in cards.values():
+              topics[deck].append((sync.key('vi',str(vi)),sync.key('ko',str(ko))))
+          groups=[dates[d] for d in sorted(dates,reverse=True)]+list(topics.values())
+          pairs=[p for group in groups for p in group]
+          order=list(dict.fromkeys(k for p in pairs for k in p if k[3:].strip()))
+          manifest=json.loads(engine.MANIFEST.read_text())
+          calendar=json.loads(app.INDEX.read_text())
+          def norm(k):
+              return sync.key(k[:2],k[3:]).rstrip('.!?。？！').strip()
+          def index():
+              lookup={}
+              for name,row in manifest.items():
+                  if name[:3] in ('vi|','ko|'):
+                      n=norm(name)
+                      if n not in lookup or engine.current_entry(row,name[:2]):
+                          lookup[n]=row
+              return lookup
+          lookup=index()
+          def resolve(k):
+              return manifest.get(k) or lookup.get(norm(k)) or calendar.get(sync.token(k))
+          def good(k):
+              row=resolve(k)
+              return engine.current_entry(row,k[:2]) and app.valid(row)
+          def report(stage):
+              todo=set(k for k in order if not good(k))
+              stats=[sum(k in todo for k in col) for col in zip(*pairs)]
+              print(stage,'dates',len(dates),'dated cards',sum(map(len,dates.values())),'topics',len(topics),'topic cards',len(cards),'gaps vi ko',stats,'unique',len(todo),'blank',sum(not k[3:] for p in pairs for k in p),flush=True)
+              print(stage,'affected dates and topics',*[sum(any(k in todo for p in group for k in p) for group in parts) for parts in (dates.values(),topics.values())],flush=True)
+              for d in sorted(dates,reverse=True):
+                  gaps=[sum(k in todo for k in col) for col in zip(*dates[d])]
+                  if any(gaps):print(stage,d,len(dates[d]),*gaps,flush=True)
+              return todo
+          needed=report('Before')
+          queue=[k for k in order if k in needed]
+          print('Unique vi ko',*[sum(k.startswith(lang+'|') for k in queue) for lang in ('vi','ko')],flush=True)
+          counts={'vi':0,'ko':0}
+          def git(*args):
+              subprocess.run(['git',*args],check=True,stdout=subprocess.DEVNULL)
+          def save():
+              app.write(engine.MANIFEST,manifest)
+              app.write(app.INDEX,calendar)
+              git('add','--','audio/','audio-manifest.json')
+              if subprocess.run(['git','diff','--cached','--quiet']).returncode==1:
+                  git('commit','-m',f"Verified audio: {counts['vi']} Ban Mai, {counts['ko']} InJoon of {len(queue)} needed")
+                  git('push','origin','HEAD:'+os.environ['GITHUB_REF'])
+          async def fill():
+              last=0
+              for k in queue:
+                  if good(k):continue
+                  lang,phrase=k[:2],k[3:]
+                  if not 1<=len(phrase)<=5000:continue
+                  if lang=='vi':
+                      await asyncio.sleep(max(0,1.0-(time.monotonic()-last)))
+                      last=time.monotonic()
+                  with tempfile.TemporaryDirectory() as tmp:
+                      mp=Path(tmp)/'voice.mp3'
+                      t=phrase.ljust(3,'.') if lang=='vi' else phrase
+                      dur=await asyncio.wait_for(engine._generate(lang,t,mp,key if lang=='vi' else ''),timeout=150)
+                      data=mp.read_bytes()
+                      is_public=k in public or k in manifest
+                      if is_public:
+                          dest=engine.target_path(lang,phrase)
+                      else:
+                          dest=engine.ROOT/'audio'/'calendar'/engine.VOICE_DIR[lang]/(sync.token(k)+'.bin')
+                          data=sync.seal(data,k)
+                      dest.parent.mkdir(parents=True,exist_ok=True)
+                      dest.write_bytes(data)
+                      raw=dest.read_bytes()
+                      if not is_public:
+                          aes=AESGCM(hashlib.sha256(('nhi-clip-v1|'+k).encode()).digest())
+                          raw=aes.decrypt(raw[:12],raw[12:],None)
+                      assert abs(MP3(io.BytesIO(raw)).info.length-dur)<.05
+                      row=dict(src=dest.relative_to(engine.ROOT).as_posix(),start=0,end=dur,provider=engine.PROVIDER[lang],voice=engine.VOICE[lang])
+                      if is_public:
+                          manifest[k]=row
+                          lookup[norm(k)]=row
+                      else:
+                          calendar[sync.token(k)]=row
+                      counts[lang]+=1
+                      assert good(k)
+                  if sum(counts.values())%100==0 or sum(counts.values())==10:
+                      save()
+          try:
+              asyncio.run(fill())
+          except Exception as exc:
+              print('Stopped at first error',type(exc).__name__,getattr(exc,'code',''),flush=True)
+              save()
+              report('Partial')
+              raise SystemExit(1) from None
+          save()
+          lookup=index()
+          print('Generated',counts,flush=True)
+          remaining=report('After')
+          assert not remaining
+          PY
