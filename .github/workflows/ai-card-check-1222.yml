@@ -1,0 +1,317 @@
+name: Test chat settings and bilingual flashcards
+on:
+  push:
+    branches: [fix/ai-plus-20261222]
+    paths: [.github/workflows/ai-card-check-1222.yml]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply only the UI patch on this test branch
+        run: |
+          git apply --unidiff-zero <<'PATCH'
+          --- a/index.html
+          +++ b/index.html
+          @@ -4188 +4188 @@
+          -        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:r.after?'s':'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,note:String(r.note||'')};
+          +        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:r.after?'s':'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,koFirst:!!r.koFirst,note:String(r.note||'')};
+          @@ -4205 +4205 @@
+          -      if(after)record.after=after;
+          +      if(after){record.after=after;record.koFirst=true;}
+          @@ -4836,2 +4836,2 @@
+          -          var content = el('p', sess.flipped ? 'answer ko' : 'prompt', sess.flipped ? it.ko : it.vi);
+          -          content.lang = sess.flipped ? 'ko' : 'vi';
+          +          var content = el('p', sess.flipped ? 'answer ko' : 'prompt', showsKorean(sess,it) ? it.ko : it.vi);
+          +          content.lang = showsKorean(sess,it) ? 'ko' : 'vi';
+          @@ -4840 +4840 @@
+          -          if(sess.flipped)backup.appendChild(el('p','vi-under',it.vi));
+          +          if(sess.flipped&&!it.koFirst)backup.appendChild(el('p','vi-under',it.vi));
+          @@ -6050 +6050 @@
+          -      ci.appendChild(ibtn('iconbtn sm', 'vol', function () { toggleSpeech(s.flipped ? it.ko : it.vi, s.flipped ? 'ko-KR' : 'vi-VN'); }, 'Phát âm / Dừng mặt thẻ hiện tại (L)'));
+          +      ci.appendChild(ibtn('iconbtn sm', 'vol', function () { toggleSpeech(showsKorean(s,it) ? it.ko : it.vi, showsKorean(s,it) ? 'ko-KR' : 'vi-VN'); }, 'Phát âm / Dừng mặt thẻ hiện tại (L)'));
+          @@ -6070 +6070,5 @@
+          -      if (s.flipped) {
+          +      if(it.koFirst){
+          +        var side=showsKorean(s,it)?'ko':'vi';
+          +        var face=hlText(el('p',side==='ko'?'prompt ko':'answer vi'),it,side,false);
+          +        face.lang=side;f.appendChild(face);
+          +      } else if (s.flipped) {
+          @@ -6291,0 +6296 @@
+          +    function showsKorean(s,it){return !!s.flipped!==!!it.koFirst;}
+          @@ -6296 +6301 @@
+          -      if(state.autoVi)speak(s.flipped?it.ko:it.vi,s.flipped?'ko-KR':'vi-VN');
+          +      if(state.autoVi)speak(showsKorean(s,it)?it.ko:it.vi,showsKorean(s,it)?'ko-KR':'vi-VN');
+          @@ -6303 +6308 @@
+          -      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(sess.flipped?item.ko:item.vi,sess.flipped?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
+          +      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(showsKorean(sess,item)?item.ko:item.vi,showsKorean(sess,it)?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
+          @@ -6881 +6886 @@
+          -      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(sess.flipped?it.ko:it.vi,sess.flipped?'ko-KR':'vi-VN'); }
+          +      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(showsKorean(sess,it)?it.ko:it.vi,showsKorean(sess,it)?'ko-KR':'vi-VN'); }
+          @@ -7748 +7753,2 @@
+          -      if(aiPhone.matches){resetPhoneAI();phoneAIRatio=.5;fitPhoneAI();window.scrollTo(0,0);}
+          +      resetPhoneAI();
+          +      if(aiPhone.matches){phoneAIRatio=.5;fitPhoneAI();window.scrollTo(0,0);}
+          @@ -7750 +7756 @@
+          -      paintCtx(); paintQuick(); paintLog(); paintSetup(!aiPhone.matches && !key());
+          +      paintCtx(); paintQuick(); paintLog(); paintSetup(false);
+          @@ -7830 +7836 @@
+          -        saveLog(); paintLog('sent'); if(!aiPhone.matches)paintSetup(true); return;
+          +        saveLog(); paintLog('sent'); return;
+          @@ -7849 +7855 @@
+          -    function saveSelectedExample(raw,asCard){
+          +    function saveSelectedExample(raw,asCard,parsedPair){
+          @@ -7853 +7859 @@
+          -      var pair=window.NHI_EXAMPLE_PAIR&&window.NHI_EXAMPLE_PAIR(original);
+          +      var pair=parsedPair||window.NHI_EXAMPLE_PAIR&&window.NHI_EXAMPLE_PAIR(original);
+          @@ -8085 +8091 @@
+          -<script src="nhi-corner-v2.js?v=160"></script>
+          +<script src="nhi-corner-v2.js?v=168"></script>
+          @@ -9576,0 +9583 @@
+          +    if(type==='ai')animation.cancel();
+          @@ -10637 +10644,6 @@
+          -#aiPanel #aiSetup[hidden]{display:none!important}
+          +#aiPanel #aiSetup[hidden],body:not(.ai-open) #aiPanel{display:none!important}
+          +body.ai-open #aiPanel{z-index:10010;transition:none!important}
+          +#aiPanel #aiLog .nhi-add-to-note{touch-action:none!important;-webkit-touch-callout:none!important}
+          +@media (pointer:coarse),(max-width:700px){
+          + #aiPanel #aiLog .nhi-add-to-note{flex:0 0 42px!important;width:42px!important;min-height:42px!important;height:42px!important;font-size:21px!important}
+          +}
+          --- a/nhi-corner-v2.js
+          +++ b/nhi-corner-v2.js
+          @@ -327,5 +327,6 @@
+          - return String(text||'').replace(/^[\s*•\-–]+/,'')
+          -  .replace(/^(?:ví\s*dụ|vd|example|câu|예문)\s*(?:số\s*)?\d+\s*[.:：)－–-]?\s*/iu,'')
+          -  .replace(/^\d+[.)-]\s*/u,'')
+          -  .replace(/^(?:tiếng\s*việt|vietnamese|vi|vn|tiếng\s*hàn|korean|kr|ko)\s*[:：]\s*/iu,'')
+          -  .trim();
+          + return String(text||'').normalize('NFC').replace(/[*\x60]/g,'').trim()
+          +  .replace(/^(?:[•▪▶\-–→➜✅📌]+\s*|\d+[.)]\s+|\(\d+\)\s*)+/u,'')
+          +  .replace(/^(?:câu\s*ví\s*dụ|ví\s*dụ|vd|example|예문|예시|câu(?=\s*\d))\s*(?:số\s*)?\d*\s*[.:：)－–-]\s*/iu,'')
+          +  .replace(/^(?:🇰🇷|🇻🇳)\s*/u,'')
+          +  .replace(/^(?:tiếng\s*việt|vietnamese|vi|vn|tiếng\s*hàn|korean|kr|ko|한국어|베트남어|nghĩa(?:\s*tiếng Việt)?|dịch|hàn|việt)\s*[:：-]\s*/iu,'')
+          +  .replace(/^[“"「](.*)[”"」]$/u,'$1').trim();
+          @@ -335,4 +336,3 @@
+          - if(!raw)return null;
+          - const hasKo=s=>/[가-힣]/u.test(s);
+          - const hasVi=s=>/[a-zA-ZÀ-ỹ]/u.test(s);
+          - function makePair(a,b){
+          + const ko=s=>/[가-힣]/u.test(s);
+          + const vi=s=>/[A-Za-zÀ-ỹ]/u.test(s)&&!ko(s);
+          + function pair(a,b){
+          @@ -340,20 +340,6 @@
+          -  if(!a||!b||/^(?:ví\s*dụ|example|예문|câu\s*ví\s*dụ)\s*[:：.]?$/iu.test(a)||
+          -     /^(?:ví\s*dụ|example|예문|câu\s*ví\s*dụ)\s*[:：.]?$/iu.test(b))return null;
+          -  let vi='',ko='';
+          -  if(hasKo(a)&&!hasKo(b)&&hasVi(b)&&!hasKo(b)){ko=a;vi=b;}
+          -  else if(hasKo(b)&&!hasKo(a)&&hasVi(a)&&!hasKo(a)){vi=a;ko=b;}
+          -  if(!vi||!ko||vi.length>350||ko.length>350)return null;
+          -  vi=vi.replace(/[.．。]+\s*$/u,'').trim();
+          -  return vi&&ko?{vi,ko}:null;
+          - }
+          - const taggedVi=raw.match(/(?:^|\n)\s*(?:Tiếng\s*Việt|VI|VN)\s*[:：]\s*([^\n]+)/i);
+          - const taggedKo=raw.match(/(?:^|\n)\s*(?:Tiếng\s*Hàn|KO|KR)\s*[:：]\s*([^\n]+)/i);
+          - if(taggedVi&&taggedKo){
+          -  const p=makePair(taggedVi[1],taggedKo[1]);if(p)return p;
+          - }
+          - const candidates=[
+          -  /^(.+?)\s*[（(]([^()（）\n]+)[）)]\s*$/s,
+          -  /^(.+?)\s*(?:→|⇒|=>|\s[–—]\s|\s\|\s)\s*(.+)$/s,
+          -  /^([^\n:：]+?)\s*[:：]\s*([^\n]+)$/
+          - ];
+          - for(const reg of candidates){const m=raw.match(reg);if(m){const p=makePair(m[1],m[2]);if(p)return p;}}
+          +  if(vi(a)&&ko(b))[a,b]=[b,a];
+          +  if(!ko(a)||!vi(b)||/[À-ỹ]/u.test(a)||a.length>500||b.length>500)return null;
+          +  if(/^(?:ví\s*dụ|example|giải thích|ngữ pháp|nghĩa|câu ví dụ)\s*[:：.]?$/iu.test(b))return null;
+          +  b=b.replace(/[.．。]+\s*$/u,'').trim();
+          +  return b?{ko:a,vi:b}:null;
+          + }
+          @@ -361,2 +347,14 @@
+          - if(lines.length===2){const p=makePair(lines[0],lines[1]);if(p)return p;}
+          - return null;
+          + for(const line of lines){
+          +  let s=line.replace(/^\|\s*|\s*\|$/g,'').replace(/\s+(?=(?:tiếng\s*việt|tiếng\s*hàn|vi|vn|ko|kr|dịch|nghĩa)\s*[:：])/iu,' → ');
+          +  const cells=s.split(/\s*(?:→|⇒|=>|->|➜|⟶|\||[–—]|\s[-/]\s)\s*/u).map(stripExampleLabel).filter(Boolean);
+          +  for(let i=1;i<cells.length;i++){
+          +   let p=pair(cells[i-1],cells[i]);if(p)return p;
+          +  }
+          +  const par=s.match(/^(.+?)\s*[(（]([^()（）]+)[)）]\s*[.]?$/u);
+          +  if(par){let p=pair(par[1],par[2]);if(p)return p;}
+          +  for(const m of s.matchAll(/[:：]/g)){
+          +   if(/\d/.test(s[m.index-1])&&/\d/.test(s[m.index+1]))continue;
+          +   let p=pair(s.slice(0,m.index),s.slice(m.index+1));if(p)return p;
+          +  }
+          + }
+          + return lines.length===2?pair(...lines):null;
+          @@ -380,2 +378 @@
+          -// A quick tap keeps the note action. A hold consumes the follow-up click,
+          -// including the synthetic click a phone may send after touch release.
+          +// Touch tap saves a note. Hold once to insert a card even without a click.
+          @@ -383 +380 @@
+          - let press=null,suppressClick=false;
+          + let press=null,blockedUntil=0;
+          @@ -388,17 +385,16 @@
+          - add.onpointerdown=ev=>{
+          -  if(!ev.isPrimary||ev.button!==0||add.disabled)return;
+          -  cancel();suppressClick=false;
+          -  const {pointerId:id,clientX:x,clientY:y}=ev;
+          -  add.setPointerCapture(id);
+          -  press={id,x,y,timer:setTimeout(()=>{
+          -   cancel();suppressClick=true;
+          -   if(add.isConnected&&document.body.classList.contains('ai-open')&&!document.hidden)save(true);
+          -  },550)};
+          - };
+          - add.onpointermove=ev=>{
+          -  if(press?.id===ev.pointerId&&Math.hypot(ev.clientX-press.x,ev.clientY-press.y)>12){
+          -   cancel();suppressClick=true;
+          -  }
+          - };
+          - add.onpointerup=add.onpointercancel=add.onlostpointercapture=ev=>{
+          -  if(press?.id===ev.pointerId)cancel();
+          + function finish(card){
+          +  cancel();blockedUntil=Date.now()+900;
+          +  if(add.isConnected&&document.body.classList.contains('ai-open')&&!document.hidden)save(card);
+          + }
+          + function start(p){
+          +  if(add.disabled||press)return;
+          +  press={x:p.clientX,y:p.clientY,time:Date.now(),timer:setTimeout(()=>finish(true),500)};
+          + }
+          + function move(p){
+          +  if(press&&Math.hypot(p.clientX-press.x,p.clientY-press.y)>16){cancel();blockedUntil=Date.now()+900;}
+          + }
+          + function end(){if(press)finish(Date.now()-press.time>=500);}
+          + add.ontouchstart=e=>{
+          +  if(e.touches.length!==1){cancel();return;}
+          +  if(e.cancelable)e.preventDefault();
+          +  start(e.touches[0]);
+          @@ -406,2 +402,9 @@
+          - add.onkeydown=ev=>{
+          -  if(ev.key==='Enter'||ev.key===' ')suppressClick=false;
+          + add.ontouchmove=e=>{if(e.touches.length)move(e.touches[0]);};
+          + add.ontouchend=e=>{if(e.cancelable)e.preventDefault();end();};
+          + add.ontouchcancel=cancel;
+          + add.onpointerdown=e=>{
+          +  if(e.isPrimary===false||e.button!==0)return;
+          +  blockedUntil=0;
+          +  if(e.pointerType==='mouse')return;
+          +  start(e);
+          +  try{add.setPointerCapture(e.pointerId);}catch(_){}
+          @@ -409,5 +412,7 @@
+          - add.oncontextmenu=ev=>ev.preventDefault();
+          - add.onclick=ev=>{
+          -  ev.preventDefault();ev.stopImmediatePropagation();
+          -  if(!suppressClick)save(false);
+          -  suppressClick=false;
+          + add.onpointermove=move;
+          + add.onpointerup=end;
+          + add.onpointercancel=cancel;
+          + add.oncontextmenu=e=>e.preventDefault();
+          + add.onclick=e=>{
+          +  e.preventDefault();e.stopPropagation();
+          +  if(Date.now()>=blockedUntil)save(!e.shiftKey);
+          @@ -428 +433,2 @@
+          -  if(!pair && next)pair=exampleFrom(text+'\n'+next);
+          +  if(!pair && next && !exampleFrom(next) && !p.previousElementSibling?.dataset.pairedNext)
+          +    pair=exampleFrom(text+'\n'+next);
+          @@ -430 +436 @@
+          -  if(!pair && prev && !p.previousElementSibling?.dataset.v2Vi)
+          +  if(!pair && prev && !exampleFrom(prev) && !p.previousElementSibling?.dataset.v2Vi && !p.previousElementSibling?.previousElementSibling?.dataset.pairedNext)
+          @@ -432 +438,2 @@
+          -  const marked=isExampleLine(text,p);
+          +  p.dataset.pairedNext=pair&&!exampleFrom(text)&&next&&exampleFrom(text+'\n'+next)?'1':'';
+          +  const marked=!p.previousElementSibling?.dataset.pairedNext&&isExampleLine(text,p);
+          @@ -443 +450 @@
+          -  add.title='Chạm để thêm vào ghi chú · Giữ để tạo thẻ ngay sau thẻ đang học';
+          +  add.title=matchMedia('(pointer:coarse)').matches?'Chạm để ghi chú · Giữ 0,5 giây để tạo thẻ Hàn – Việt':'Bấm để tạo thẻ Hàn – Việt · Shift + bấm để ghi chú';
+          @@ -452 +459 @@
+          -    const saved=await translate(selected,asCard);
+          +    const saved=await translate(selected,asCard,pair);
+          --- a/sw.js
+          +++ b/sw.js
+          @@ -3 +3 @@
+          -const CACHE = 'nhi-corner-v167-full-size-hard-icons';
+          +const CACHE = 'nhi-corner-v168-chat-cards';
+          @@ -7 +7 @@
+          -  'nhi-action-layout-v122.js','nhi-corner-v2.js?v=160','study-update-v6.js?v=165','nhi-english-v5.js?v=162',
+          +  'nhi-action-layout-v122.js','nhi-corner-v2.js?v=168','study-update-v6.js?v=165','nhi-english-v5.js?v=162',
+          PATCH
+          node --check nhi-corner-v2.js
+          node --check sw.js
+      - name: Isolated browser checks
+        run: |
+          pip install -q playwright
+          python -m http.server 8765 --bind 127.0.0.1 >/dev/null 2>&1 &
+          python - <<'PY'
+          import json,time
+          from playwright.sync_api import sync_playwright
+          lesson=next(l for l in json.load(open('lessons.json'))['lessons'] if len(l['items'])>5)
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
+              for mobile in [True,False]:
+                  print('Testing mobile',mobile,flush=True)
+                  p=b.new_page(viewport={'width':390,'height':844} if mobile else {'width':1915,'height':867},is_mobile=mobile,has_touch=mobile,service_workers='block')
+                  p.set_default_timeout(9000)
+                  p.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8765/') else r.abort())
+                  p.on('pageerror',lambda err:print('pageerror',err.name))
+                  p.add_init_script("""sessionStorage.setItem('nlc-cover-seen','1');sessionStorage.setItem('nlc-ai-log',JSON.stringify([{r:'ai',t:'Ví dụ 1: 저는 집에서 책을 읽어요. → Tôi đọc sách ở nhà.'}]))""")
+                  p.goto('http://127.0.0.1:8765/#/lich-hoc',wait_until='domcontentloaded')
+                  p.wait_for_function('window.NHI_PLAN_V2?.snapshot().items.length>5')
+                  p.evaluate("id=>{window.NHI_PLAN_V2.startLessonById(id);window.NHI_COVER?.close()}",lesson['id'])
+                  def click(sel):p.locator(sel).first.evaluate('b=>b.click()')
+                  def openai():
+                      click('#planBox button[aria-label^="Hỏi AI về thẻ"]')
+                      p.wait_for_timeout(850)
+                      assert not p.locator('#aiSetup').is_visible()
+                      assert p.locator('#aiPanel').evaluate("b=>+getComputedStyle(b).opacity>.98 && b.getBoundingClientRect().x<innerWidth")
+                  openai()
+                  p.locator('#aiCfgBtn').click()
+                  assert p.locator('#aiSetup').is_visible()
+                  click('#aiClose')
+                  p.wait_for_timeout(850)
+                  assert not p.locator('#aiPanel').is_visible()
+                  openai()
+                  print('Settings PASS',flush=True)
+                  plus=p.locator('#aiLog .nhi-add-to-note').first
+                  plus.wait_for()
+                  session=lambda:p.evaluate("JSON.parse(localStorage.getItem('viko-plan-sess-v1'))")
+                  before=session()
+                  if mobile:
+                      plus.tap()
+                      p.wait_for_timeout(350)
+                      assert len(session()['queue'])==len(before['queue'])
+                      plus.scroll_into_view_if_needed()
+                      r=plus.bounding_box()
+                      cd=p.context.new_cdp_session(p)
+                      cd.send('Input.dispatchTouchEvent',dict(type='touchStart',touchPoints=[dict(x=r['x']+r['width']/2,y=r['y']+r['height']/2)]))
+                      p.wait_for_timeout(760)
+                      cd.send('Input.dispatchTouchEvent',dict(type='touchEnd',touchPoints=[]))
+                  else: plus.click()
+                  p.wait_for_timeout(450)
+                  after=session()
+                  print('queue delta',len(after['queue'])-len(before['queue']),flush=True)
+                  assert len(after['queue'])==len(before['queue'])+1
+                  click('#aiClose')
+                  p.wait_for_timeout(900)
+                  click('#planBox .nhi-next-v3')
+                  p.wait_for_timeout(700)
+                  face=p.locator('#planBox .pcard .pfront')
+                  print('front',face.inner_text()[:90],flush=True)
+                  assert face.inner_text().strip()=='저는 집에서 책을 읽어요.'
+                  click('#planBox .pcard .pfront')
+                  p.wait_for_timeout(950)
+                  print('back',face.inner_text()[:90],flush=True)
+                  assert face.inner_text().strip()=='Tôi đọc sách ở nhà'
+                  print('Card PASS',flush=True)
+                  p.close()
+              b.close()
+          PY
+      - name: Save tested UI changes on the test branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html nhi-corner-v2.js sw.js
+          git commit -m 'Separate chat settings and support Korean-first cards from AI examples'
+          git push origin HEAD:refs/heads/fix/ai-plus-20261222
