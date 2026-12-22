@@ -46,14 +46,6 @@ async def main():
         print('::warning::Could not read calendar: '+type(exc).__name__+'; checking built-ins only.')
         sync = ({},{},{},{})
     dates, public, order = gather(sync)
-    if os.getenv('GITHUB_EVENT_NAME') == 'push' and subprocess.check_output(
-            ['git','log','-1','--format=%s'],text=True).strip() == 'Fill missing lesson voices for 2026-12-22':
-        day = '2026-12-22'
-        if not dates.get(day):
-            raise SystemExit('No synced cards found for '+day)
-        dates = {day: dates[day]}
-        order = list(dict.fromkeys(k for pair in dates[day] for k in pair))
-    # Continue with missing recordings only (batch 3).
     manifest = json.loads(engine.MANIFEST.read_text(encoding='utf8'))
     private = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     have = {}
