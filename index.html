@@ -4185,7 +4185,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         var r=val('added',id), L=r&&BY_LESSON[r.lesson];
         if(!L||!r.vi||!r.ko||!/^uv[a-z0-9]+$/.test(id))return;
         if(ITEMS[id]&&L.ownIds.indexOf(id)<0)return;
-        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:r.after?'s':'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,note:String(r.note||'')};
+        ITEMS[id]={id:id,lesson:L.id,date:L.date,type:r.after?'s':'w',topic:r.topic||'Từ thông dụng',vi0:String(r.vi),ko0:String(r.ko),n:1,pairs0:[[String(r.vi),String(r.ko)]],wholePair:true,koFirst:!!r.koFirst,note:String(r.note||'')};
         applyEd(id);
         [L.ownIds,L.ids].forEach(function(ids){
           if(ids.indexOf(id)>=0)return;
@@ -4202,7 +4202,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if(L.ids.some(function(id){var it=ITEMS[id];return alive(id)&&it.vi.trim().normalize('NFC').toLowerCase()===vi.normalize('NFC').toLowerCase()&&it.ko.trim().normalize('NFC')===ko.normalize('NFC');}))throw Error('Từ vựng này đã có trong học phần.');
       var id;do{id=uid('uv');}while(ITEMS[id]||ps.added[id]);
       var record={lesson:L.id,vi:vi,ko:ko,topic:String(topic||'Từ thông dụng'),note:String(note||'').trim()};
-      if(after)record.after=after;
+      if(after){record.after=after;record.koFirst=true;}
       put('added',id,record);
       applyMergedLessons();
       // The caller updates an active queue. Paused lessons pick up missing words on resume.
@@ -4833,11 +4833,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           var backup = el('section', 'card pcard nhi-fallback-card');
           backup.style.cssText = 'padding:24px;min-height:260px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px';
           backup.appendChild(el('p','kind', it.type === 'w' ? 'Từ vựng' : 'Câu'));
-          var content = el('p', sess.flipped ? 'answer ko' : 'prompt', sess.flipped ? it.ko : it.vi);
-          content.lang = sess.flipped ? 'ko' : 'vi';
+          var content = el('p', sess.flipped ? 'answer ko' : 'prompt', showsKorean(sess,it) ? it.ko : it.vi);
+          content.lang = showsKorean(sess,it) ? 'ko' : 'vi';
           content.style.cssText = 'margin:auto;text-align:center;overflow-wrap:anywhere';
           backup.appendChild(content);
-          if(sess.flipped)backup.appendChild(el('p','vi-under',it.vi));
+          if(sess.flipped&&!it.koFirst)backup.appendChild(el('p','vi-under',it.vi));
           var nav = el('div','btnrow');
           nav.style.justifyContent = 'center';
           nav.appendChild(btn('ghost','← Trước',function(){go(-1);}));
@@ -6047,7 +6047,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           legendOpen=!legendOpen;render();
         };
       }
-      ci.appendChild(ibtn('iconbtn sm', 'vol', function () { toggleSpeech(s.flipped ? it.ko : it.vi, s.flipped ? 'ko-KR' : 'vi-VN'); }, 'Phát âm / Dừng mặt thẻ hiện tại (L)'));
+      ci.appendChild(ibtn('iconbtn sm', 'vol', function () { toggleSpeech(showsKorean(s,it) ? it.ko : it.vi, showsKorean(s,it) ? 'ko-KR' : 'vi-VN'); }, 'Phát âm / Dừng mặt thẻ hiện tại (L)'));
       var hj = null;
       if (it.type === 'w' || (val('hj',it.id)&&val('hj',it.id).kind==='han')) {
         try {hj=lookupHanja(it.ko,it.id);if(hj&&(!hj[0]||!hj[1]))hj=null;}
@@ -6067,7 +6067,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       c.dataset.nhiFontCustom=customFont?'true':'false';
       requestAnimationFrame(function(){document.dispatchEvent(new Event('nhi:card-font-selected'));});
       var f = el('div', 'stage pfront');
-      if (s.flipped) {
+      if(it.koFirst){
+        var side=showsKorean(s,it)?'ko':'vi';
+        var face=hlText(el('p',side==='ko'?'prompt ko':'answer vi'),it,side,false);
+        face.lang=side;f.appendChild(face);
+      } else if (s.flipped) {
         var koRow=el('div','nhi-ko-line');
          var a = hlText(el('p', 'answer ko' + (it.ko.length > 40 ? ' long' : '')), it, 'ko', true); a.lang = 'ko'; koRow.appendChild(a);
          var dictionaries=el('div','nhi-card-dictionaries');if(window.NHI_STUDY)window.NHI_STUDY.dictionaryButtons(dictionaries,function(){return s.selectedKo||it.ko;});koRow.appendChild(dictionaries);f.appendChild(koRow);
@@ -6289,18 +6293,19 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       }
       // Speech is triggered by navigation or render() after a successful card mount.
     }
+    function showsKorean(s,it){return !!s.flipped!==!!it.koFirst;}
     function readPlanFace(s){
       if(!s||s.editing||s.imagePicker||s.spoken===s.pos||s.pos>=s.queue.length||!alive(s.queue[s.pos]))return;
       s.spoken=s.pos;
       var it=ITEMS[s.queue[s.pos]];
-      if(state.autoVi)speak(s.flipped?it.ko:it.vi,s.flipped?'ko-KR':'vi-VN');
+      if(state.autoVi)speak(showsKorean(s,it)?it.ko:it.vi,showsKorean(s,it)?'ko-KR':'vi-VN');
     }
     function flip() {
       if(ratingPending&&pendingRatingFinish)pendingRatingFinish();
       if (!sess || sess.pos >= sess.queue.length || sess.editing || flipping) return;
       var pos0 = sess.pos, flipSession=sess, flipId=sess.queue[pos0], flipToken=ratingToken, c = document.querySelector('#planBox .pcard');
       stopSpeech(); haptic(8); legendOpen = false;
-      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(sess.flipped?item.ko:item.vi,sess.flipped?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
+      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(showsKorean(sess,item)?item.ko:item.vi,showsKorean(sess,item)?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
       // V107 suppressed the old pre-flip animation when the FX engine existed.
       // Restore the classic exit BEFORE changing sides; the new face keeps
       // the original 350ms perspective/fade entrance in renderSession().
@@ -6878,7 +6883,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       if (key === 'arrowright') { consume(); go(1); }
       else if (key === 'arrowleft') { consume(); go(-1); }
       else if (key === 'enter' || key === ' ') { consume(); flip(); }
-      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(sess.flipped?it.ko:it.vi,sess.flipped?'ko-KR':'vi-VN'); }
+      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(showsKorean(sess,it)?it.ko:it.vi,showsKorean(sess,it)?'ko-KR':'vi-VN'); }
       else if (key === 's') { consume(); rate('hard',e.shiftKey); }
       else if (key === '2') { consume(); rate('mid'); }
       else if (key === 'f') { consume(); setFocus(!document.body.classList.contains('focus')); render(); }
@@ -7745,9 +7750,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     })();
     function open(focusCard) {
       var generation=++aiOpenGeneration;
-      if(aiPhone.matches){resetPhoneAI();phoneAIRatio=.5;fitPhoneAI();window.scrollTo(0,0);}
+      resetPhoneAI();
+      if(aiPhone.matches){phoneAIRatio=.5;fitPhoneAI();window.scrollTo(0,0);}
       document.body.classList.add('ai-open'); $('aiPanel').setAttribute('aria-hidden', 'false'); $('aiBtn').setAttribute('aria-pressed', 'true');
-      paintCtx(); paintQuick(); paintLog(); paintSetup(!aiPhone.matches && !key());
+      paintCtx(); paintQuick(); paintLog(); paintSetup(false);
       if(aiPhone.matches){var app=document.querySelector('.app');if(app)app.scrollTop=0;schedulePhoneStudy();}
       if(!aiPhone.matches&&window.NHI_WINDOW_FX)window.NHI_WINDOW_FX.open($('aiPanel'),'ai');
       if(focusCard==='hotkey'){
@@ -7827,7 +7833,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       log.push({ r: 'me', t: text, c: ctx }); $('aiInput').value = ''; grow();
       if (!key()) {
         log.push({ r: 'ai', e: 1, n: 1, t: 'Chưa có mã API cho '+PROV[cfg.p].name+'. Mở Cài đặt AI và nhập mã của nhà cung cấp đang chọn. '+PROV[cfg.p].note, link: PROV[cfg.p].link });
-        saveLog(); paintLog('sent'); if(!aiPhone.matches)paintSetup(true); return;
+        saveLog(); paintLog('sent'); return;
       }
       busy = true; paintLog('sent');
       var msgs = log.filter(function (m) { return !m.e; }).slice(-12).map(function (m, i, arr) { return { r: m.r, t: (m.r === 'me' && m.c && i === arr.length - 1 ? '[' + m.c + ']\n\n' : '') + m.t }; });
@@ -7846,11 +7852,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       clearTimeout(note._noticeTimer);
       note._noticeTimer=setTimeout(function(){note.remove();},4600);
     }
-    function saveSelectedExample(raw,asCard){
+    function saveSelectedExample(raw,asCard,parsedPair){
       var insert=asCard?PLAN.exampleCardTarget():null;
       var original=String(raw||'').replace(/\r/g,'').trim();
       if(!original)return Promise.resolve(false);
-      var pair=window.NHI_EXAMPLE_PAIR&&window.NHI_EXAMPLE_PAIR(original);
+      var pair=parsedPair||window.NHI_EXAMPLE_PAIR&&window.NHI_EXAMPLE_PAIR(original);
       if(!pair&&PLAN.knownSelectionPair){
         var exact=PLAN.knownSelectionPair(original);
         pair=exact&&window.NHI_EXAMPLE_PAIR&&window.NHI_EXAMPLE_PAIR(exact);
@@ -8082,7 +8088,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="nhi-card-controls-v8.js?v=164"></script>
 <script src="nhi-kitten-meow-v1.js?v=20261120-user-meow"></script>
 <script src="nhi-card-no-overlap-v1.js?v=20261115-safe-v1"></script>
-<script src="nhi-corner-v2.js?v=160"></script>
+<script src="nhi-corner-v2.js?v=168"></script>
 <!-- NHI PATCH 22-11: dán nguyên khối này NGAY TRƯỚC </body> trong index.html -->
 <style id="nhi-patch-compact-v2">
 /* 1. Ảnh gần nội dung hơn, không phá layout một cột ở màn hình hẹp */
@@ -9574,6 +9580,7 @@ function play(node,type,closing,after,direction){
     if(finished)return;finished=true;
     if(running.get(node)===animation)running.delete(node);
     done();
+    if(type==='ai')animation.cancel();
   };
   let animation;
   try{
@@ -10634,7 +10641,12 @@ html body.ai-open.nhi-in-study.nhi-ai-study-chrome-hidden-v150:not(.dictionary-o
  display:block!important;width:100%!important;min-width:0!important;min-height:44px!important;max-height:160px!important;
  padding:8px 10px!important;line-height:24px!important;box-sizing:border-box!important;white-space:pre-wrap!important;overflow:auto!important;
 }
-#aiPanel #aiSetup[hidden]{display:none!important}
+#aiPanel #aiSetup[hidden],body:not(.ai-open) #aiPanel{display:none!important}
+body.ai-open #aiPanel{z-index:10010;transition:none!important}
+#aiPanel #aiLog .nhi-add-to-note{touch-action:none!important;-webkit-touch-callout:none!important}
+@media (pointer:coarse),(max-width:700px){
+ #aiPanel #aiLog .nhi-add-to-note{flex:0 0 42px!important;width:42px!important;min-height:42px!important;height:42px!important;font-size:21px!important}
+}
 #aiPanel .nhi-add-to-note{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 #nhiDictionary.nhi-dictionary-dock{padding-top:32px;box-sizing:border-box}
 #nhiDictionary>.nhi-dialog-head{left:6px;top:2px;width:28px}

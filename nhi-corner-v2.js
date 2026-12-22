@@ -324,42 +324,40 @@ function hookSettings(){
 /* Vietnamese/Korean chat examples, including independent "Ví dụ 1/2/3"
    paragraphs. A single-language example gets + and is translated on demand. */
 function stripExampleLabel(text){
- return String(text||'').replace(/^[\s*•\-–]+/,'')
-  .replace(/^(?:ví\s*dụ|vd|example|câu|예문)\s*(?:số\s*)?\d+\s*[.:：)－–-]?\s*/iu,'')
-  .replace(/^\d+[.)-]\s*/u,'')
-  .replace(/^(?:tiếng\s*việt|vietnamese|vi|vn|tiếng\s*hàn|korean|kr|ko)\s*[:：]\s*/iu,'')
-  .trim();
+ return String(text||'').normalize('NFC').replace(/[*\x60]/g,'').trim()
+  .replace(/^(?:[•▪▶\-–→➜✅📌]+\s*|\d+[.)]\s+|\(\d+\)\s*)+/u,'')
+  .replace(/^(?:câu\s*ví\s*dụ|ví\s*dụ|vd|example|예문|예시|câu(?=\s*\d))\s*(?:số\s*)?\d*\s*[.:：)－–-]\s*/iu,'')
+  .replace(/^(?:🇰🇷|🇻🇳)\s*/u,'')
+  .replace(/^(?:tiếng\s*việt|vietnamese|vi|vn|tiếng\s*hàn|korean|kr|ko|한국어|베트남어|nghĩa(?:\s*tiếng Việt)?|dịch|hàn|việt)\s*[:：-]\s*/iu,'')
+  .replace(/^[“"「](.*)[”"」]$/u,'$1').trim();
 }
 function exampleFrom(text){
  const raw=String(text||'').replace(/[＋✓🎧]/g,'').trim();
- if(!raw)return null;
- const hasKo=s=>/[가-힣]/u.test(s);
- const hasVi=s=>/[a-zA-ZÀ-ỹ]/u.test(s);
- function makePair(a,b){
+ const ko=s=>/[가-힣]/u.test(s);
+ const vi=s=>/[A-Za-zÀ-ỹ]/u.test(s)&&!ko(s);
+ function pair(a,b){
   a=stripExampleLabel(a);b=stripExampleLabel(b);
-  if(!a||!b||/^(?:ví\s*dụ|example|예문|câu\s*ví\s*dụ)\s*[:：.]?$/iu.test(a)||
-     /^(?:ví\s*dụ|example|예문|câu\s*ví\s*dụ)\s*[:：.]?$/iu.test(b))return null;
-  let vi='',ko='';
-  if(hasKo(a)&&!hasKo(b)&&hasVi(b)&&!hasKo(b)){ko=a;vi=b;}
-  else if(hasKo(b)&&!hasKo(a)&&hasVi(a)&&!hasKo(a)){vi=a;ko=b;}
-  if(!vi||!ko||vi.length>350||ko.length>350)return null;
-  vi=vi.replace(/[.．。]+\s*$/u,'').trim();
-  return vi&&ko?{vi,ko}:null;
+  if(vi(a)&&ko(b))[a,b]=[b,a];
+  if(!ko(a)||!vi(b)||/[À-ỹ]/u.test(a)||a.length>500||b.length>500)return null;
+  if(/^(?:ví\s*dụ|example|giải thích|ngữ pháp|nghĩa|câu ví dụ)\s*[:：.]?$/iu.test(b))return null;
+  b=b.replace(/[.．。]+\s*$/u,'').trim();
+  return b?{ko:a,vi:b}:null;
  }
- const taggedVi=raw.match(/(?:^|\n)\s*(?:Tiếng\s*Việt|VI|VN)\s*[:：]\s*([^\n]+)/i);
- const taggedKo=raw.match(/(?:^|\n)\s*(?:Tiếng\s*Hàn|KO|KR)\s*[:：]\s*([^\n]+)/i);
- if(taggedVi&&taggedKo){
-  const p=makePair(taggedVi[1],taggedKo[1]);if(p)return p;
- }
- const candidates=[
-  /^(.+?)\s*[（(]([^()（）\n]+)[）)]\s*$/s,
-  /^(.+?)\s*(?:→|⇒|=>|\s[–—]\s|\s\|\s)\s*(.+)$/s,
-  /^([^\n:：]+?)\s*[:：]\s*([^\n]+)$/
- ];
- for(const reg of candidates){const m=raw.match(reg);if(m){const p=makePair(m[1],m[2]);if(p)return p;}}
  const lines=raw.split(/\n+/).map(stripExampleLabel).filter(Boolean);
- if(lines.length===2){const p=makePair(lines[0],lines[1]);if(p)return p;}
- return null;
+ for(const line of lines){
+  let s=line.replace(/^\|\s*|\s*\|$/g,'').replace(/\s+(?=(?:tiếng\s*việt|tiếng\s*hàn|vi|vn|ko|kr|dịch|nghĩa)\s*[:：])/iu,' → ');
+  const cells=s.split(/\s*(?:→|⇒|=>|->|➜|⟶|\||[–—]|\s[-/]\s)\s*/u).map(stripExampleLabel).filter(Boolean);
+  for(let i=1;i<cells.length;i++){
+   let p=pair(cells[i-1],cells[i]);if(p)return p;
+  }
+  const par=s.match(/^(.+?)\s*[(（]([^()（）]+)[)）]\s*[.]?$/u);
+  if(par){let p=pair(par[1],par[2]);if(p)return p;}
+  for(const m of s.matchAll(/[:：]/g)){
+   if(/\d/.test(s[m.index-1])&&/\d/.test(s[m.index+1]))continue;
+   let p=pair(s.slice(0,m.index),s.slice(m.index+1));if(p)return p;
+  }
+ }
+ return lines.length===2?pair(...lines):null;
 }
 function isExampleLine(text,paragraph){
  const s=String(text||'').trim();
@@ -377,40 +375,47 @@ function isExampleLine(text,paragraph){
 }
 window.NHI_EXAMPLE_PAIR=exampleFrom;
 window.NHI_EXAMPLE_STRIP=stripExampleLabel;
-// A quick tap keeps the note action. A hold consumes the follow-up click,
-// including the synthetic click a phone may send after touch release.
+// Touch tap saves a note. Hold once to insert a card even without a click.
 function bindExampleButton(add,save){
- let press=null,suppressClick=false;
+ let press=null,blockedUntil=0;
  function cancel(){
   if(press)clearTimeout(press.timer);
   press=null;
  }
- add.onpointerdown=ev=>{
-  if(!ev.isPrimary||ev.button!==0||add.disabled)return;
-  cancel();suppressClick=false;
-  const {pointerId:id,clientX:x,clientY:y}=ev;
-  add.setPointerCapture(id);
-  press={id,x,y,timer:setTimeout(()=>{
-   cancel();suppressClick=true;
-   if(add.isConnected&&document.body.classList.contains('ai-open')&&!document.hidden)save(true);
-  },550)};
+ function finish(card){
+  cancel();blockedUntil=Date.now()+900;
+  if(add.isConnected&&document.body.classList.contains('ai-open')&&!document.hidden)save(card);
+ }
+ function start(p){
+  if(add.disabled||press)return;
+  press={x:p.clientX,y:p.clientY,time:Date.now(),timer:setTimeout(()=>finish(true),500)};
+ }
+ function move(p){
+  if(press&&Math.hypot(p.clientX-press.x,p.clientY-press.y)>16){cancel();blockedUntil=Date.now()+900;}
+ }
+ function end(){if(press)finish(Date.now()-press.time>=500);}
+ add.ontouchstart=e=>{
+  if(e.touches.length!==1){cancel();return;}
+  if(e.cancelable)e.preventDefault();
+  start(e.touches[0]);
  };
- add.onpointermove=ev=>{
-  if(press?.id===ev.pointerId&&Math.hypot(ev.clientX-press.x,ev.clientY-press.y)>12){
-   cancel();suppressClick=true;
-  }
+ add.ontouchmove=e=>{if(e.touches.length)move(e.touches[0]);};
+ add.ontouchend=e=>{if(e.cancelable)e.preventDefault();end();};
+ add.ontouchcancel=cancel;
+ add.onpointerdown=e=>{
+  if(e.isPrimary===false||e.button!==0)return;
+  blockedUntil=0;
+  if(e.pointerType==='mouse')return;
+  start(e);
+  try{add.setPointerCapture(e.pointerId);}catch(_){}
  };
- add.onpointerup=add.onpointercancel=add.onlostpointercapture=ev=>{
-  if(press?.id===ev.pointerId)cancel();
- };
- add.onkeydown=ev=>{
-  if(ev.key==='Enter'||ev.key===' ')suppressClick=false;
- };
- add.oncontextmenu=ev=>ev.preventDefault();
- add.onclick=ev=>{
-  ev.preventDefault();ev.stopImmediatePropagation();
-  if(!suppressClick)save(false);
-  suppressClick=false;
+ add.onpointermove=move;
+ add.onpointerup=end;
+ add.onpointercancel=cancel;
+ add.oncontextmenu=e=>e.preventDefault();
+ add.onclick=e=>{
+  e.preventDefault();e.stopPropagation();
+  if(Date.now()>=blockedUntil)save(!e.shiftKey);
  };
 }
 function attachExamples(){
@@ -425,11 +430,13 @@ function attachExamples(){
   if(p.dataset.v2Fingerprint===fingerprint)return;
   p.dataset.v2Fingerprint=fingerprint;
   let pair=exampleFrom(text);
-  if(!pair && next)pair=exampleFrom(text+'\n'+next);
+  if(!pair && next && !exampleFrom(next) && !p.previousElementSibling?.dataset.pairedNext)
+    pair=exampleFrom(text+'\n'+next);
   // Add + to the first line of a bilingual pair, not again on its second line.
-  if(!pair && prev && !p.previousElementSibling?.dataset.v2Vi)
+  if(!pair && prev && !exampleFrom(prev) && !p.previousElementSibling?.dataset.v2Vi && !p.previousElementSibling?.previousElementSibling?.dataset.pairedNext)
     pair=exampleFrom(prev+'\n'+text);
-  const marked=isExampleLine(text,p);
+  p.dataset.pairedNext=pair&&!exampleFrom(text)&&next&&exampleFrom(text+'\n'+next)?'1':'';
+  const marked=!p.previousElementSibling?.dataset.pairedNext&&isExampleLine(text,p);
   const existing=p.querySelector('.nhi-add-to-note');
   if(!pair&&!marked){
    if(existing)existing.remove();
@@ -440,7 +447,7 @@ function attachExamples(){
   else{delete p.dataset.v2Vi;delete p.dataset.v2Ko;}
   let add=existing;
   if(!add){add=document.createElement('button');add.type='button';add.className='nhi-add-to-note';add.textContent='＋';p.appendChild(add);}
-  add.title='Chạm để thêm vào ghi chú · Giữ để tạo thẻ ngay sau thẻ đang học';
+  add.title=matchMedia('(pointer:coarse)').matches?'Chạm để ghi chú · Giữ 0,5 giây để tạo thẻ Hàn – Việt':'Bấm để tạo thẻ Hàn – Việt · Shift + bấm để ghi chú';
   add.setAttribute('aria-label',add.title);
   bindExampleButton(add,async function(asCard){
    if(add.disabled)return;
@@ -449,7 +456,7 @@ function attachExamples(){
    if(!translate){status('Chức năng ghi chú chưa sẵn sàng.');return;}
    add.disabled=true;add.textContent='…';
    try{
-    const saved=await translate(selected,asCard);
+    const saved=await translate(selected,asCard,pair);
     if(saved && pair && !asCard){
      const arr=read(EXAMPLE,[]);
      if(!arr.some(x=>x.ko===pair.ko&&x.vi===pair.vi)){
