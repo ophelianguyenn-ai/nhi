@@ -47,7 +47,7 @@ jobs:
           +      if(state.autoVi)speak(showsKorean(s,it)?it.ko:it.vi,showsKorean(s,it)?'ko-KR':'vi-VN');
           @@ -6303 +6308 @@
           -      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(sess.flipped?item.ko:item.vi,sess.flipped?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
-          +      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(showsKorean(sess,item)?item.ko:item.vi,showsKorean(sess,it)?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
+          +      function turn() { if (!sess || sess!==flipSession || sess.pos !== pos0 || sess.queue[pos0]!==flipId || ratingToken!==flipToken) return; flipping = false; sess.flipped = !sess.flipped; sess.hanja = sess.flipped; if(window.NHI_HARD_MASCOT)window.NHI_HARD_MASCOT.clear(); var item=ITEMS[sess.queue[sess.pos]]; sess.spoken=sess.pos; if(state.autoVi)speak(showsKorean(sess,item)?item.ko:item.vi,showsKorean(sess,item)?'ko-KR':'vi-VN'); anim = 'flip'; render(); }
           @@ -6881 +6886 @@
           -      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(sess.flipped?it.ko:it.vi,sess.flipped?'ko-KR':'vi-VN'); }
           +      else if (key === 'l') { consume(); var it=curItem(); if(it)toggleSpeech(showsKorean(sess,it)?it.ko:it.vi,showsKorean(sess,it)?'ko-KR':'vi-VN'); }
@@ -255,7 +255,7 @@ jobs:
                   p=b.new_page(viewport={'width':390,'height':844} if mobile else {'width':1915,'height':867},is_mobile=mobile,has_touch=mobile,service_workers='block')
                   p.set_default_timeout(9000)
                   p.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8765/') else r.abort())
-                  p.on('pageerror',lambda err:print('pageerror',err.name))
+                  p.on('pageerror',lambda err:print('pageerror',err.stack[:300]))
                   p.add_init_script("""sessionStorage.setItem('nlc-cover-seen','1');sessionStorage.setItem('nlc-ai-log',JSON.stringify([{r:'ai',t:'Ví dụ 1: 저는 집에서 책을 읽어요. → Tôi đọc sách ở nhà.'}]))""")
                   p.goto('http://127.0.0.1:8765/#/lich-hoc',wait_until='domcontentloaded')
                   p.wait_for_function('window.NHI_PLAN_V2?.snapshot().items.length>5')
