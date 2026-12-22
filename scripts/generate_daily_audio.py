@@ -53,6 +53,7 @@ async def main():
             raise SystemExit('No synced cards found for '+day)
         dates = {day: dates[day]}
         order = list(dict.fromkeys(k for pair in dates[day] for k in pair))
+    # Continue with missing recordings only (batch 2).
     manifest = json.loads(engine.MANIFEST.read_text(encoding='utf8'))
     private = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     have = {}
