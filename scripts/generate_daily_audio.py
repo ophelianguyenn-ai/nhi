@@ -46,7 +46,7 @@ async def main():
         print('::warning::Could not read calendar: '+type(exc).__name__+'; checking built-ins only.')
         sync = ({},{},{},{})
     scoped = os.getenv('GITHUB_EVENT_NAME') == 'push' and subprocess.check_output(
-        ['git','log','-1','--format=%s'],text=True).strip() == 'Fill 23 December lesson voices, batch 4'
+        ['git','log','-1','--format=%s'],text=True).strip() == 'Fill 23 December lesson voices, batch 5'
     if scoped:
         import hashlib
         from daily_sync import rows
