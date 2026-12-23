@@ -45,7 +45,27 @@ async def main():
     except Exception as exc:
         print('::warning::Could not read calendar: '+type(exc).__name__+'; checking built-ins only.')
         sync = ({},{},{},{})
+    scoped = os.getenv('GITHUB_EVENT_NAME') == 'push' and subprocess.check_output(
+        ['git','log','-1','--format=%s'],text=True).strip() == 'Fill 23 December lesson voices, batch 1'
+    if scoped:
+        import hashlib
+        from daily_sync import rows
+        def normalized(s):
+            import re, unicodedata
+            return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD',s.lower()).replace('đ','d'))
+        lesson = sync[0]['daily-2026-12-23-u9rkso627']
+        items = [rows(row) for row in rows(lesson['items'])]
+        assert lesson['date']=='2026-12-23' and len(items)==194
+        assert len({(r[1],r[2]) for r in items})==1 and items[0][1]=='s'
+        digest = hashlib.sha256('\n'.join(normalized(r[3]) for r in items).encode()).hexdigest()
+        print('Document sequence matches:',digest=='d5f8db8747452176a4f87a1c67fff082977024c1fdf8317e90641acc0963f384',flush=True)
+        sync = ({lesson['id']:lesson},{},sync[2],sync[3])
     dates, public, order = gather(sync)
+    if scoped:
+        day = lesson['date']
+        dates = {day:dates[day]}
+        assert len(dates[day])==194
+        order = list(dict.fromkeys(k for pair in dates[day] for k in pair))
     manifest = json.loads(engine.MANIFEST.read_text(encoding='utf8'))
     private = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     have = {}
