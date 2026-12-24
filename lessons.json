@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-19",
+  "generated": "2026-12-24",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -60264,6 +60264,46 @@
           "Giao tiếp · Thư từ",
           "Bỏ vào phong thư bình thường là được.",
           "그냥 일반 편지 봉투에 넣으시면 돼요.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-24-chat-materials-stairs-01",
+      "date": "2026-12-24",
+      "plan": "2026-12-24",
+      "title": "Bài ngày 24.12 · Mua vật tư và thi công cầu thang",
+      "items": [
+        [
+          "nhi_20261224_vocab_001",
+          "w",
+          "Mua vật tư · Sản xuất và lấy mẫu",
+          "Mua vật tư phục vụ sản xuất",
+          "생산용 자재 구매",
+          1
+        ],
+        [
+          "nhi_20261224_vocab_002",
+          "w",
+          "Mua vật tư · Sản xuất và lấy mẫu",
+          "Mua vật tư lấy mẫu, lưu mẫu phục vụ sản xuất",
+          "생산용 시료 채취 및 보관 용품 구매",
+          1
+        ],
+        [
+          "nhi_20261224_sentence_001",
+          "s",
+          "Thi công · Cầu thang và không gian lắp đặt",
+          "Làm mặt bậc cầu thang bằng tôn chống trượt.",
+          "계단 발판은 미끄럼 방지 철판으로 시공해 주세요.",
+          1
+        ],
+        [
+          "nhi_20261224_sentence_002",
+          "s",
+          "Thi công · Cầu thang và không gian lắp đặt",
+          "Không có không gian nên khó làm phương án đó.",
+          "공간이 없어서 그 방법으로는 하기 어려워요.",
           1
         ]
       ]
