@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -60304,6 +60304,22 @@
           "Thi công · Cầu thang và không gian lắp đặt",
           "Không có không gian nên khó làm phương án đó.",
           "공간이 없어서 그 방법으로는 하기 어려워요.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "daily-2026-12-25-chat-contact-01",
+      "date": "2026-12-25",
+      "plan": "2026-12-25",
+      "title": "Bài ngày 25.12 · Hẹn liên hệ lại",
+      "items": [
+        [
+          "nhi_20261225_sentence_001",
+          "s",
+          "Giao tiếp · Hẹn liên hệ lại",
+          "Tôi sẽ liên hệ lại ngay khi giải quyết xong vấn đề.",
+          "제가 해결이 되는대로 바로 연락 드리겠습니다.",
           1
         ]
       ]
