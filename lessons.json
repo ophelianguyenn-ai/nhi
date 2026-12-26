@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "lessons": [
     {
       "id": "2026-10-23",
@@ -60272,7 +60272,7 @@
       "id": "daily-2026-12-24-chat-materials-stairs-01",
       "date": "2026-12-24",
       "plan": "2026-12-24",
-      "title": "Bài ngày 24.12 · Mua vật tư và thi công cầu thang",
+      "title": "Bài ngày 24.12 · Vật tư, cầu thang và họp dự án nâng công suất",
       "items": [
         [
           "nhi_20261224_vocab_001",
@@ -60305,6 +60305,238 @@
           "Không có không gian nên khó làm phương án đó.",
           "공간이 없어서 그 방법으로는 하기 어려워요.",
           1
+        ],
+        [
+          "nhi_20261224_work_001",
+          "s",
+          "Mở đầu cuộc họp",
+          "Mở đầu cuộc họp, người chủ trì cho biết trong quá trình triển khai dự án đã phát sinh nhiều vấn đề, bao gồm việc thiếu bản vẽ, sơ đồ đấu nối, bản phác họa và các hồ sơ pháp lý liên quan đến xây dựng, phòng cháy chữa cháy và môi trường.",
+          "회의 시작 시 주재자는 프로젝트를 진행하는 과정에서 도면, 연결 계통도, 개략도 및 건축허가, 소방, 환경 관련 인허가 서류 미비 등 여러 문제가 발생하였다고 설명하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_002",
+          "s",
+          "Mở đầu cuộc họp",
+          "Do đó, dự án sẽ tạm dừng trong khoảng 2 tháng để các bên rà soát, bổ sung bản vẽ và hoàn thiện những hồ sơ, giấy phép còn thiếu.",
+          "이에 따라 약 2개월간 프로젝트를 일시 중단하여 각 관계자가 도면을 검토 및 보완하고 미비한 서류와 인허가 절차를 완료하기로 하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_003",
+          "s",
+          "Mở đầu cuộc họp",
+          "Sau khi các vấn đề được xử lý, dự án sẽ được triển khai trở lại.",
+          "해당 문제들이 해결된 후 프로젝트를 재개할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_004",
+          "s",
+          "Mở đầu cuộc họp",
+          "Người chủ trì cũng nhấn mạnh mục tiêu cuộc họp là cùng chỉ ra những vấn đề đang tồn tại, trao đổi về phương án phù hợp và hỗ trợ lẫn nhau để tìm ra cách giải quyết ổn thỏa nhất.",
+          "주재자는 또한 이번 회의의 목적은 현재 발생한 문제들을 파악하고 합리적인 방안을 논의하며, 상호 협력하여 가장 적절한 해결책을 마련하는 데 있다고 강조하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_005",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Đầu cuộc họp, một bên đề nghị tạm gác câu hỏi giá cao hay thấp để làm rõ nhà thầu làm báo giá theo tiêu chuẩn gì.",
+          "회의 초반에는 견적 금액이 높거나 낮은지를 논하기에 앞서 시공업체가 어떤 기준으로 견적서를 작성하였는지 확인하자는 의견이 제시되었습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_006",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Theo phần giải thích, EMOI TECH và Đoàn Gia Gia (DGG) đã đến nhà máy, xem thiết bị đang hoạt động, chụp nhãn máy và dựa vào đó để đề xuất một bộ tương tự.",
+          "설명에 따르면 EMOI TECH와 DGG(Đoàn Gia Gia)는 공장을 방문하여 가동 중인 설비를 확인하고 명판을 촬영한 뒤 이를 바탕으로 유사한 설비 시스템을 제안하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_007",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Anh Đô cho rằng đã có thông số kỹ thuật, đầy đủ thông tin thể hiện trên nhãn nên nhà thầu có thể tự đánh giá, tự xem xét tại chỗ.",
+          "Đô 팀장은 설비 명판에 기술 사양과 관련 정보가 충분히 기재되어 있으므로 시공업체가 현장에서 직접 검토하고 판단할 수 있다고 설명하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_008",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Phía phản biện cho rằng tem mác trên máy chỉ cho biết thiết bị đang sử dụng.",
+          "이에 대해 반대 의견을 제시한 측은 명판만으로는 현재 사용 중인 설비를 확인할 수 있을 뿐이라고 지적하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_009",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Người nắm công nghệ tại nhà máy mới có thể giải thích vì sao một vị trí tiếp xúc với dầu vỏ hạt điều (CNSL) cần vật liệu riêng, máy phải vận hành ở điều kiện nào và các hệ liên kết với nhau ra sao.",
+          "공장의 공정 기술을 이해하는 담당자가 캐슈넛 껍질유(CNSL)와 접촉하는 부위에 특정 재질이 필요한 이유, 설비의 운전 조건 및 각 시스템의 연결 방식을 설명해야 합니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_010",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Cần phải chỉ rõ thông số kỹ thuật cụ thể và các điểm cần lưu ý để nhà thầu có thể nắm được chính xác cách hoạt động nó.",
+          "또한 시공업체가 정확한 작동 원리를 파악할 수 있도록 구체적인 기술 사양과 유의 사항을 명확히 전달해야 합니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_011",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Đồng thời phía Emoitech cũng cho biết người phụ trách kỹ thuật hầu như không xuất hiện và cung cấp rất ít thông tin cần thiết.",
+          "EMOI TECH 측은 기술 담당자가 현장에 거의 나오지 않았으며 필요한 정보도 충분히 제공하지 않았다고 설명하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_012",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Có ý kiến yêu cầu phải thể hiện các điều kiện này trên bản vẽ và hồ sơ kỹ thuật trước khi chào giá.",
+          "견적을 제출하기 전에 이러한 조건을 도면과 기술 문서에 명시해야 한다는 의견도 제시되었습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_013",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Ví dụ, nếu thiết bị gia nhiệt dầu hiện hữu còn dư công suất, phương án dùng chung sẽ khác phương án mua đủ thiết bị cho một hệ độc lập.",
+          "예를 들어 기존 오일 가열 설비에 여유 용량이 있다면 해당 설비를 공동으로 사용하는 방안과 독립적인 시스템을 위해 모든 설비를 별도로 구매하는 방안은 달라집니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_014",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Chỉ dẫn “làm giống bộ cũ” chưa trả lời được câu hỏi đó.",
+          "“기존 설비와 동일하게 제작해 달라”는 지시만으로는 이 부분을 판단하기 어렵습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_015",
+          "s",
+          "I. Khảo sát, bản vẽ và phối hợp kỹ thuật",
+          "Với tình hình hiện tại, phía nhà máy và nhà thầu cần phối hợp với nhau để thống nhất về phương thức đấu nối.",
+          "현재 상황을 고려하여 공장 측과 시공업체는 상호 협력하고 시스템 연결 방식에 대해 합의할 필요가 있습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_016",
+          "s",
+          "II. Hợp đồng và phê duyệt",
+          "Phía bên EMOI TECH không đồng ý quy toàn bộ thiếu sót của báo giá ban đầu cho EMOI TECH vì đại diện 2 bên đã ký, đã chấp thuận với bản báo giá này.",
+          "EMOI TECH 측은 양측 대표가 견적서의 내용을 승인하고 서명하였으므로 최초 견적서의 모든 미비 사항에 대한 책임을 EMOI TECH에 돌리는 것에 동의하지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_017",
+          "s",
+          "II. Hợp đồng và phê duyệt",
+          "Phía VIKO thừa nhận một số yêu cầu lẽ ra phải được xem xét kỹ hơn trước khi phê duyệt.",
+          "VIKO 측은 일부 요구 사항을 승인 전에 더 면밀히 검토했어야 한다는 점을 인정하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_018",
+          "s",
+          "II. Hợp đồng và phê duyệt",
+          "Tuy nhiên, ngay từ đầu Emoitech cũng thiếu trách nhiệm trong việc tư vấn đàng hoàng cho chủ đầu tư.",
+          "다만 EMOI TECH 역시 초기 단계에서 발주처에 충분한 기술 자문을 제공하지 못한 부분에 책임이 있다는 의견을 제시하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_019",
+          "s",
+          "III. Vật tư, xuất xứ và bảo hành",
+          "DGG cho biết việc chọn sản phẩm Trung Quốc đã được trao đổi trong cuộc họp ký hợp đồng, đồng thời còn được yêu cầu sử dụng đồ cũ để tối ưu giá nhất có thể.",
+          "DGG 측은 중국산 제품을 선정하는 방안이 계약 체결 당시 회의에서 논의되었으며, 비용을 최대한 절감하기 위해 중고 설비를 사용해 달라는 요청도 받았다고 설명하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_020",
+          "s",
+          "III. Vật tư, xuất xứ và bảo hành",
+          "Phía EMOI TECH, đã thỏa thuận bơm chân không là SUS304 nhưng bên này lại giao đầu bơm bằng chất liệu sắt.",
+          "EMOI TECH의 경우, 진공펌프에 SUS304 재질을 사용하기로 협의하였으나 실제로는 일반 철재로 제작된 펌프 헤드를 납품하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_021",
+          "s",
+          "III. Vật tư, xuất xứ và bảo hành",
+          "Bên nhà máy đề nghị phía DGG xem lại hạn bảo hành của các thiết bị đang sử dụng sai chất liệu so với nhà máy hoặc đổi thiết bị khác.",
+          "공장 측은 공장의 요구 재질과 다른 설비에 대해 DGG 측이 보증 기간을 재검토하거나 해당 설비를 다른 제품으로 교체해 줄 것을 요청하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_022",
+          "s",
+          "1. Hiện trạng lắp đặt",
+          "Phía Emoitech, một số thiết bị đã được đưa đến nhà máy nhưng chưa lắp đặt đầy đủ.",
+          "EMOI TECH의 일부 설비는 공장에 반입되었으나 아직 설치가 완료되지 않았습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_023",
+          "s",
+          "1. Hiện trạng lắp đặt",
+          "Phần tín hiệu điều khiển (PLC) chưa hoàn tất.",
+          "제어 신호(PLC) 관련 작업도 완료되지 않은 상태입니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_024",
+          "s",
+          "1. Hiện trạng lắp đặt",
+          "Cần kiểm kê tất cả các thiết bị đã mang đến, đã lắp đặt và các thiết bị còn thiếu, cần mua thêm.",
+          "현재까지 반입된 설비, 설치된 설비 및 아직 부족하여 추가 구매가 필요한 설비를 모두 파악해야 합니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_025",
+          "s",
+          "2. Chiller cũ và mới có thể hỗ trợ nhau đến đâu?",
+          "Chiller hiện hữu vẫn hoạt động bình thường.",
+          "기존 칠러는 정상적으로 가동되고 있습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_026",
+          "s",
+          "2. Chiller cũ và mới có thể hỗ trợ nhau đến đâu?",
+          "Các bên thảo luận về phương án đấu nối hai chiller, khả năng hỗ trợ tải, lưu lượng nước, nhiệt độ và vị trí cảm biến.",
+          "각 관계자는 두 칠러의 연결 방식, 부하 분담 가능 여부, 냉각수 유량 및 온도, 센서 설치 위치에 대해 논의하였습니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_027",
+          "s",
+          "2. Chiller cũ và mới có thể hỗ trợ nhau đến đâu?",
+          "Cần làm rõ phương án cấp nước lạnh trực tiếp từ chiller mới hay thông qua bồn chung, đồng thời kiểm tra nguy cơ hơi chưa được làm mát đủ ảnh hưởng đến hệ thống chân không.",
+          "신규 칠러에서 냉각수를 직접 공급할지 공용 탱크를 통해 공급할지 명확히 해야 하며, 증기가 충분히 냉각되지 않아 진공 시스템에 영향을 미칠 가능성도 검토해야 합니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_028",
+          "s",
+          "2. Chiller cũ và mới có thể hỗ trợ nhau đến đâu?",
+          "Phương án đề xuất là tách nhánh sau bơm để cấp nước lạnh trực tiếp đến thiết bị ưu tiên, sau đó hồi về đường chung.",
+          "제안된 방안은 펌프 후단에서 배관을 분기하여 우선 냉각이 필요한 설비에 냉각수를 직접 공급한 후 공용 회수 배관으로 복귀시키는 것입니다.",
+          1
+        ],
+        [
+          "nhi_20261224_work_029",
+          "s",
+          "2. Chiller cũ và mới có thể hỗ trợ nhau đến đâu?",
+          "Cần xem xét thêm số lượng van, đường hồi và khả năng bơm nước lên độ cao khoảng 10 m.",
+          "추가로 필요한 밸브 수량, 회수 배관 및 약 10m 높이까지 물을 이송할 수 있는지 검토해야 합니다.",
+          1
         ]
       ]
     },
@@ -60312,14 +60544,366 @@
       "id": "daily-2026-12-25-chat-contact-01",
       "date": "2026-12-25",
       "plan": "2026-12-25",
-      "title": "Bài ngày 25.12 · Hẹn liên hệ lại",
+      "title": "Bài ngày 25.12 · Thi công, sản xuất và ống gia nhiệt",
       "items": [
+        [
+          "nhi_20261225_work_001",
+          "s",
+          "Dừng thi công",
+          "Vui lòng dừng ngay việc mở rộng nhà máy.",
+          "지금 공장 증설 공사를 중단해 주세요.",
+          1
+        ],
         [
           "nhi_20261225_sentence_001",
           "s",
           "Giao tiếp · Hẹn liên hệ lại",
           "Tôi sẽ liên hệ lại ngay khi giải quyết xong vấn đề.",
           "제가 해결이 되는대로 바로 연락 드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_002",
+          "s",
+          "Thu hồi dầu và xuất bùn",
+          "Hết chỗ chứa.",
+          "저장 공간이 부족합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_003",
+          "s",
+          "Thu hồi dầu và xuất bùn",
+          "Ngày mai chúng ta cần hút bùn từ đáy bồn T600 và T400 để xuất một xe bùn.",
+          "내일 T600과 T400 탱크 바닥에서 슬러지를 흡입해 한 차 분량을 반출해야 합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_004",
+          "s",
+          "Thu hồi dầu và xuất bùn",
+          "Mọi người chú ý thu hồi hết lượng dầu còn sót lại trên bề mặt và chuyển sang bồn T100C.",
+          "표면에 남아 있는 기름을 빠짐없이 회수해 T100C 탱크로 옮겨 주세요.",
+          1
+        ],
+        [
+          "nhi_20261225_work_005",
+          "s",
+          "Cao độ lắp đặt và PCCC",
+          "Ngay từ lúc khảo sát để lập báo giá, tôi đã nhắc các nhà thầu về cao độ của phần này.",
+          "처음 견적을 내기 위해 현장 조사를 할 때부터 시공업체들에 이 부분의 설치 높이에 대해 말씀드렸습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_006",
+          "s",
+          "Cao độ lắp đặt và PCCC",
+          "Có thể hạ thấp chân bồn.",
+          "탱크 받침대의 높이를 낮추는 방법도 있습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_007",
+          "s",
+          "Cao độ lắp đặt và PCCC",
+          "Đến ngày đưa thiết bị vào, tôi vẫn nhắc cần sớm xử lý vấn đề này.",
+          "설비를 반입한 날에도 이 문제를 조속히 해결해 달라고 다시 말씀드렸습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_008",
+          "s",
+          "Cao độ lắp đặt và PCCC",
+          "Trong quá trình thi công, tôi cũng liên tục hỏi về vấn đề này.",
+          "공사 중에도 이 문제에 대해 계속 문의했습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_009",
+          "s",
+          "Cao độ lắp đặt và PCCC",
+          "Đề nghị DGG và đơn vị giám sát thi công xử lý phần này.",
+          "DGG와 감리업체에서 이 부분을 조치해 주시기 바랍니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_010",
+          "s",
+          "Cao độ lắp đặt và PCCC",
+          "Cao độ không đạt yêu cầu PCCC và không có đủ không gian để mở nắp kỹ thuật.",
+          "설치 높이가 소방 기준에 맞지 않고 점검구 덮개를 열 공간도 없습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_011",
+          "s",
+          "Thông báo tạm dừng thi công",
+          "Theo lời @Kim, kể từ hôm nay vui lòng tạm dừng mọi công việc.",
+          "@Kim 말씀에 따라 오늘부터 모든 작업을 일시 중단해 주시기 바랍니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_012",
+          "s",
+          "Thông báo tạm dừng thi công",
+          "Trước khi dừng, hãy sắp xếp mọi thứ gọn gàng.",
+          "작업을 중단하기 전에 현장을 깨끗이 정리해 주세요.",
+          1
+        ],
+        [
+          "nhi_20261225_work_013",
+          "s",
+          "Thông báo tạm dừng thi công",
+          "Hãy bảo quản vật tư của mình để khi thi công trở lại không bị thất lạc.",
+          "공사를 재개할 때 자재가 분실되는 일이 없도록 각 업체에서 보관에 신경 써 주세요.",
+          1
+        ],
+        [
+          "nhi_20261225_work_014",
+          "s",
+          "Thông báo tạm dừng thi công",
+          "Nhà máy không chịu trách nhiệm về mất mát nếu không có đầy đủ giấy tờ.",
+          "관련 서류가 미비한 경우 공장에서는 분실에 대한 책임을 지지 않습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_015",
+          "s",
+          "Thông báo tạm dừng thi công",
+          "Chuyển đồ có giá trị đi.",
+          "귀중한 물품은 다른 곳으로 옮겨 주시기 바랍니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_016",
+          "s",
+          "Thông báo tạm dừng thi công",
+          "Trong lúc chờ quyết định của Ban lãnh đạo, nhà máy sẽ không cho nhân viên nhà thầu vào thi công.",
+          "경영진의 결정이 내려질 때까지 공장에서는 시공업체 직원의 작업 목적 출입을 허용하지 않을 예정입니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_017",
+          "s",
+          "Kế hoạch sản xuất và phân ca",
+          "Ngày mai tôi sẽ cho Khánh Toàn kiểm tra phần này nên chỉ sản xuất đến 9 giờ sáng rồi ngưng.",
+          "내일 Khánh Toàn에서 해당 부분을 점검할 예정이므로 생산은 오전 9시까지만 진행한 후 중단할 예정입니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_018",
+          "s",
+          "Kế hoạch sản xuất và phân ca",
+          "Kim sắp xếp đi ca hành chính, Luân đi ca 2 nhé.",
+          "Kim은 주간 근무로, Luân은 2조로 출근해 주세요.",
+          1
+        ],
+        [
+          "nhi_20261225_work_019",
+          "s",
+          "Kế hoạch sản xuất và phân ca",
+          "Chủ nhật chúng ta nghỉ.",
+          "일요일은 쉽니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_020",
+          "s",
+          "Kế hoạch sản xuất và phân ca",
+          "Có khả năng lịch đóng hàng KG01 sẽ chuyển sang ngày 28/12.",
+          "KG01의 포장 일정은 12월 28일로 변경될 가능성이 있습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_021",
+          "s",
+          "Kế hoạch sản xuất và phân ca",
+          "Tôi sẽ xác nhận lại sau.",
+          "추후에 확인해서 다시 알려드리겠습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_022",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Ý anh Đô là dùng một đường ống gia nhiệt liền mạch uốn zích zắc giống lò xo.",
+          "Đô 팀장님은 가열관 하나를 스프링처럼 지그재그로 구부려 한 층을 만들자는 의견입니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_023",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Sau đó lắp thêm một lớp tương tự ở dưới, tổng cộng là hai lớp.",
+          "그 아래에 같은 방식으로 한 층을 더 설치해 총 2단으로 구성하는 방식입니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_024",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Hai lớp ống riêng biệt, không nối với nhau.",
+          "상부와 하부의 가열관은 서로 연결하지 않고 각각 독립적으로 설치합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_025",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Theo anh Đô, với thiết kế của Thành Trung, hơi sẽ tập trung nhiều vào những ống đầu tiên.",
+          "Đô 팀장님은 Thành Trung의 설계대로라면 앞쪽 배관에 증기가 집중될 것이라고 하셨습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_026",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Anh Đô lo rằng hơi không đến được các ống cuối mà sẽ ngưng tụ thành nước và đọng lại ở đó.",
+          "뒤쪽 배관까지는 증기가 도달하지 못하고 응축수가 고일 수 있다고 우려하셨습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_027",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Tôi đã trao đổi với Thành Trung về phương án này.",
+          "이 방안에 대해 Thành Trung과 이야기를 나눴습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_028",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Thành Trung cho rằng nếu đi một đường ống liên tục dài khoảng 90 m thì hơi sẽ ngưng tụ thành nước sau khi đi được khoảng 30–40 m.",
+          "Thành Trung은 배관을 약 90m 길이로 하나로 연결하면 증기가 30~40m 정도 이동한 뒤 물로 응축될 것이라고 했습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_029",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Anh ấy giải thích nguyên nhân là do quãng đường hơi phải đi quá dài.",
+          "증기가 이동해야 하는 거리가 너무 길기 때문이라고 설명했습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_030",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Theo phương án của Thành Trung, đường ống được chia thành nhiều nhánh để rút ngắn quãng đường hơi di chuyển.",
+          "Thành Trung의 설계는 배관을 여러 갈래로 나눠 증기의 이동 거리를 줄이는 방식입니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_031",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Theo anh ấy, như vậy hơi có thể đi từ đầu đến cuối mỗi ống.",
+          "이렇게 하면 증기가 각 배관의 처음부터 끝까지 도달할 수 있다고 합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_032",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Thành Trung cũng chia đường hơi thành ba cụm như trong bản vẽ để hơi phân bố đều hơn.",
+          "또한 증기가 더 고르게 분배되도록 도면과 같이 증기 배관을 세 그룹으로 나눴다고 합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_033",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Thành Trung cho biết hiện anh ấy cũng đang lắp đường ống giống như vậy cho một nhà máy sản xuất lưu huỳnh.",
+          "Thành Trung은 현재 황 제조 공장에도 같은 방식으로 배관을 설치하고 있다고 합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_034",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Anh ấy cũng đã thi công theo cách này ở nhiều nhà máy khác.",
+          "다른 여러 공장에서도 같은 방식으로 시공한 경험이 있다고 합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_035",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Trung nói rằng anh Đô nói như vậy vì chưa hiểu rõ phương án này.",
+          "Trung은 Đô 팀장님이 이 방식을 잘 모르셔서 그렇게 말씀하신 거라고 했습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_036",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Lúc nãy tôi cũng nghe nói đây là lần đầu anh Đô làm việc này và anh chưa có kinh nghiệm trong lĩnh vực này.",
+          "저도 아까 Đô 팀장님이 이 작업을 해 보신 경험이 없고 이번이 처음이라고 들었습니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_037",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Vì vậy, đây chỉ là ý kiến cá nhân của anh Đô.",
+          "그래서 이건 Đô 팀장님의 개인적인 의견이라고 합니다.",
+          1
+        ],
+        [
+          "nhi_20261225_work_038",
+          "w",
+          "Ống gia nhiệt hai lớp",
+          "Nhà máy sản xuất lưu huỳnh",
+          "황 제조 공장",
+          1
+        ],
+        [
+          "nhi_20261225_work_039",
+          "w",
+          "Ống gia nhiệt hai lớp",
+          "Lưu huỳnh",
+          "황",
+          1
+        ],
+        [
+          "nhi_20261225_work_040",
+          "w",
+          "Ống gia nhiệt hai lớp",
+          "Ống gia nhiệt hai lớp",
+          "2단 가열 배관",
+          1
+        ],
+        [
+          "nhi_20261225_work_041",
+          "w",
+          "Ống gia nhiệt hai lớp",
+          "Lớp ống trên",
+          "상부 배관",
+          1
+        ],
+        [
+          "nhi_20261225_work_042",
+          "w",
+          "Ống gia nhiệt hai lớp",
+          "Lớp ống dưới",
+          "하부 배관",
+          1
+        ],
+        [
+          "nhi_20261225_work_043",
+          "w",
+          "Ống gia nhiệt hai lớp",
+          "Sơ đồ nguyên lý",
+          "개념도",
+          1
+        ],
+        [
+          "nhi_20261225_work_044",
+          "s",
+          "Ống gia nhiệt hai lớp",
+          "Chưa xác định kích thước và cao độ lắp đặt thực tế.",
+          "실제 치수와 설치 높이는 아직 정해지지 않았습니다.",
           1
         ]
       ]
